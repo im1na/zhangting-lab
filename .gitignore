@@ -1,0 +1,24 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local raw backup archives (large / scratch artifacts)
+raw_source.html
+rendered_dom.html
+full_archive.json
+site_assets/
+zhangting_backup.html
+
+# OS files & local scheduler logs
+logs/
+.DS_Store
+Thumbs.db

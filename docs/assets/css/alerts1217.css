@@ -1,0 +1,53 @@
+.lensSwitch{gap:.5rem;align-items:center}
+.lensSwitch button{min-height:42px;padding:.6rem 1rem;font-weight:650;line-height:1.25}
+.lensSwitch button:focus-visible,.lensLinks a:focus-visible{outline:2px solid #9fffee;outline-offset:3px}
+#huang .lensLinks,#street .lensLinks{margin:.95rem 0 1rem}
+.nvTicker{display:grid;grid-template-columns:1.35fr 1fr 1fr;background:linear-gradient(110deg,#122944,#101a36 60%,#25203f);padding:1.15rem .5rem;gap:.25rem;border:1px solid #42577b;border-radius:16px;font-variant-numeric:tabular-nums}
+.nvTicker>div{display:grid;align-content:center;gap:.35rem;padding:.15rem 1rem}
+.nvTicker>div+div{border-left:1px solid #476081}
+.nvTicker small,.nxAmount small,.optrow small,.nxVol,.optlegend,.nxBet .storycap span{font-size:.89rem;color:#bccce4}
+.nvTicker strong{font-size:clamp(1.2rem,2.3vw,1.65rem);font-variant-numeric:tabular-nums}
+.nvTicker em{font-style:normal;font-size:.95em;color:#ff9db1;margin-left:.35rem}
+.story .nxImpact{padding:.68rem .8rem;background:#0a152eaa;border-left:3px solid #6ecdc7;border-radius:2px 9px 9px 2px;line-height:1.7;font-size:1rem}
+.nxImpact b{margin-right:.65rem;color:#84ecdf;font-size:.91rem;white-space:nowrap}
+.mrSection .nxNote{font-size:.93rem!important;color:#b8c9e3!important;line-height:1.7}
+#nvEvents .story,#nvStreet .story,#nvOdds .story,.nxFlow .story{min-width:0}
+#nvEvents .storycap,#nvStreet .storycap,#nvOdds .storycap,.nxFlow .storycap{gap:.6rem}
+#nvEvents .stamp,#nvStreet .stamp,.nxBet .storycap span{flex-shrink:0;white-space:nowrap}
+#nvEvents .mrSources,#nvStreet .mrSources,.nxFlow .mrSources,#nvOdds .nxVol{margin-top:auto}
+#nvStreet .story p{flex:1}
+.nxFlow .storycap b{color:#dbcaff;font-size:.91rem}
+.nxAmount,.optlegend,.optrow>div,.nxBetTop{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.nxAmount{padding:.7rem 0;border-bottom:1px solid #394566}
+.nxAmount span{font-weight:720}
+.nxAmount small{display:block;font-weight:500}
+.nxAmount strong{white-space:nowrap;font-size:clamp(1rem,1.7vw,1.4rem);font-variant-numeric:tabular-nums}
+.optlegend{justify-content:flex-start;gap:.8rem;flex-wrap:wrap}
+.optlegend span:nth-child(-n+2):before{content:'';display:inline-block;width:.72rem;height:.72rem;border-radius:3px;background:#8eddf9;margin-right:.26rem}
+.optlegend span:nth-child(2):before,.optrow .optbar{background:#b29ded}
+.optlegend span:last-child{margin-left:auto}
+.optrow{font-variant-numeric:tabular-nums}
+.optrow strong{font-size:1.15rem;color:#f5f4ff}
+.optrow .optbar,.nxGauge{margin:.3rem 0;border-radius:4px;overflow:hidden;height:.45rem}
+.optbar i,.nxGauge i{display:block;height:100%;background:#8eddf9}
+.nxGauge{background:#33415e;margin:.1rem 0}
+.nxGauge i{background:linear-gradient(90deg,#759bf9,#7ceade);border-radius:inherit}
+.nxBetTop strong{font-size:clamp(1.65rem,2.6vw,2.25rem);line-height:1.18;font-variant-numeric:tabular-nums;color:#8ff2e5;white-space:nowrap}
+.nxBet .storycap{flex-wrap:wrap}
+#street,#globalflow,#odds,#huang{scroll-margin-top:96px}
+@media(max-width:760px){
+ .nvTicker{grid-template-columns:1fr 1fr;padding:.8rem .25rem}
+ .nvTicker>div{padding:.24rem .55rem}
+ .nvTicker>div:first-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #42577b;padding-bottom:.65rem;margin-bottom:.35rem}
+ .nvTicker>div:nth-child(2){border:0}
+ .nvTicker strong{font-size:1.05rem}
+ .nvTicker>div:first-child strong{font-size:1.2rem}
+ .lensSwitch button{font-size:.93rem;padding:.55rem .8rem}
+ .nxAmount,.optrow>div,.nvTicker>div:first-child{flex-wrap:wrap}
+ .nxFlow .storycap,.nxBet .storycap{flex-wrap:wrap}
+ .nxFlow .mrSources a{font-size:.88rem}
+ #nvEvents .stamp,#nvStreet .stamp{font-size:.9rem}
+ .lensLinks a{font-size:.93rem}
+}
+@media(max-width:420px){.lensSwitch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}.lensSwitch button{padding:.56rem .12rem;font-size:.875rem}.lensSwitch[data-target="nvOdds"]{display:flex;gap:.38rem}.lensSwitch[data-target="nvOdds"] button{padding:.56rem .75rem}.nxBetTop h3{font-size:1.09rem}}
+@media print{.lensSwitch,.lensLinks{display:none!important}#nvEvents .story[hidden],#nvStreet .story[hidden],#nvOdds .story[hidden]{display:flex!important}.nvTicker,.nxImpact,.story{break-inside:avoid}}
