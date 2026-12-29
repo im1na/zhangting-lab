@@ -21166,7 +21166,7 @@
     "tsmc_change": 20.0,
     "tsmc_change_pct": 0.94,
     "tsmc_low": 2125.0,
-    "usd_twd": 32.99,
+    "usd_twd": 32.988,
     "usd_twd_note": "最新即期匯率參考",
     "futures": {
       "contract": "1 月合約",
@@ -21175,7 +21175,7 @@
       "night_change_pct": 1.7,
       "day_close": 37391,
       "day_settlement": 37364,
-      "timestamp": "12/30 00:07"
+      "timestamp": "12/30 00:30"
     },
     "insti_totals_billion": {
       "foreign": 224.44,
@@ -21193,50 +21193,50 @@
     "us_indices": {
       "^SOX": {
         "name": "費城半導體",
-        "close": 9711.39,
-        "change": -113.68,
-        "change_pct": -1.16
+        "close": 9690.28,
+        "change": -134.79,
+        "change_pct": -1.37
       },
       "^IXIC": {
         "name": "那斯達克",
-        "close": 25020.95,
-        "change": -69.68,
-        "change_pct": -0.28
+        "close": 25015.27,
+        "change": -75.36,
+        "change_pct": -0.3
       },
       "^GSPC": {
         "name": "標普 500",
-        "close": 7395.98,
-        "change": -22.99,
-        "change_pct": -0.31
+        "close": 7397.2,
+        "change": -21.77,
+        "change_pct": -0.29
       },
       "^DJI": {
         "name": "道瓊工業",
-        "close": 50410.65,
-        "change": -71.27,
-        "change_pct": -0.14
+        "close": 50424.53,
+        "change": -57.39,
+        "change_pct": -0.11
       }
     },
     "cross_assets": {
       "CL=F": {
         "name": "西德州原油",
-        "close": 79.94,
-        "change_pct": 0.06
+        "close": 79.65,
+        "change_pct": -0.3
       },
       "BZ=F": {
         "name": "布蘭特期油",
-        "close": 88.17,
-        "change_pct": -2.2
+        "close": 87.86,
+        "change_pct": -2.54
       },
       "^VIX": {
         "name": "VIX 波動率",
-        "close": 15.65,
-        "change_pct": 1.43
+        "close": 15.66,
+        "change_pct": 1.49
       }
     },
     "odds": [
       {
         "question": "1/27 聯準會升息一碼",
-        "probability": "88%",
+        "probability": "0%",
         "explanation": "Kalshi 和 Polymarket 都是 88%。一碼為 0.25 個百分點，Polymarket 維持利率不變的機率為 12%。",
         "links": [
           {
@@ -21255,7 +21255,7 @@
       },
       {
         "question": "2027 全年共升息兩次",
-        "probability": "39%",
+        "probability": "4%",
         "explanation": "兩次是最熱門的單一選項，一次為 25%、三次為 20%。每次調高利率區間上限算一次，不按總碼數計。",
         "links": [
           {
