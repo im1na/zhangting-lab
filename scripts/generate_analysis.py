@@ -151,8 +151,6 @@ def build_response_schema():
         market_intro: str
         scenarios: List[ScenarioItem]
         stories: List[StoryItem]
-        policy_has_update: bool
-        policy_stories: List[PolicyStory] = Field(default_factory=list)
         events_has_update: bool
         calendar_days: List[CalendarDayUpdate] = Field(default_factory=list)
         weekend_has_update: bool = False
@@ -161,10 +159,6 @@ def build_response_schema():
         analysts_cards: List[AnalystView] = Field(default_factory=list)
         international_has_update: bool = False
         international_cards: List[InternationalCard] = Field(default_factory=list)
-        ant_update: EvergreenUpdate
-        spacex_update: EvergreenUpdate
-        chip_law_update: EvergreenUpdate
-        yearend_update: EvergreenUpdate
 
     return DailyAnalysisOutput
 
@@ -392,39 +386,7 @@ def main() -> None:
             valid_codes = {s["code"] for s in snap["stocks"]}
             valid_themes = {g["id"] for g in seed["groups"]} | {"nvidia"}
 
-            # 中長線專題：僅在模型判定有重大新進展時才覆寫，節省額度並保持品質穩定
-            if parsed.get("ant_update", {}).get("has_major_update"):
-                u = parsed["ant_update"]
-                eg["ant"]["heading"] = u.get("heading") or eg["ant"]["heading"]
-                eg["ant"]["verbatim_lines"] = [u.get("summary", ""), u.get("note", "")]
-                if u.get("source_url"):
-                    eg["ant"]["links"].insert(0, {"label": u.get("source_label") or "最新報導", "href": u["source_url"], "is_external": True})
-            if parsed.get("spacex_update", {}).get("has_major_update"):
-                u = parsed["spacex_update"]
-                eg["satellite"]["heading"] = u.get("heading") or eg["satellite"]["heading"]
-                eg["satellite"]["verbatim_lines"] = [u.get("summary", ""), u.get("note", "")]
-                if u.get("source_url"):
-                    eg["satellite"]["links"].insert(0, {"label": u.get("source_label") or "最新報導", "href": u["source_url"], "is_external": True})
-            if parsed.get("chip_law_update", {}).get("has_major_update"):
-                u = parsed["chip_law_update"]
-                eg["chip_law"]["heading"] = u.get("heading") or eg["chip_law"]["heading"]
-                eg["chip_law"]["verbatim_lines"] = [u.get("summary", ""), u.get("note", "")]
-                if u.get("source_url"):
-                    eg["chip_law"]["links"].insert(0, {"label": u.get("source_label") or "最新報導", "href": u["source_url"], "is_external": True})
-
             policy_out = eg["policy_baseline"]["stories"]
-            if parsed.get("policy_has_update") and parsed.get("policy_stories"):
-                policy_out = [
-                    {
-                        "caption": p["caption"],
-                        "stamp": p["stamp"],
-                        "stamp_tone": p["stamp_tone"],
-                        "title": p["title"],
-                        "paragraphs": [p["body"]],
-                        "links": [{"label": p["source_label"], "href": p["source_url"], "is_external": True}] if p.get("source_url") else [],
-                    }
-                    for p in parsed["policy_stories"]
-                ]
 
             events_out = copy.deepcopy(eg["events_baseline"])
             if parsed.get("events_has_update") and parsed.get("calendar_days"):

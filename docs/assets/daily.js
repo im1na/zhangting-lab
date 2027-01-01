@@ -232,6 +232,17 @@ for (const button of sessionButtons) {
   for(const el of opened)el.open=false;
   opened.clear();
  });
+ document.addEventListener('click',e=>{
+  const btn=e.target.closest('.moreRowsBtn');
+  if(!btn)return;
+  const panel=btn.closest('.panel28');
+  if(!panel)return;
+  const extras=[...panel.querySelectorAll('tr.extraRow28')];
+  const open=btn.dataset.expanded==='1';
+  for(const tr of extras)tr.hidden=open;
+  btn.dataset.expanded=open?'0':'1';
+  btn.textContent=open?btn.dataset.labelMore:'收合清單（只看前 10 檔）';
+ });
 })();
 
 (()=>{

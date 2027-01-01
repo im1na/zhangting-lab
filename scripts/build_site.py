@@ -172,11 +172,11 @@ def build_strength_section(ms: Dict[str, Any], strength: Dict[str, Any]) -> str:
     f2 = strength.get("force_2") or []
     crit = strength.get("criterion_note", "日漲幅跑贏大盤、成交 ≥ 3,000 張、站上三線且週漲為正")
 
-    def render_rows(rows: List[Dict[str, Any]]) -> str:
+    def render_rows(rows: List[Dict[str, Any]], limit: int = 10) -> str:
         if not rows:
             return '<tr><td colspan="8">本日無同時符合條件之研究名單個股。</td></tr>'
         out = []
-        for x in rows:
+        for idx, x in enumerate(rows):
             flags = []
             if x.get("limitUp"):
                 flags.append("漲停")
@@ -200,8 +200,9 @@ def build_strength_section(ms: Dict[str, Any], strength: Dict[str, Any]) -> str:
             )
             th = x.get("next_threshold")
             th_txt = f"{th:,.2f}".rstrip("0").rstrip(".") + " 元" if isinstance(th, (int, float)) else "—"
+            tr_attr = ' class="extraRow28" hidden' if idx >= limit else ""
             out.append(
-                "<tr>"
+                f"<tr{tr_attr}>"
                 f'<th scope="row"><a href="#stock-{esc(x["code"])}">{esc(x["name"])} <small>{esc(x["code"])}</small></a>{flag_html}</th>'
                 f'<td data-col="收盤">{close_txt}</td>'
                 f'<td data-col="日漲跌"><b class="{sign_class(x.get("changePct"))}">{fmt_signed(x.get("changePct"), 2)}%</b></td>'
@@ -213,6 +214,13 @@ def build_strength_section(ms: Dict[str, Any], strength: Dict[str, Any]) -> str:
                 "</tr>"
             )
         return "".join(out)
+
+    def more_btn(rows: List[Dict[str, Any]], limit: int = 10) -> str:
+        extra = len(rows) - limit
+        if extra <= 0:
+            return ""
+        lbl = f"展開其餘 {extra} 檔（共 {len(rows)} 檔）"
+        return f'<button type="button" class="moreRowsBtn" data-expanded="0" data-label-more="{esc(lbl)}">{esc(lbl)}</button>'
 
     thead = (
         '<thead><tr><th scope="col">股票</th><th scope="col">收盤</th><th scope="col">日漲跌</th>'
@@ -239,10 +247,10 @@ def build_strength_section(ms: Dict[str, Any], strength: Dict[str, Any]) -> str:
         f'<button type="button" data-show28="force-2" aria-controls="force-2" aria-pressed="false">剛站上 {len(f_just)} 檔</button>'
         '<button type="button" data-show28="force-3" aria-controls="force-3" aria-pressed="false">五日漲幅前十</button>'
         "</div>"
-        f'<div class="panel28" id="force-0" aria-label="量價強勢" role="region"><table class="tbl28 power28">{thead}<tbody>{render_rows(f0)}</tbody></table></div>'
-        f'<div class="panel28" id="force-1" aria-label="強勢股法人買超" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f1)}</tbody></table></div>'
-        f'<div class="panel28" id="force-2" aria-label="剛站上三線強勢股" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f_just)}</tbody></table></div>'
-        f'<div class="panel28" id="force-3" aria-label="研究名單五日漲幅前十" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f2)}</tbody></table></div>'
+        f'<div class="panel28" id="force-0" aria-label="量價強勢" role="region"><table class="tbl28 power28">{thead}<tbody>{render_rows(f0)}</tbody></table>{more_btn(f0)}</div>'
+        f'<div class="panel28" id="force-1" aria-label="強勢股法人買超" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f1)}</tbody></table>{more_btn(f1)}</div>'
+        f'<div class="panel28" id="force-2" aria-label="剛站上三線強勢股" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f_just)}</tbody></table>{more_btn(f_just)}</div>'
+        f'<div class="panel28" id="force-3" aria-label="研究名單五日漲幅前十" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f2)}</tbody></table>{more_btn(f2)}</div>'
         "</div></section>"
     )
 
@@ -385,11 +393,11 @@ def build_daytrade_section(ms: Dict[str, Any], daytrade: Dict[str, Any], stocks:
     mstats = daytrade.get("market_stats") or {}
     in_pool = {s["code"] for s in stocks}
 
-    def render_dt_rows(rows: List[Dict[str, Any]], is_overlap: bool = False) -> str:
+    def render_dt_rows(rows: List[Dict[str, Any]], is_overlap: bool = False, limit: int = 10) -> str:
         if not rows:
             return '<tr><td colspan="4">本日暫無符合條件之當沖資料。</td></tr>'
         out = []
-        for r in rows:
+        for idx, r in enumerate(rows):
             code = r["code"]
             name = r["name"]
             ratio = r["daytrade_ratio"] if is_overlap else r["ratio"]
@@ -401,8 +409,9 @@ def build_daytrade_section(ms: Dict[str, Any], daytrade: Dict[str, Any], stocks:
                 if code in in_pool
                 else f'<span>{esc(name)} <small>{esc(code)}</small></span>'
             )
+            tr_attr = ' class="extraRow28" hidden' if idx >= limit else ""
             out.append(
-                "<tr>"
+                f"<tr{tr_attr}>"
                 f'<th scope="row">{name_cell}</th>'
                 f'<td data-col="當沖比"><b>{ratio:.2f}%</b><span aria-hidden="true" class="bar28 "><i style="width:{w:.2f}%"></i></span></td>'
                 f'<td data-col="當沖張數">{dt_lots:,} 張</td>'
@@ -410,6 +419,13 @@ def build_daytrade_section(ms: Dict[str, Any], daytrade: Dict[str, Any], stocks:
                 "</tr>"
             )
         return "".join(out)
+
+    def dt_more_btn(rows: List[Dict[str, Any]], limit: int = 10) -> str:
+        extra = len(rows) - limit
+        if extra <= 0:
+            return ""
+        lbl = f"展開其餘 {extra} 檔（共 {len(rows)} 檔）"
+        return f'<button type="button" class="moreRowsBtn" data-expanded="0" data-label-more="{esc(lbl)}">{esc(lbl)}</button>'
 
     lead_txt = (
         f'{top8[0]["name"]}（{top8[0]["ratio"]:.2f}%）、{top8[1]["name"]}（{top8[1]["ratio"]:.2f}%）居當沖比前二'
@@ -437,8 +453,8 @@ def build_daytrade_section(ms: Dict[str, Any], daytrade: Dict[str, Any], stocks:
         f'<button type="button" data-show28="turn-2" aria-controls="turn-2" aria-pressed="false">強勢股交集 ({len(overlap)})</button>'
         "</div>"
         f'<div class="panel28" id="turn-0" aria-label="上市櫃普通股" role="region"><p class="ex28">上市櫃普通股（成交 ≥ 1,000 張），依證交所 TWTB4U 與櫃買中心官方當沖統計計算。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(top8)}</tbody></table></div>'
-        f'<div class="panel28" id="turn-1" aria-label="上市前二十名" role="region" hidden><p class="ex28">上市普通股（成交 ≥ 1,000 張），按現股當沖比由高至低排序。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(top20)}</tbody></table></div>'
-        f'<div class="panel28" id="turn-2" aria-label="強勢股當沖交集" role="region" hidden><p class="ex28">研究名單強勢股同步對應官方現股當沖比，區分波段法人買盤與短線沖銷股。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(overlap, is_overlap=True)}</tbody></table></div>'
+        f'<div class="panel28" id="turn-1" aria-label="上市前二十名" role="region" hidden><p class="ex28">上市普通股（成交 ≥ 1,000 張），按現股當沖比由高至低排序。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(top20)}</tbody></table>{dt_more_btn(top20)}</div>'
+        f'<div class="panel28" id="turn-2" aria-label="強勢股當沖交集" role="region" hidden><p class="ex28">研究名單強勢股同步對應官方現股當沖比，區分波段法人買盤與短線沖銷股。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(overlap, is_overlap=True)}</tbody></table>{dt_more_btn(overlap)}</div>'
         "</div>"
         '<div class="mrSources">'
         '<a target="_blank" rel="noopener noreferrer" href="https://www.twse.com.tw/zh/trading/day-trading/twtb4u.html">證交所｜現股當沖 TWTB4U</a>'
@@ -472,8 +488,9 @@ def build_analysts_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
         f'<p class="eyebrow">{esc(rep_md)}　｜　{esc(an.get("eyebrow", "本週盤勢觀點"))}</p>'
         f'<h2>{esc(an.get("heading", "本週機構與投顧盤勢觀點"))}</h2>'
         f'<p>{esc(an.get("intro", ""))}</p></div>'
+        f'<details class="extra27 fold28"><summary>展開機構與投顧盤勢觀點（{len(items_html)} 則）</summary>'
         f'<div class="views28">{"".join(items_html)}</div>'
-        "</section>"
+        "</details></section>"
     )
 
 
@@ -617,6 +634,7 @@ def build_ces_section(
         f'<h2>{esc(ces_cfg["heading"])}</h2>'
         f'<p>{esc(ces_cfg["intro"])}</p>'
         "</div>"
+        '<details class="extra27 fold28"><summary>展開 CES 2027 發表時程與 19 檔台股追蹤</summary>'
         f'<div class="cesLead">{leads_html}</div>'
         '<h3 class="subhead">展前發表與重點座談 <small>台灣時間</small></h3>'
         f'<div class="cesSchedule">{sched_html}</div>'
@@ -627,7 +645,7 @@ def build_ces_section(
         f'<div class="cesTable">{"".join(rows_html)}</div>'
         f'<p class="hint">報價與均線單位為新台幣元，基準日為 {esc(tw_md)}。點股名查均線、營收與法人籌碼。智易、中磊為 CES 補充報價，未計入原 {len(stocks)} 檔選股統計。</p>'
         f'<div class="mrSources">{srcs_html}</div>'
-        "</section>"
+        "</details></section>"
     )
 
 
@@ -808,9 +826,11 @@ def build_policy_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
     )
 
 
-def build_events_section(analysis: Dict[str, Any]) -> str:
+def build_events_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
     ev = analysis.get("events", {})
-    days = ev.get("calendar_days", [])
+    today_iso = ms["report_date"]
+    # 自動濾除早於報告日的過期日程，避免顯示過時行事曆
+    days = [d for d in ev.get("calendar_days", []) if (d.get("datetime") or "") >= today_iso]
     rows = []
     for d in days:
         hol = " holiday24" if d.get("is_holiday") else ""
@@ -827,13 +847,17 @@ def build_events_section(analysis: Dict[str, Any]) -> str:
             + (f'<div class="mrSources">{srcs}</div>' if srcs else "")
             + "</div></article>"
         )
+    inner = "".join(rows) if rows else '<p class="hint">目前尚未公告新一期法說與休市行程，請參考證交所最新公告。</p>'
     return (
         '<section id="events" class="mrSection calendar24">'
-        f'<div class="mrHeading"><p class="eyebrow">{esc(ev.get("eyebrow", "TWSE　/　台股行事曆"))}</p>'
+        '<div class="mrHeading"><p class="eyebrow">TWSE　/　台股行事曆</p>'
         "<h2>台股行事曆</h2>"
-        "<p>以下為台灣時間，交割日依一般股票 T＋2 計算。</p></div>"
-        + "".join(rows)
-        + '<p class="hint">法說與除息行程以公司最新公告為準。</p></section>'
+        "<p>自動僅保留今日起之近期交易、休市、法說與除息重點（交割日依一般股票 T＋2 計算）。</p></div>"
+        f'<details class="extra27 fold28"><summary>展開近期台股行事曆（{len(rows)} 筆）</summary>'
+        + inner
+        + '<p class="hint">法說與除息行程以公司最新公告為準。</p>'
+        '<div class="mrSources"><a href="https://www.twse.com.tw/zh/products/system/trading.html?hl=zh-TW" target="_blank" rel="noopener noreferrer">證交所交易日</a><a href="https://report.sasugod.com/calendar" target="_blank" rel="noopener noreferrer">法說行程</a></div>'
+        "</details></section>"
     )
 
 
@@ -866,12 +890,12 @@ def build_odds_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
     return (
         '<section id="odds" class="mrSection odds27">'
         f'<div class="mrHeading"><p class="eyebrow">PREDICTION MARKETS　/　台北 {esc(rep_md.replace("/", "."))} {esc(ms["report_updated_taipei"])} 查閱</p>'
-        "<h2>市場怎麼押？</h2>"
-        "<p>以下是預測市場當時的合約價格，機率會隨成交變動。</p></div>"
+        "<h2>預測市場怎麼押？</h2>"
+        "<p>利率、經濟衰退與標普區間合約報價快照，點開查看各題機率與美國通膨／GDP。</p></div>"
+        '<details class="extra27 fold28"><summary>展開預測市場押注與美國通膨／GDP</summary>'
         f'<div class="bets27">{"".join(bets)}</div>'
         '<p class="hint">合約的期間和結算條件各不相同，機率不可跨題相加。點平台名稱可查最新成交與規則。</p>'
-        '<details class="extra27"><summary>近期美國通膨、GDP 與美債殖利率</summary>'
-        f'<div class="catgrid">{macro_cards}</div>'
+        f'<div class="catgrid" style="margin-top:1rem">{macro_cards}</div>'
         '<div class="mrSources">'
         '<a href="https://www.bea.gov/index.php/news/2026/personal-income-and-outlays-november-2026" target="_blank" rel="noopener noreferrer">BEA｜物價與消費</a>'
         '<a href="https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd" target="_blank" rel="noopener noreferrer">BEA｜GDP</a>'
@@ -1174,18 +1198,11 @@ def main() -> None:
         '<a href="#strength" class="pillhero">強勢股</a>'
         '<a href="#overnight" class="secondaryHero">隔日沖分點</a>'
         '<a href="#daytrade" class="secondaryHero">高當沖率</a>'
-        '<a href="#analysts" class="secondaryHero">本週觀點</a>'
-        '<a href="#international" class="secondaryHero">國際多空</a>'
-        '<a href="#ces" class="secondaryHero">CES 2027</a>'
         '<a href="#world" class="secondaryHero">美股收盤</a>'
         '<a href="#market" class="secondaryHero">台股盤前</a>'
         '<a href="#companies" class="secondaryHero">個股新聞</a>'
-        '<a href="#events" class="secondaryHero">台股行事曆</a>'
-        '<a href="#huang" class="secondaryHero">輝達供應鏈</a>'
-        '<a href="#yearend" class="secondaryHero">2027 法人展望</a>'
-        '<a href="#odds" class="secondaryHero">預測市場</a>'
-        '<a href="#eight" class="secondaryHero">收盤八檔</a>'
-        '<a href="#ranking" class="secondaryHero">美股題材排行</a>'
+        '<a href="#international" class="secondaryHero">國際多空</a>'
+        '<a href="#flows" class="secondaryHero">法人買賣超</a>'
         '<a href="#stocks" class="secondaryHero">個股選股</a>'
         "</div></div></div></section>"
     )
@@ -1200,23 +1217,22 @@ def main() -> None:
     )
     doc = replace_tag_block(doc, r'<div class="reportMeta">', "</div>", meta_html)
 
-    # 更新各主要靜態區塊
+    # 更新各主要靜態區塊（已移除過時/重複之 #policy/#ant/#satellite/#chip-law/#yearend）
+    doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="world">', "</section>", build_world_section(ms, analysis))
+    doc = replace_tag_block(doc, r'<section id="eight"[^>]*>', "</section>", build_eight_section(ms, seed, report["sessions"]))
+    doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="market">', "</section>", build_market_section(ms, report["taiex_20d"], analysis))
     doc = replace_tag_block(doc, r'<section class="mrSection ed28"\s+id="weekend">', "</section>", build_weekend_section(ms, analysis))
     doc = replace_tag_block(doc, r'<section class="mrSection ed28"\s+id="strength">', "</section>", build_strength_section(ms, report.get("strength", {})))
     doc = replace_tag_block(doc, r'<section class="mrSection ed28"\s+id="overnight">', "</section>", build_overnight_section(ms, report.get("overnight", {})))
     doc = replace_tag_block(doc, r'<section class="mrSection ed28"\s+id="daytrade">', "</section>", build_daytrade_section(ms, report.get("daytrade", {}), report["stocks"]))
-    doc = replace_tag_block(doc, r'<section class="mrSection ed28"\s+id="analysts">', "</section>", build_analysts_section(ms, analysis))
     doc = replace_tag_block(doc, r'<section class="mrSection ed28"\s+id="international">', "</section>", build_international_section(ms, analysis, report["stocks"]))
-    doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="ces">', "</section>", build_ces_section(ms, seed, report["stocks"], report.get("quote_only", [])))
-    doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="world">', "</section>", build_world_section(ms, analysis))
-    doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="market">', "</section>", build_market_section(ms, report["taiex_20d"], analysis))
-    doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="policy">', "</section>", build_policy_section(ms, analysis))
-    doc = replace_tag_block(doc, r'<section id="odds"[^>]*>', "</section>", build_odds_section(ms, analysis))
-    doc = replace_tag_block(doc, r'<section id="events"[^>]*>', "</section>", build_events_section(analysis))
     doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="flows">', "</section>", build_flows_section(ms))
     doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="fund">', "</section>", build_fund_section(ms, stats, report["stocks"]))
     doc = replace_tag_block(doc, r'<section class="mrSection match22"\s+id="groups22">', "</section>", build_groups22_section(ms, report["taiwan_groups_51_ranked"]))
-    doc = replace_tag_block(doc, r'<section id="eight"[^>]*>', "</section>", build_eight_section(ms, seed, report["sessions"]))
+    doc = replace_tag_block(doc, r'<section class="mrSection "\s+id="ces">', "</section>", build_ces_section(ms, seed, report["stocks"], report.get("quote_only", [])))
+    doc = replace_tag_block(doc, r'<section class="mrSection ed28"\s+id="analysts">', "</section>", build_analysts_section(ms, analysis))
+    doc = replace_tag_block(doc, r'<section id="odds"[^>]*>', "</section>", build_odds_section(ms, analysis))
+    doc = replace_tag_block(doc, r'<section id="events"[^>]*>', "</section>", build_events_section(ms, analysis))
 
     # 更新 #companies 日期與則數文字
     story_cnt = len(analysis["stories"])
