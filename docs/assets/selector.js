@@ -184,6 +184,14 @@ const sectorQueries=new Map([
  ["nand","storage"],["nand/ssd","storage"],["nandflash","storage"],["nand快閃記憶體","storage"],
  ["儲存系統","storage-systems"],["低軌","leo"],["低軌衛星","leo"],["leo","leo"],["spacex","leo"],["spcx","leo"],...["輝達","輝達概念股","輝達晶片","輝達晶片受惠股","輝達受惠股","nvda","nvidia"].map(t=>[t,"nvidia"])
 ]);
+function twThemeBreadth(chosen){
+ if(!chosen)return "";
+ const rows=lab.stocks.filter(s=>s.groups.includes(chosen.id)&&Number.isFinite(s.changePct));
+ if(!rows.length)return "";
+ const avg=rows.reduce((sum,s)=>sum+s.changePct,0)/rows.length;
+ const up=rows.filter(s=>s.changePct>0).length,flat=rows.filter(s=>s.changePct===0).length,dn=rows.filter(s=>s.changePct<0).length;
+ return '<p class="twbreadth31">台股 '+esc(sessionDay)+' 平均 <b class="'+signClass(avg)+'">'+signed(Number(avg.toFixed(2)))+'%</b>　漲／平／跌　'+up+'／'+flat+'／'+dn+'</p>';
+}
 function render(){
  const chosen=groups.find(g=>g.id===state.theme);
  const showOptics=chosen?.id==="optics";
@@ -193,7 +201,7 @@ function render(){
  choose("themePick").value=state.theme;
  choose("q").placeholder=showOptics?"股名、代號或產品，如 FAU":"搜尋股名、代號或主要產品";
  choose("q").setAttribute("aria-label",choose("q").placeholder);
- choose("themeHead").innerHTML=chosen?'<h3>'+esc(chosen.id==="robot"?"機器人台股圖鑑":chosen.name)+'</h3>'+(chosen.id==="robot"?robotSummary():"")+'<p>'+esc(chosen.description)+'</p>'+(hasDatedQuotes?'<p class="currentFeed">'+quoteTime()+'</p>':'')+quoteGroup(chosen):'<h3>全部研究個股</h3><p>依 '+groups.length+' 組題材編排，各組按主要產品與具體分工收錄。選取題材可查看美股'+(hasDatedQuotes?'報價（'+quoteTime()+'）':'盤中')+'對照。</p>';
+ choose("themeHead").innerHTML=chosen?'<h3>'+esc(chosen.id==="robot"?"機器人台股圖鑑":chosen.name)+'</h3>'+(chosen.id==="robot"?robotSummary():"")+'<p>'+esc(chosen.description)+'</p>'+twThemeBreadth(chosen)+(hasDatedQuotes?'<p class="currentFeed">'+quoteTime()+'</p>':'')+quoteGroup(chosen):'<h3>全部研究個股</h3><p>依 '+groups.length+' 組題材編排，各組按主要產品與具體分工收錄。選取題材可查看美股'+(hasDatedQuotes?'報價（'+quoteTime()+'）':'盤中')+'對照。</p>';
  const chipLabels=Object.entries(filterLabels);
  if(chosen?.id==="robot")chipLabels.splice(3,0,["off","尚未站上"]);
  choose("chips").innerHTML=chipLabels.map(([k,v])=>'<button data-filter="'+k+'" aria-pressed="'+(state.filter===k)+'" class="'+(state.filter===k?'active':'')+'">'+v+'</button>').join("");
