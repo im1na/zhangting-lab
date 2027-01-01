@@ -1174,14 +1174,14 @@ def main() -> None:
     hero = analysis["hero"]
     doc = re.sub(
         r"<title>.*?</title>",
-        f"<title>{esc(rep_md)} 每日研究室｜{esc(hero['sub_headline'])}｜漲婷寶寶</title>",
+        f"<title>{esc(rep_md)} 盤前｜{esc(hero['sub_headline'])}｜1na研究室</title>",
         doc,
         count=1,
         flags=re.S,
     )
     doc = re.sub(
         r'<meta name="description" content="[^"]*">',
-        f'<meta name="description" content="漲婷寶寶每日研究室｜{esc(rep_md)} 盤前。{esc(hero["intro_1"])} {esc(hero["intro_2"])}">',
+        f'<meta name="description" content="1na研究室｜{esc(rep_md)} 盤前。{esc(hero["intro_1"])} {esc(hero["intro_2"])}">',
         doc,
         count=1,
     )
@@ -1192,7 +1192,7 @@ def main() -> None:
         '<div class="heroArt" aria-hidden="true"></div>'
         '<div class="wrap heroIn"><div class="heroText">'
         f'<p class="kicker"><i></i><time datetime="{esc(rep_date)}">{rep_dt.strftime("%Y.%m.%d")}　{rep_wd_en}　台股盤前</time></p>'
-        f'<h1 id="lab-title">漲婷寶寶 每日研究室<span>{esc(hero["sub_headline"])}</span></h1>'
+        f'<h1 id="lab-title">1na研究室<span>{esc(hero["sub_headline"])}</span></h1>'
         f'<p class="intro"><span>{esc(hero["intro_1"])}</span><span>{esc(hero["intro_2"])}</span></p>'
         '<div class="heroActions">'
         '<a href="#strength" class="pillhero">強勢股</a>'
@@ -1290,7 +1290,7 @@ def main() -> None:
     )
     doc = re.sub(
         r"<footer>.*?</footer>",
-        f'<footer><span><b>漲婷寶寶研究室</b>　{rep_dt.strftime("%Y.%m.%d")}</span>{prev_link}<a href="#market">重讀盤勢</a><a href="#top">回到頁首</a></footer>',
+        f'<footer><span><b>1na研究室</b>　{rep_dt.strftime("%Y.%m.%d")}</span>{prev_link}<a href="#market">重讀盤勢</a><a href="#top">回到頁首</a></footer>',
         doc,
         count=1,
         flags=re.S,

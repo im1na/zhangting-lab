@@ -46,7 +46,7 @@ REPORT_PATH = DATA_DIR / "latest_report.json"
 DEFAULT_MODEL = "gemini-2.5-flash"
 FALLBACK_MODELS = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
 
-SYSTEM_INSTRUCTION = """你是「漲婷寶寶每日研究室」資深台股與美股盤前研究編輯。
+SYSTEM_INSTRUCTION = """你是「1na研究室」資深台股與美股盤前研究編輯。
 請嚴格遵守以下研究紀律與寫作規範：
 1. 全面使用繁體中文（台灣金融用語），語氣冷靜、客觀、克制，不喊盤、不做保證收益或買賣建議。
 2. 嚴格防呆紀律：
@@ -216,7 +216,7 @@ def build_prompt_payload(seed: Dict[str, Any], snap: Dict[str, Any]) -> str:
         "news_feed": snap.get("news_feed", [])[:45],
     }
     return (
-        "請根據以下最新盤前數據與財經新聞，產出今日漲婷寶寶每日研究室的結構化盤前分析 JSON。\n"
+        "請根據以下最新盤前數據與財經新聞，產出今日 1na研究室 的結構化盤前分析 JSON。\n"
         "請盡可能從 news_feed 挑選 6 至 10 則對台股研究名單有影響的新聞（可將重要產業或美股供應鏈新聞合理對應到研究名單內的 1～4 檔代表股號），並依實情妥善標記「利多」、「利空」或「分歧」，每則均須使用 news_feed 的真實網址、絕不杜撰連結。\n\n"
         + json.dumps(compact, ensure_ascii=False)
     )
