@@ -236,6 +236,7 @@ function render(){
  choose("count").textContent=matches.length?'共 '+matches.length+' 檔 ｜ 顯示 '+(from+1)+'–'+Math.min(from+perPage,matches.length)+' 檔':'共 0 檔';
  choose("stocklist").innerHTML=matches.length?matches.slice(from,from+perPage).map(s=>'<button class="stock" data-stock="'+s.code+'" aria-label="查看 '+esc(s.code+' '+s.name)+'"><span><b>'+esc(s.name)+'</b><small>'+s.code+' · '+esc(s.market)+(s.extra?' · 補充股':'')+(s.market==='興櫃'?' · '+(s.code==='4980'?'11:35':s.code==='7415'?'14:00':'成交'):'')+(chosen?.id==="ai-glasses"?" · "+esc(s.eyewearStage):chosen&&chosen.id!=='nvidia'&&s.observation?.includes(chosen.id)?' · 延伸觀察':'')+'</small>'+segmentLabel(s,inRobotView?{id:"robot"}:chosen)+'</span><span class="price">'+displayPrice(s)+'<small class="'+(priorClose(s)?'priorClose':signClass(s.changePct))+'">'+(priorClose(s)?esc(s.lastTraded.label)+' 收盤':s.changePct==null?'未列示':signed(s.changePct)+'%')+'</small></span><span>'+status(s)+maLabel(s)+'</span><span class="more" aria-hidden="true">›</span></button>').join(""):'<p class="empty">這組條件沒有相符的個股。可切換題材或篩選條件。</p>';
  choose("pager").innerHTML=pages>1?'<button class="pageBtn" data-page="-1" '+(state.page===0?'disabled':'')+'>上一頁</button><span>'+(state.page+1)+' / '+pages+'</span><button class="pageBtn" data-page="1" '+(state.page===pages-1?'disabled':'')+'>下一頁</button>':'';
+ document.dispatchEvent(new CustomEvent("lab:render",{detail:{theme:state.theme,segment:state.segment}}));
 }
 const field=(label,val)=>'<div class="field"><small>'+esc(label)+'</small><b>'+esc(val)+'</b></div>';
 function spark(s){
