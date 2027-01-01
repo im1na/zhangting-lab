@@ -119,44 +119,6 @@ for (const button of sessionButtons) {
  choose("themeHead").before(box);mirror();window.addEventListener('hashchange',mirror);
 })();
 
-"use strict";
-(() => {
-  const issue = lab.chipPolicy;
-  const cards = choose('lawCards');
-  const filters = choose('lawFilters');
-  if (!issue?.impact || !cards || !filters) return;
-  const {impact, impactOrder: order} = issue;
-  const segments = [...new Set(order.map(code => impact[code].sector)), '全部'];
-  for (const code of order) {
-    const item = impact[code];
-    const card = document.createElement('article');
-    card.dataset.sector = item.sector;
-    const heading = esc(item.name) + ' <small>' + esc(code) + '</small>';
-    const stock = byCode.has(code) ? '<a href="#stock-' + esc(code) + '">' + heading + '</a>' : heading;
-    const detail = byCode.has(code)
-      ? '<a href="#stock-' + esc(code) + '" aria-label="查看' + esc(item.name) + '均線與籌碼">均線與籌碼</a>' : '';
-    card.innerHTML = '<div class="lawStock"><h4>' + stock + '</h4><b>' + esc(item.view) +
-      '</b></div><p class="lawAngle">' + esc(item.angle) + '</p>' + impactLines(item) +
-      '<div class="lawRefs">' + link(item.source[1], item.source[0]) + detail + '</div>';
-    cards.append(card);
-  }
-  function select(segment) {
-    for (const b of filters.children) b.setAttribute('aria-pressed', String(b.dataset.sector === segment));
-    for (const card of cards.children) card.hidden = segment !== '全部' && card.dataset.sector !== segment;
-    cards.classList.toggle('lawThree', segment === '設備商');
-  }
-  for (const segment of segments) {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.dataset.sector = segment;
-    b.setAttribute('aria-controls', cards.id);
-    b.textContent = segment === '焦點' ? '輝達、台積電' : segment === '全部' ? '全部 ' + order.length + ' 檔' : segment;
-    b.addEventListener('click', () => select(segment));
-    filters.append(b);
-  }
-  select(segments[0]);
-})();
-
 (() => {
  const board=choose('eight');
  board.addEventListener('click', (event)=>{
@@ -226,7 +188,7 @@ for (const button of sessionButtons) {
  jumpToComparison();
  const opened=new Set();
  window.addEventListener('beforeprint',()=>{
-  for(const fold of document.querySelectorAll('.fold28:not([open])')){opened.add(fold);fold.open=true;}
+  for(const fold of document.querySelectorAll('.fold28:not([open]), #intl-rows details:not([open])')){opened.add(fold);fold.open=true;}
  });
  window.addEventListener('afterprint',()=>{
   for(const el of opened)el.open=false;
@@ -252,13 +214,5 @@ for (const button of sessionButtons) {
  for(const b of buttons)b.addEventListener('click',()=>{
   board.dataset.mode=b.dataset.lens;
   for(const other of buttons)other.setAttribute('aria-pressed',String(other===b));
- });
- const expanded=new Set();
- window.addEventListener('beforeprint',()=>{
-  for(const d of board.querySelectorAll('details:not([open])')){expanded.add(d);d.open=true;}
- });
- window.addEventListener('afterprint',()=>{
-  for(const el of expanded)el.open=false;
-  expanded.clear();
  });
 })();

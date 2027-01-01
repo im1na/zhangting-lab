@@ -664,6 +664,36 @@ def fetch_pbr_and_revenue(trade_date_iso: str, status: Dict[str, Any]) -> Tuple[
     return pbr_map, rev_map
 
 
+def _parse_daytrade_rows(
+    rows: List[List[Any]],
+    quotes: Dict[str, Dict[str, Any]],
+    market: str,
+    source_url: str,
+    out: Dict[str, Dict[str, Any]],
+) -> int:
+    added = 0
+    for r in rows:
+        code = str(r[0]).strip()
+        if not re.match(r"^\d{4}$", code):
+            continue
+        dt_sh = parse_float(r[3])
+        q = quotes.get(code)
+        vol_lots = q.get("volLots") if q else None
+        if dt_sh is None or not vol_lots or vol_lots <= 0:
+            continue
+        out[code] = {
+            "code": code,
+            "name": str(r[1]).strip(),
+            "market": market,
+            "dt_lots": round(dt_sh / 1000.0),
+            "vol_lots": round(vol_lots),
+            "ratio": round(min(100.0, (dt_sh / (vol_lots * 1000.0)) * 100.0), 2),
+            "source": source_url,
+        }
+        added += 1
+    return added
+
+
 def fetch_day_trading(
     trade_date_iso: str,
     twse_quotes: Dict[str, Dict[str, Any]],
@@ -676,69 +706,26 @@ def fetch_day_trading(
     d_twse = trade_date_iso.replace("-", "")
     d_tpex = trade_date_iso.replace("-", "/")
 
-    # 1. TWSE TWTB4U
-    try:
-        j = http_get_json(f"https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U?date={d_twse}&response=json")
-        tables = j.get("tables") or []
-        if len(tables) >= 1 and tables[0].get("data"):
-            market_stats["twse_ratio"] = parse_float(tables[0]["data"][0][1])
-        if len(tables) >= 2 and tables[1].get("data"):
-            for r in tables[1]["data"]:
-                code = str(r[0]).strip()
-                name = str(r[1]).strip()
-                if not re.match(r"^\d{4}$", code):
-                    continue
-                dt_sh = parse_float(r[3])
-                q = twse_quotes.get(code)
-                vol_lots = q.get("volLots") if q else None
-                if dt_sh is None or not vol_lots or vol_lots <= 0:
-                    continue
-                dt_lots = round(dt_sh / 1000.0)
-                ratio = round(min(100.0, (dt_sh / (vol_lots * 1000.0)) * 100.0), 2)
-                dt_by_code[code] = {
-                    "code": code,
-                    "name": name,
-                    "market": "上市",
-                    "dt_lots": dt_lots,
-                    "vol_lots": round(vol_lots),
-                    "ratio": ratio,
-                    "source": "https://www.twse.com.tw/zh/trading/day-trading/twtb4u.html",
-                }
-        status["twse_daytrade"] = {"ok": True, "count": sum(1 for v in dt_by_code.values() if v["market"] == "上市")}
-    except Exception as exc:
-        status["twse_daytrade"] = {"ok": False, "error": str(exc)}
-
-    # 2. TPEx intraday/stat
-    try:
-        j = http_get_json(f"https://www.tpex.org.tw/www/zh-tw/intraday/stat?type=Daily&date={d_tpex}&response=json")
-        tables = j.get("tables") or []
-        if len(tables) >= 1 and tables[0].get("data"):
-            market_stats["tpex_ratio"] = parse_float(tables[0]["data"][0][1])
-        if len(tables) >= 2 and tables[1].get("data"):
-            for r in tables[1]["data"]:
-                code = str(r[0]).strip()
-                name = str(r[1]).strip()
-                if not re.match(r"^\d{4}$", code):
-                    continue
-                dt_sh = parse_float(r[3])
-                q = tpex_quotes.get(code)
-                vol_lots = q.get("volLots") if q else None
-                if dt_sh is None or not vol_lots or vol_lots <= 0:
-                    continue
-                dt_lots = round(dt_sh / 1000.0)
-                ratio = round(min(100.0, (dt_sh / (vol_lots * 1000.0)) * 100.0), 2)
-                dt_by_code[code] = {
-                    "code": code,
-                    "name": name,
-                    "market": "上櫃",
-                    "dt_lots": dt_lots,
-                    "vol_lots": round(vol_lots),
-                    "ratio": ratio,
-                    "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/day-trading/statistics/day.html",
-                }
-        status["tpex_daytrade"] = {"ok": True, "count": sum(1 for v in dt_by_code.values() if v["market"] == "上櫃")}
-    except Exception as exc:
-        status["tpex_daytrade"] = {"ok": False, "error": str(exc)}
+    sources = [
+        ("twse_daytrade", "twse_ratio", "上市", twse_quotes,
+         f"https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U?date={d_twse}&response=json",
+         "https://www.twse.com.tw/zh/trading/day-trading/twtb4u.html"),
+        ("tpex_daytrade", "tpex_ratio", "上櫃", tpex_quotes,
+         f"https://www.tpex.org.tw/www/zh-tw/intraday/stat?type=Daily&date={d_tpex}&response=json",
+         "https://www.tpex.org.tw/zh-tw/mainboard/trading/day-trading/statistics/day.html"),
+    ]
+    for skey, mkey, market, quotes, api_url, page_url in sources:
+        try:
+            j = http_get_json(api_url)
+            tables = j.get("tables") or []
+            if len(tables) >= 1 and tables[0].get("data"):
+                market_stats[mkey] = parse_float(tables[0]["data"][0][1])
+            cnt = 0
+            if len(tables) >= 2 and tables[1].get("data"):
+                cnt = _parse_daytrade_rows(tables[1]["data"], quotes, market, page_url, dt_by_code)
+            status[skey] = {"ok": True, "count": cnt}
+        except Exception as exc:
+            status[skey] = {"ok": False, "error": str(exc)}
 
     qualified_all = [v for v in dt_by_code.values() if v["vol_lots"] >= 1000]
     qualified_all.sort(key=lambda x: (-x["ratio"], -x["vol_lots"]))
@@ -770,14 +757,7 @@ def compute_strength_and_activity(
         chg = s.get("changePct")
         vol = s.get("volLots") or 0
         weekly = round(((tr[-1] - tr[-6]) / tr[-6]) * 100.0, 2) if (len(tr) >= 6 and tr[-6]) else None
-        # 計算下一交易日站穩三線之最小整數/合法報價門檻
-        next_th = None
-        if len(tr) >= 20 and s.get("market") != "興櫃":
-            cands = []
-            for n in (5, 10, 20):
-                tail_sum = sum(tr[-(n - 1):])
-                cands.append(tail_sum / (n - 1))
-            next_th = next_valid_tw_tick_above(max(cands))
+        next_th = s.get("nextTarget")
         dt_rec = dt_by_code.get(s["code"])
         enriched.append({
             "code": s["code"],
@@ -878,6 +858,25 @@ KNOWN_OVERNIGHT_BROKERS = [
 KNOWN_OVERNIGHT_NAMES = {name for _, name, _ in KNOWN_OVERNIGHT_BROKERS} | {
     "國票敦北", "富邦嘉義", "群益金鼎大安", "元大府城", "凱基市政", "元富城東", "美林", "美商高盛", "摩根大通",
 }
+
+
+YAHOO_BROKER_ROW_RE = re.compile(
+    r'<span class="W\(34%\) Ta\(s\)">([^<]+)</span>'
+    r'<span[^>]*>([\d,]+)</span>'
+    r'<span[^>]*>([\d,]+)</span>'
+    r'<span[^>]*>([+\-]?\d[\d,]*)</span>'
+)
+
+
+def fetch_yahoo_brokers(code: str) -> Tuple[str, List[Tuple[str, int]]]:
+    """抓取 Yahoo 股市單檔個股買賣超分點列表，回傳 (url, [(分點名, 淨張數), ...])。"""
+    y_url = f"https://tw.stock.yahoo.com/quote/{code}/broker-trading"
+    y_html = http_get_text(y_url, timeout=15)
+    parsed = [
+        (bname.strip(), int(net_s.replace(",", "").replace("+", "")))
+        for bname, _b, _s, net_s in YAHOO_BROKER_ROW_RE.findall(y_html)
+    ]
+    return y_url, parsed
 
 
 def fetch_overnight_brokers(
@@ -993,23 +992,10 @@ def fetch_overnight_brokers(
         vol_lots = float(s.get("volLots") or 0)
         try:
             time.sleep(0.15)
-            y_url = f"https://tw.stock.yahoo.com/quote/{code}/broker-trading"
-            y_html = http_get_text(y_url, timeout=15)
+            y_url, rows = fetch_yahoo_brokers(code)
             yahoo_ok += 1
-            # 解析分點列：<span class="W(34%) Ta(s)">凱基台北</span><span>買</span><span>賣</span><span>淨</span>
-            rows = re.findall(
-                r'<span class="W\(34%\) Ta\(s\)">([^<]+)</span>'
-                r'<span[^>]*>([\d,]+)</span>'
-                r'<span[^>]*>([\d,]+)</span>'
-                r'<span[^>]*>([+\-]?\d[\d,]*)</span>',
-                y_html,
-            )
-            for bname, _buy_s, _sell_s, net_s in rows:
-                bname = bname.strip()
-                net_lots = int(net_s.replace(",", "").replace("+", ""))
-                if net_lots <= 0:
-                    continue
-                if bname not in KNOWN_OVERNIGHT_NAMES:
+            for bname, net_lots in rows:
+                if net_lots <= 0 or bname not in KNOWN_OVERNIGHT_NAMES:
                     continue
                 amt_ntd = net_lots * 1000.0 * close
                 vol_pct = round((net_lots / vol_lots) * 100.0, 1) if vol_lots > 0 else None
@@ -1055,20 +1041,8 @@ def fetch_overnight_brokers(
             cur_pct = cur_s.get("changePct") if cur_s else None
             try:
                 time.sleep(0.15)
-                y_url = f"https://tw.stock.yahoo.com/quote/{pcode}/broker-trading"
-                y_html = http_get_text(y_url, timeout=15)
-                rows = re.findall(
-                    r'<span class="W\(34%\) Ta\(s\)">([^<]+)</span>'
-                    r'<span[^>]*>([\d,]+)</span>'
-                    r'<span[^>]*>([\d,]+)</span>'
-                    r'<span[^>]*>([+\-]?\d[\d,]*)</span>',
-                    y_html,
-                )
-                matched_net = None
-                for bname, _b, _s, net_s in rows:
-                    if bname.strip() == pbroker:
-                        matched_net = int(net_s.replace(",", "").replace("+", ""))
-                        break
+                y_url, rows = fetch_yahoo_brokers(pcode)
+                matched_net = next((nl for bn, nl in rows if bn == pbroker), None)
                 if matched_net is not None:
                     amt = abs(matched_net) * 1000.0 * float(cur_close or 0)
                     prev_sell_checks.append({

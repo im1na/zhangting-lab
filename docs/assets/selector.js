@@ -260,19 +260,6 @@ function analysisLinks21(j){
    url.startsWith("#")?'<a href="'+esc(url)+'">'+esc(label)+'</a>':link(url,label)
  ).join("");
 }
-function impactLines(item){
- return '<div class="impactLines">'+[['利多',item.up],['利空',item.dn],['追蹤',item.watch]].map(([label,value])=>
-   '<p><b>'+label+'</b><span>'+esc(value)+'</span></p>'
- ).join("")+'</div>';
-}
-function stockImpact(s){
- const issue=lab.chipPolicy?.impact?.[s.code]?lab.chipPolicy:null;
- if(!issue)return "";
- const item=issue.impact[s.code];
- return '<aside class="lawDetail"><h3>晶片管制案 · '+esc(item.view)+'</h3>'+
-   '<strong>'+esc(item.angle)+'</strong>'+impactLines(item)+'<div class="lawRefs">'+
-   link(issue.url,"路透｜法案進度")+link(item.source[1],item.source[0])+'</div></aside>';
-}
 function related(s){
  const links=lab.stories.filter(j=>j.codes.includes(s.code)).map(j=>["item-"+j.key,j.title]);
  for(const item of (lab.intl28||[]))if((item.codes||[]).includes(s.code))links.push([item.id,item.title]);
@@ -301,7 +288,7 @@ function details(s){
  const roleHTML=roleOrder.length?roleOrder.map(g=>'<div class="verified21"><div><b>'+esc(themeName(g))+(g==="nvidia"?" · "+esc(s.segments.nvidia)+" · "+esc(s.nvBasis):"")+(["memory","storage","leo","packtest","pqc","cybersecurity","ai-glasses","robot"].includes(g)&&s.segments?.[g]?' · '+esc(s.segments[g]):'')+(g==="robot"?" · "+esc(s.robotStage):g==="ai-glasses"?" · "+esc(s.eyewearStage):s.observation?.includes(g)?" · 延伸觀察":"")+'</b>'+link(s.roleSources[g],"查核來源")+'</div><span>'+esc(s.roles[g])+'</span></div>').join(""):s.standalone?'<div class="verified21"><div><b>'+esc(s.standalone.sector||"自動化設備")+'</b>'+link(s.standalone.source,"查核來源")+'</div><span>'+esc(s.standalone.role)+'</span></div>':'<p class="dtmuted">'+esc(s.newsRole||'')+' 本期新聞提及，未列入選股與題材統計。</p>';
  const rev=s.revenue==null?'尚未查得公告':(s.revenue>0 && s.revenue<1000000?num(s.revenue/10000,1)+' 萬元':num(s.revenue/100000000,5)+' 億元');
  const roleLinks=(s.sourceNotes||[]).map(([label,url])=>link(url,label)).join("");const priceClass=signClass(s.changePct);
- choose("detailbody").innerHTML='<div class="dtlead"><div><small class="dtmuted">'+s.code+' · '+esc(s.market)+'</small><h2 id="detailname">'+esc(s.name)+'</h2></div><div class="dtprice">'+'<b>'+(s.close==null&&!priorClose(s)?'無收盤資料':displayPrice(s)+' 元')+'</b><small class="'+priceClass+'">'+(priorClose(s)?esc(s.lastTraded.label)+' 最後收盤':s.changePct==null?'':signed(s.changePct)+'%')+'</small></div></div><p class="dtmuted">'+sessionDay+(priorClose(s)?' 減資換股停牌':alt?' 興櫃可查成交'+(s.code==='4980'?' 11:35':s.code==='7415'?' 14:00':'')+'，漲跌幅相較前一日均價':s.close==null?' 無有效價格':' 收盤')+'</p><div>'+maLabel(s)+status(s)+'</div>'+profile28(s)+cesDetail(s)+stockImpact(s)+'<h3 class="dtsection">台股業務與題材</h3><div class="dtbody">'+roleHTML+'</div>'+spark(s)+
+ choose("detailbody").innerHTML='<div class="dtlead"><div><small class="dtmuted">'+s.code+' · '+esc(s.market)+'</small><h2 id="detailname">'+esc(s.name)+'</h2></div><div class="dtprice">'+'<b>'+(s.close==null&&!priorClose(s)?'無收盤資料':displayPrice(s)+' 元')+'</b><small class="'+priceClass+'">'+(priorClose(s)?esc(s.lastTraded.label)+' 最後收盤':s.changePct==null?'':signed(s.changePct)+'%')+'</small></div></div><p class="dtmuted">'+sessionDay+(priorClose(s)?' 減資換股停牌':alt?' 興櫃可查成交'+(s.code==='4980'?' 11:35':s.code==='7415'?' 14:00':'')+'，漲跌幅相較前一日均價':s.close==null?' 無有效價格':' 收盤')+'</p><div>'+maLabel(s)+status(s)+'</div>'+profile28(s)+cesDetail(s)+'<h3 class="dtsection">台股業務與題材</h3><div class="dtbody">'+roleHTML+'</div>'+spark(s)+
  (hasDatedQuotes&&!priorClose(s)&&!(alt&&s.above==null)?'<div class="dtfields">'+[5,10,20].map(n=>field(n+' 日均線',s['ma'+n]==null?'資料不足':num(s['ma'+n],4)+' 元')).join('')+'</div>':'')+
  (s.maNote?'<p class="dtmuted">'+esc(s.maNote)+'</p>':'')+
  (s.nextTarget!=null?'<div class="dtfields">'+field(sessionDay+' 靜態門檻',num(s.staticTarget)+' 元')+field('次日試算門檻',num(s.nextTarget)+' 元')+'</div><p class="dtmuted">'+(!s.above&&s.gapPct!=null?'收盤距 '+sessionDay+' 門檻尚差 '+num(s.gap)+' 元（'+num(s.gapPct)+'%）。':'')+'下一交易日收盤若達 '+num(s.nextTarget)+' 元，即高於含當天價格的三條均線。'+(s.nextLimit&&s.nextTarget>s.nextLimit?'此價高於次日漲停價 '+num(s.nextLimit)+' 元，一般漲跌幅內無法達到。':'')+'</p>':(!s.above&&s.gapPct!=null?'<p class="dtmuted">相對 '+sessionDay+' 均線，股價需達 '+num(s.staticTarget)+' 元，尚差 '+num(s.gap)+' 元（'+num(s.gapPct)+'%）。</p>':''))+

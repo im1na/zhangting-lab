@@ -64,6 +64,18 @@ def sign_class(val: Optional[float]) -> str:
     return "pos" if val > 0 else "neg"
 
 
+def iso_to_md(iso_date: str) -> str:
+    return "/".join(str(int(x)) for x in iso_date.split("-")[1:])
+
+
+def render_more_rows_btn(total_rows: int, limit: int = 10) -> str:
+    extra = total_rows - limit
+    if extra <= 0:
+        return ""
+    lbl = f"展開其餘 {extra} 檔（共 {total_rows} 檔）"
+    return f'<button type="button" class="moreRowsBtn" data-expanded="0" data-label-more="{esc(lbl)}">{esc(lbl)}</button>'
+
+
 def replace_tag_block(doc: str, start_pat: str, end_tag: str, replacement: str) -> str:
     """精準替換單一 HTML 區塊（以 start_pat 起始至對應的結束標籤）。"""
     m = re.search(start_pat, doc)
@@ -135,7 +147,7 @@ def build_weekend_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
     cards = wk.get("cards") or []
     if not cards:
         return '<section class="mrSection ed28" id="weekend" hidden></section>'
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
+    rep_md = iso_to_md(ms["report_date"])
     card_html = []
     for idx, c in enumerate(cards):
         tone = c.get("tone", "分歧")
@@ -215,13 +227,6 @@ def build_strength_section(ms: Dict[str, Any], strength: Dict[str, Any]) -> str:
             )
         return "".join(out)
 
-    def more_btn(rows: List[Dict[str, Any]], limit: int = 10) -> str:
-        extra = len(rows) - limit
-        if extra <= 0:
-            return ""
-        lbl = f"展開其餘 {extra} 檔（共 {len(rows)} 檔）"
-        return f'<button type="button" class="moreRowsBtn" data-expanded="0" data-label-more="{esc(lbl)}">{esc(lbl)}</button>'
-
     thead = (
         '<thead><tr><th scope="col">股票</th><th scope="col">收盤</th><th scope="col">日漲跌</th>'
         '<th scope="col">五日漲跌</th><th scope="col">法人淨額（張）</th><th scope="col">投信（張）</th>'
@@ -247,10 +252,10 @@ def build_strength_section(ms: Dict[str, Any], strength: Dict[str, Any]) -> str:
         f'<button type="button" data-show28="force-2" aria-controls="force-2" aria-pressed="false">剛站上 {len(f_just)} 檔</button>'
         '<button type="button" data-show28="force-3" aria-controls="force-3" aria-pressed="false">五日漲幅前十</button>'
         "</div>"
-        f'<div class="panel28" id="force-0" aria-label="量價強勢" role="region"><table class="tbl28 power28">{thead}<tbody>{render_rows(f0)}</tbody></table>{more_btn(f0)}</div>'
-        f'<div class="panel28" id="force-1" aria-label="強勢股法人買超" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f1)}</tbody></table>{more_btn(f1)}</div>'
-        f'<div class="panel28" id="force-2" aria-label="剛站上三線強勢股" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f_just)}</tbody></table>{more_btn(f_just)}</div>'
-        f'<div class="panel28" id="force-3" aria-label="研究名單五日漲幅前十" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f2)}</tbody></table>{more_btn(f2)}</div>'
+        f'<div class="panel28" id="force-0" aria-label="量價強勢" role="region"><table class="tbl28 power28">{thead}<tbody>{render_rows(f0)}</tbody></table>{render_more_rows_btn(len(f0))}</div>'
+        f'<div class="panel28" id="force-1" aria-label="強勢股法人買超" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f1)}</tbody></table>{render_more_rows_btn(len(f1))}</div>'
+        f'<div class="panel28" id="force-2" aria-label="剛站上三線強勢股" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f_just)}</tbody></table>{render_more_rows_btn(len(f_just))}</div>'
+        f'<div class="panel28" id="force-3" aria-label="研究名單五日漲幅前十" role="region" hidden><table class="tbl28 power28">{thead}<tbody>{render_rows(f2)}</tbody></table>{render_more_rows_btn(len(f2))}</div>'
         "</div></section>"
     )
 
@@ -420,13 +425,6 @@ def build_daytrade_section(ms: Dict[str, Any], daytrade: Dict[str, Any], stocks:
             )
         return "".join(out)
 
-    def dt_more_btn(rows: List[Dict[str, Any]], limit: int = 10) -> str:
-        extra = len(rows) - limit
-        if extra <= 0:
-            return ""
-        lbl = f"展開其餘 {extra} 檔（共 {len(rows)} 檔）"
-        return f'<button type="button" class="moreRowsBtn" data-expanded="0" data-label-more="{esc(lbl)}">{esc(lbl)}</button>'
-
     lead_txt = (
         f'{top8[0]["name"]}（{top8[0]["ratio"]:.2f}%）、{top8[1]["name"]}（{top8[1]["ratio"]:.2f}%）居當沖比前二'
         if len(top8) >= 2
@@ -453,8 +451,8 @@ def build_daytrade_section(ms: Dict[str, Any], daytrade: Dict[str, Any], stocks:
         f'<button type="button" data-show28="turn-2" aria-controls="turn-2" aria-pressed="false">強勢股交集 ({len(overlap)})</button>'
         "</div>"
         f'<div class="panel28" id="turn-0" aria-label="上市櫃普通股" role="region"><p class="ex28">上市櫃普通股（成交 ≥ 1,000 張），依證交所 TWTB4U 與櫃買中心官方當沖統計計算。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(top8)}</tbody></table></div>'
-        f'<div class="panel28" id="turn-1" aria-label="上市前二十名" role="region" hidden><p class="ex28">上市普通股（成交 ≥ 1,000 張），按現股當沖比由高至低排序。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(top20)}</tbody></table>{dt_more_btn(top20)}</div>'
-        f'<div class="panel28" id="turn-2" aria-label="強勢股當沖交集" role="region" hidden><p class="ex28">研究名單強勢股同步對應官方現股當沖比，區分波段法人買盤與短線沖銷股。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(overlap, is_overlap=True)}</tbody></table>{dt_more_btn(overlap)}</div>'
+        f'<div class="panel28" id="turn-1" aria-label="上市前二十名" role="region" hidden><p class="ex28">上市普通股（成交 ≥ 1,000 張），按現股當沖比由高至低排序。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(top20)}</tbody></table>{render_more_rows_btn(len(top20))}</div>'
+        f'<div class="panel28" id="turn-2" aria-label="強勢股當沖交集" role="region" hidden><p class="ex28">研究名單強勢股同步對應官方現股當沖比，區分波段法人買盤與短線沖銷股。</p><table class="tbl28 day28">{thead}<tbody>{render_dt_rows(overlap, is_overlap=True)}</tbody></table>{render_more_rows_btn(len(overlap))}</div>'
         "</div>"
         '<div class="mrSources">'
         '<a target="_blank" rel="noopener noreferrer" href="https://www.twse.com.tw/zh/trading/day-trading/twtb4u.html">證交所｜現股當沖 TWTB4U</a>'
@@ -468,7 +466,7 @@ def build_analysts_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
     cards = an.get("cards") or []
     if not cards:
         return '<section class="mrSection ed28" id="analysts" hidden></section>'
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
+    rep_md = iso_to_md(ms["report_date"])
     items_html = []
     for c in cards[:6]:
         lnk = (
@@ -499,7 +497,7 @@ def build_international_section(ms: Dict[str, Any], analysis: Dict[str, Any], st
     cards = intl.get("cards") or []
     if not cards:
         return '<section class="mrSection ed28" id="international" hidden></section>'
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
+    rep_md = iso_to_md(ms["report_date"])
     name_by_code = {s["code"]: s["name"] for s in stocks}
 
     nav_links = "".join(f'<a href="#{esc(c["id"])}">{esc(c.get("meta", "").split()[-1] or c["title"][:6])}</a>' for c in cards)
@@ -716,7 +714,7 @@ def build_market_section(ms: Dict[str, Any], taiex_20d: List[float], analysis: D
     calc = ms["taiex_calc"]
     th = calc["thresholds"]
     tw_md = ms["tw_trade_day_md"]
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
+    rep_md = iso_to_md(ms["report_date"])
 
     close_int = round(ms["taiex_close"])
     ma10_min = th.get("ma10_min_close") or close_int
@@ -800,32 +798,6 @@ def build_market_section(ms: Dict[str, Any], taiex_20d: List[float], analysis: D
     )
 
 
-def build_policy_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
-    cards = []
-    for st in analysis.get("policy", []):
-        stamp = st.get("stamp", "")
-        tone = st.get("stamp_tone") or ("利多" if "創高" in stamp or "初審" in stamp or "利多" in stamp else "分歧")
-        cap = st.get("caption", "").replace(stamp, "").strip()
-        ps = "".join(f"<p>{esc(p)}</p>" for p in st.get("paragraphs", []))
-        tags = "".join(f'<a href="{esc(l["href"])}">{esc(l["label"])}</a>' for l in st.get("links", []) if not l.get("is_external"))
-        srcs = "".join(f'<a href="{esc(l["href"])}" target="_blank" rel="noopener noreferrer">{esc(l["label"])}</a>' for l in st.get("links", []) if l.get("is_external"))
-        cards.append(
-            '<article class="story">'
-            f'<div class="storycap"><small>{esc(cap)}</small><b class="stamp s{esc(tone)}">{esc(stamp)}</b></div>'
-            f'<h3>{esc(st.get("title", ""))}</h3>{ps}'
-            + (f'<div class="stocktags">{tags}</div>' if tags else "")
-            + (f'<div class="mrSources">{srcs}</div>' if srcs else "")
-            + "</article>"
-        )
-    return (
-        '<section class="mrSection " id="policy">'
-        f'<div class="mrHeading"><p class="eyebrow">TAIWAN　/　{esc(rep_md.replace("/", "."))} 盤前</p><h2>台灣政策與產業數據</h2></div>'
-        f'<div class="stories">{"".join(cards)}</div>'
-        "</section>"
-    )
-
-
 def build_events_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
     ev = analysis.get("events", {})
     today_iso = ms["report_date"]
@@ -862,7 +834,7 @@ def build_events_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
 
 
 def build_odds_section(ms: Dict[str, Any], analysis: Dict[str, Any]) -> str:
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
+    rep_md = iso_to_md(ms["report_date"])
     bets = []
     for c in ms.get("odds", []):
         prob = str(c.get("probability", "0%"))
@@ -933,7 +905,7 @@ def build_flows_section(ms: Dict[str, Any]) -> str:
 
 def build_fund_section(ms: Dict[str, Any], stats: Dict[str, Any], stocks: List[Dict[str, Any]]) -> str:
     tw_md = ms["tw_trade_day_md"]
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
+    rep_md = iso_to_md(ms["report_date"])
     mg = ms["margin"]
     bal = mg.get("balance_billion")
     prev_bal = mg.get("prev_balance_billion")
@@ -1057,7 +1029,7 @@ def build_groups22_section(ms: Dict[str, Any], g51: Dict[str, Any]) -> str:
 
 
 def build_eight_section(ms: Dict[str, Any], seed: Dict[str, Any], sessions: Dict[str, Any]) -> str:
-    rep_md = "/".join(str(int(x)) for x in ms["report_date"].split("-")[1:])
+    rep_md = iso_to_md(ms["report_date"])
     cards = []
     svg_funnel = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v5l-4 2v-7Z"/></svg>'
     for item in seed["us_watchlist"]["eight_showcase"]:
@@ -1156,7 +1128,6 @@ def main() -> None:
         "directPeers": seed["us_watchlist"]["directPeers"],
         "groupPeers": seed["us_watchlist"]["groupPeers"],
         "intraday": {},
-        "chipPolicy": analysis["evergreen"]["chip_law"]["chip_policy"],
         "nvidiaSegments": seed["nvidiaSegments"],
         "activity28": report.get("activity28", {}),
         "intl28": analysis.get("international", {}).get("intl28", []),

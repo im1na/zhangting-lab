@@ -88,29 +88,12 @@ def build_response_schema():
         topic: str = ""
         also: str = ""
 
-    class PolicyStory(BaseModel):
-        caption: str
-        stamp: str
-        stamp_tone: Literal["利多", "利空", "分歧"]
-        title: str
-        body: str
-        source_label: str
-        source_url: str
-
     class CalendarDayUpdate(BaseModel):
         date: str
         weekday: str
         status: Literal["開市", "休市"]
         title: str
         description: str
-
-    class EvergreenUpdate(BaseModel):
-        has_major_update: bool
-        heading: str = ""
-        summary: str = ""
-        note: str = ""
-        source_label: str = ""
-        source_url: str = ""
 
     class WeekendCard(BaseModel):
         caption: str
@@ -308,18 +291,11 @@ def build_fallback_analysis(seed: Dict[str, Any], snap: Dict[str, Any], reason: 
             ],
         },
         "stories": eg["stories_baseline"],
-        "policy": eg["policy_baseline"]["stories"],
         "events": eg["events_baseline"],
         "weekend": eg.get("weekend_baseline", {}),
         "analysts": eg.get("analysts_baseline", {}),
         "international": eg.get("international_baseline", {}),
         "evergreen": {
-            "ant": eg["ant"],
-            "satellite": eg["satellite"],
-            "huang": eg["huang"],
-            "chip_law": eg["chip_law"],
-            "yearend": eg["yearend"],
-            "themes27": eg["themes27"],
             "odds_macro_cards": eg["odds_baseline"]["macro_cards"],
         },
         "week": eg["week_baseline"],
@@ -385,8 +361,6 @@ def main() -> None:
             eg = copy.deepcopy(seed["evergreen_topics"])
             valid_codes = {s["code"] for s in snap["stocks"]}
             valid_themes = {g["id"] for g in seed["groups"]} | {"nvidia"}
-
-            policy_out = eg["policy_baseline"]["stories"]
 
             events_out = copy.deepcopy(eg["events_baseline"])
             if parsed.get("events_has_update") and parsed.get("calendar_days"):
@@ -483,18 +457,11 @@ def main() -> None:
                     "scenarios": parsed["scenarios"],
                 },
                 "stories": stories_clean,
-                "policy": policy_out,
                 "events": events_out,
                 "weekend": weekend_out,
                 "analysts": analysts_out,
                 "international": intl_out,
                 "evergreen": {
-                    "ant": eg["ant"],
-                    "satellite": eg["satellite"],
-                    "huang": eg["huang"],
-                    "chip_law": eg["chip_law"],
-                    "yearend": eg["yearend"],
-                    "themes27": eg["themes27"],
                     "odds_macro_cards": eg["odds_baseline"]["macro_cards"],
                 },
                 "week": eg["week_baseline"],
