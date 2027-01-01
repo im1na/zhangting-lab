@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "fetch_status": {
-    "run_at_taipei": "2027-01-01T07:03:34.225526+08:00",
+    "run_at_taipei": "2027-01-02T07:01:48.514170+08:00",
     "offline": false,
     "twse_taiex": {
       "ok": true,
@@ -104,13 +104,13 @@
     },
     "overnight_t1_check": {
       "ok": true,
-      "prev_date": "2026-12-30",
-      "checked": 8
+      "prev_date": "2026-12-31",
+      "checked": 0
     }
   },
   "market_summary": {
-    "report_date": "2027-01-01",
-    "report_updated_taipei": "07:03",
+    "report_date": "2027-01-02",
+    "report_updated_taipei": "07:01",
     "tw_trade_date": "2026-12-31",
     "tw_trade_day_md": "12/31",
     "us_trade_date": "2026-12-31",
@@ -143,7 +143,7 @@
     "tsmc_change": -25.0,
     "tsmc_change_pct": -1.15,
     "tsmc_low": 2135.0,
-    "usd_twd": 33.114,
+    "usd_twd": 33.067,
     "usd_twd_note": "最新即期匯率參考",
     "futures": {
       "contract": "1 月合約",
@@ -152,7 +152,7 @@
       "night_change_pct": -1.31,
       "day_close": 37391,
       "day_settlement": 37364,
-      "timestamp": "1/01 07:03"
+      "timestamp": "1/02 07:02"
     },
     "insti_totals_billion": {
       "foreign": -214.71,
@@ -28545,9 +28545,9 @@
       "afterQuotes": [
         [
           "MU",
-          -0.32,
-          677.83,
-          "07:00"
+          -0.65,
+          675.62,
+          "08:55"
         ],
         [
           "SKHY",
@@ -28600,9 +28600,9 @@
       "afterQuotes": [
         [
           "SNDK",
-          -0.08,
-          83.7,
-          "07:00"
+          -0.14,
+          83.65,
+          "08:55"
         ],
         [
           "SIMO",
@@ -28759,9 +28759,9 @@
       "afterQuotes": [
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ],
         [
           "MRVL",
@@ -28834,8 +28834,8 @@
         ],
         [
           "CSCO",
-          -2.23,
-          134.31
+          0.36,
+          131.09
         ],
         [
           "UI",
@@ -28876,8 +28876,8 @@
         ],
         [
           "CSCO",
-          -2.23,
-          134.31
+          0.36,
+          131.09
         ],
         [
           "UI",
@@ -28922,9 +28922,9 @@
         ],
         [
           "CSCO",
-          0.0,
-          134.31,
-          "收盤"
+          0.13,
+          131.26,
+          "05:22"
         ],
         [
           "UI",
@@ -29223,8 +29223,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -29250,8 +29250,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -29280,7 +29280,7 @@
         [
           "FLEX",
           0.0,
-          85.96,
+          85.97,
           "收盤"
         ],
         [
@@ -29433,15 +29433,15 @@
       "afterQuotes": [
         [
           "NVDA",
-          0.02,
-          134.88,
-          "07:00"
+          -0.3,
+          134.45,
+          "08:55"
         ],
         [
           "AMD",
-          -0.02,
-          466.29,
-          "07:00"
+          -0.29,
+          465.01,
+          "08:55"
         ],
         [
           "INTC",
@@ -29451,9 +29451,9 @@
         ],
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ],
         [
           "MRVL",
@@ -29506,9 +29506,9 @@
         ],
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ]
       ]
     },
@@ -29992,8 +29992,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -30039,8 +30039,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -30056,15 +30056,15 @@
       "afterQuotes": [
         [
           "NVDA",
-          0.02,
-          134.88,
-          "07:00"
+          -0.3,
+          134.45,
+          "08:55"
         ],
         [
           "AMD",
-          -0.02,
-          466.29,
-          "07:00"
+          -0.29,
+          465.01,
+          "08:55"
         ],
         [
           "DELL",
@@ -30093,7 +30093,7 @@
         [
           "FLEX",
           0.0,
-          85.96,
+          85.97,
           "收盤"
         ],
         [
@@ -30226,9 +30226,9 @@
         ],
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ],
         [
           "MRVL",
@@ -30238,9 +30238,9 @@
         ],
         [
           "NVDA",
-          0.02,
-          134.88,
-          "07:00"
+          -0.3,
+          134.45,
+          "08:55"
         ]
       ]
     },
@@ -30520,9 +30520,9 @@
       "afterQuotes": [
         [
           "TSM",
-          0.0,
-          339.09,
-          "07:03"
+          -0.1,
+          338.76,
+          "08:55"
         ],
         [
           "UMC",
@@ -31164,9 +31164,9 @@
       "pct": -1.33,
       "prior": 136.67,
       "ah": [
-        134.88,
-        0.02,
-        "07:00"
+        134.45,
+        -0.3,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/nvda/history/",
       "ahurl": "https://stockanalysis.com/stocks/nvda/"
@@ -31176,9 +31176,9 @@
       "pct": -1.74,
       "prior": 393.69,
       "ah": [
-        387.75,
-        0.23,
-        "07:00"
+        387.07,
+        0.06,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/avgo/history/",
       "ahurl": "https://stockanalysis.com/stocks/avgo/"
@@ -31188,9 +31188,9 @@
       "pct": -2.61,
       "prior": 698.22,
       "ah": [
-        677.83,
-        -0.32,
-        "07:00"
+        675.62,
+        -0.65,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/mu/history/",
       "ahurl": "https://stockanalysis.com/stocks/mu/"
@@ -31200,9 +31200,9 @@
       "pct": -0.67,
       "prior": 341.38,
       "ah": [
-        339.09,
-        0.0,
-        "07:03"
+        338.76,
+        -0.1,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/tsm/history/",
       "ahurl": "https://stockanalysis.com/stocks/tsm/"
@@ -31212,9 +31212,9 @@
       "pct": -1.41,
       "prior": 473.05,
       "ah": [
-        466.29,
-        -0.02,
-        "07:00"
+        465.01,
+        -0.29,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/amd/history/",
       "ahurl": "https://stockanalysis.com/stocks/amd/"
@@ -31284,9 +31284,9 @@
       "pct": -2.08,
       "prior": 85.55,
       "ah": [
-        83.7,
-        -0.08,
-        "07:00"
+        83.65,
+        -0.14,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/sndk/history/",
       "ahurl": "https://stockanalysis.com/stocks/sndk/"
@@ -31892,13 +31892,13 @@
       "ahurl": "https://stockanalysis.com/stocks/smtc/"
     },
     "CSCO": {
-      "c": 134.31,
-      "pct": -2.23,
-      "prior": 137.38,
+      "c": 131.09,
+      "pct": 0.36,
+      "prior": 130.62,
       "ah": [
-        134.31,
-        0.0,
-        "收盤"
+        131.26,
+        0.13,
+        "05:22"
       ],
       "url": "https://stockanalysis.com/stocks/csco/history/",
       "ahurl": "https://stockanalysis.com/stocks/csco/"
@@ -32000,11 +32000,11 @@
       "ahurl": "https://stockanalysis.com/stocks/jbl/"
     },
     "FLEX": {
-      "c": 85.96,
-      "pct": -0.03,
+      "c": 85.97,
+      "pct": -0.02,
       "prior": 85.99,
       "ah": [
-        85.96,
+        85.97,
         0.0,
         "收盤"
       ],
@@ -32420,13 +32420,13 @@
       "ahurl": "https://stockanalysis.com/stocks/nke/"
     },
     "EWT": {
-      "c": 75.01,
-      "pct": -1.19,
-      "prior": 75.91,
+      "c": 75.22,
+      "pct": -0.57,
+      "prior": 75.65,
       "ah": [
-        75.01,
-        0,
-        "05:10"
+        75.22,
+        0.0,
+        "收盤"
       ],
       "url": "https://stockanalysis.com/etf/ewt/history/",
       "ahurl": "https://stockanalysis.com/etf/ewt/"
@@ -37958,89 +37958,8 @@
       }
     ],
     "branch_top5": [],
-    "prev_sell_date": "12/30",
-    "prev_sell_checks": [
-      {
-        "code": "7765",
-        "name": "中華資安",
-        "broker": "凱基城中",
-        "prev_lots": 455,
-        "today_net_lots": 169,
-        "today_amount_ntd": 144326000,
-        "today_change_pct": 9.91,
-        "source": "https://tw.stock.yahoo.com/quote/7765/broker-trading"
-      },
-      {
-        "code": "2480",
-        "name": "敦陽科",
-        "broker": "凱基城中",
-        "prev_lots": 912,
-        "today_net_lots": -918,
-        "today_amount_ntd": 234549000,
-        "today_change_pct": 9.89,
-        "source": "https://tw.stock.yahoo.com/quote/2480/broker-trading"
-      },
-      {
-        "code": "3163",
-        "name": "波若威",
-        "broker": "美商高盛",
-        "prev_lots": 327,
-        "today_net_lots": 126,
-        "today_amount_ntd": 50967000,
-        "today_change_pct": 3.59,
-        "source": "https://tw.stock.yahoo.com/quote/3163/broker-trading"
-      },
-      {
-        "code": "6690",
-        "name": "安碁資訊",
-        "broker": "美商高盛",
-        "prev_lots": 204,
-        "today_net_lots": 532,
-        "today_amount_ntd": 239134000,
-        "today_change_pct": 9.9,
-        "source": "https://tw.stock.yahoo.com/quote/6690/broker-trading"
-      },
-      {
-        "code": "2471",
-        "name": "資通",
-        "broker": "凱基城中",
-        "prev_lots": 599,
-        "today_net_lots": -325,
-        "today_amount_ntd": 35912500,
-        "today_change_pct": 9.95,
-        "source": "https://tw.stock.yahoo.com/quote/2471/broker-trading"
-      },
-      {
-        "code": "6690",
-        "name": "安碁資訊",
-        "broker": "凱基台北",
-        "prev_lots": 135,
-        "today_net_lots": -56,
-        "today_amount_ntd": 25172000,
-        "today_change_pct": 9.9,
-        "source": "https://tw.stock.yahoo.com/quote/6690/broker-trading"
-      },
-      {
-        "code": "2471",
-        "name": "資通",
-        "broker": "凱基台北",
-        "prev_lots": 415,
-        "today_net_lots": -327,
-        "today_amount_ntd": 36133500,
-        "today_change_pct": 9.95,
-        "source": "https://tw.stock.yahoo.com/quote/2471/broker-trading"
-      },
-      {
-        "code": "3163",
-        "name": "波若威",
-        "broker": "摩根大通",
-        "prev_lots": 70,
-        "today_net_lots": 237,
-        "today_amount_ntd": 95866500,
-        "today_change_pct": 3.59,
-        "source": "https://tw.stock.yahoo.com/quote/3163/broker-trading"
-      }
-    ],
+    "prev_sell_date": "12/31",
+    "prev_sell_checks": [],
     "desk_activity": {
       "2345": {
         "name": "凱基城中",
@@ -39314,283 +39233,283 @@
   "news_feed": [
     {
       "source": "經濟日報證券",
-      "title": "1月1日 五件財經大事搶先看",
-      "url": "https://money.udn.com/money/story/5607/9974273",
+      "title": "1月2日 五件財經大事搶先看",
+      "url": "https://money.udn.com/money/story/5607/9975611",
       "summary": "經濟日報整理五件不可不知的財經大事，讓讀者在每天清晨能快速掌握最重要的財經大事。",
-      "published": "Fri, 01 Jan 2027 04:32:17 +0800"
+      "published": "Sat, 02 Jan 2027 04:13:18 +0800"
     },
     {
       "source": "經濟日報證券",
-      "title": "法人：台股今年倒吃甘蔗 高峰可能落在第4季",
-      "url": "https://money.udn.com/money/story/5607/9974065",
-      "summary": "台股2026年大漲34%，居全球前段班。展望2027年，隨AI雜音淡化及投資周期延續，加上預期美國聯準會（Fed）下半年轉鴿，本土法人看好行情可望倒吃甘蔗，「高點保底54K」、「估值壓縮」、「瘋牛變慢牛」、「高波動」為主要四大基調。",
-      "published": "Fri, 01 Jan 2027 03:44:31 +0800"
+      "title": "16檔雙資抬轎股抗波動 躍元月行情焦點",
+      "url": "https://money.udn.com/money/story/5607/9975498",
+      "summary": "台、美等主要股市2026年最後一個交易日紛紛收跌，為台股2027年開紅盤增添壓力，能否獲得法人買盤青睞將是個股表現重要指標。篩選法人最新報告喊「買進」的業績成長股，又有外資、投信雙資買超，包含中磊、智易、啟碁等16檔抗震股將成元月資金焦點。全球股市在周四轉趨保守，主要受兩大通膨風險同步升溫衝擊。其一，白宮宣布自2027年1月1日起對進口精煉銅及銅合金課徵15%關稅，並於2028年1月1日調升至30%。",
+      "published": "Sat, 02 Jan 2027 03:49:52 +0800"
     },
     {
       "source": "經濟日報證券",
-      "title": "資安、網通族群 人氣焦點",
-      "url": "https://money.udn.com/money/story/5607/9974094",
-      "summary": "AI狂潮進入下半場，從「拚資本支出」轉向「驗證現金流」。綜合永豐投顧總經理黃柏棠、中國信託證券投顧總經理陳柏州、台新投顧策略長黃文清觀點，近期熱門的資安、網通兩大族群2027年有機會繼續成為人氣焦點，但要留意漲多震盪；機器人則可能是AI應用落地時最有機會出線的黑馬股。",
-      "published": "Fri, 01 Jan 2027 03:42:29 +0800"
+      "title": "股海自由行／先進製程、資安、高階散熱 可留意",
+      "url": "https://money.udn.com/money/story/8543/9975456",
+      "summary": "全球金融市場2026年底交投清淡，並未迎來平靜收官，反而陷入地緣政治、利率與科技監管的三重拉鋸。美軍對古巴軍事設施發動打擊、美古外交關係急凍，疊加美國對先進AI晶片出口管制與審查趨嚴，市場風險偏好降溫；同時美債殖利率維持高檔、AI相關融資供給攀升，資金出現由高估值成長股向防禦與價值族群輪動跡象。",
+      "published": "Sat, 02 Jan 2027 03:31:00 +0800"
     },
     {
       "source": "經濟日報證券",
-      "title": "法人看台股 外資本月有望回流",
-      "url": "https://money.udn.com/money/story/5607/9974079",
-      "summary": "外資在2026年賣超台股3.5兆元，是歷年來賣超最大的一年。法人預期，外資資金2027年元月可能回流，但全年就不一定。不過，由於台股獲利動能優，加上內資資金充沛，就算外資2027年繼續站在賣方，應不至於影響台股震盪向上再創歷史新高。",
-      "published": "Fri, 01 Jan 2027 03:42:17 +0800"
+      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
+      "url": "https://money.udn.com/money/story/5607/9975454",
+      "summary": "台積電法人說明會14日登場，將成為檢驗人工智慧（AI）中長期景氣多空關鍵分水嶺。法人推演三情境，若財報、展望及資本支出規模優於預期，並對後市看法更加樂觀，將有利提振多頭信心，台股可望蓄勢挑戰半年線甚至44K前波高點。",
+      "published": "Sat, 02 Jan 2027 03:29:19 +0800"
     },
     {
       "source": "經濟日報證券",
-      "title": "台股2026飆漲近萬點 2027挑戰連五紅",
-      "url": "https://money.udn.com/money/story/5607/9974052",
-      "summary": "台股2026年史上最狂，2027年將挑戰連五紅；雖最後一個交易日下跌240點收38,835點，2026年全年仍飆漲9,871點，漲幅高達34%，締造12大紀錄。台股連漲四年，累計漲幅174.7%，法人看好台股2027年有望再刷新高，拚連五年收紅。",
-      "published": "Fri, 01 Jan 2027 01:53:50 +0800"
+      "title": "2,400億股息助攻多頭 28家上市櫃春節封關前發放",
+      "url": "https://money.udn.com/money/story/5607/9975453",
+      "summary": "台股追價動能有限，延續反覆震盪整理格局。法人指出，台積電、聯發科、可成等28家上市櫃公司，將於2月1日金馬年封關前發放共2,489.7億元現金股利大紅包，股息再投入效應有助添增多頭資金動能。",
+      "published": "Sat, 02 Jan 2027 03:23:48 +0800"
     },
     {
       "source": "經濟日報證券",
-      "title": "朱成志：台股2027年迎產業輪動！資安、IPC異軍突起 矽光子再掀漲價題材",
-      "url": "https://money.udn.com/money/story/5607/9973749",
-      "summary": "成也AI、敗也AI。台股Q4震盪的源頭仍是AI， 12／24川普受訪時說，晶片管制三法問題雖多，他會「簽」，費半當天殺尾盤一度跌1.55％，收盤縮小到跌0.9％。才隔三天他又改口：「不簽」，也不否決，讓法案2027年1／1自動生效，但許多執行細節由總統決定，而他不想引發美中貿易戰再起，先延長休兵半年到2027年7月釋出善意，預留了空間。對晶片法案的警告升級到聲稱中國攻台將「無可避免」，甚至可能引發第三次世界大戰，亂扯風險以歸咎於國會，但美國五角大廈將長鑫存儲移出採購黑名單，造成美光(MU)下跌，略壓抑費半漲幅，這也是向中國示好，因此可以肯定2026年四次",
-      "published": "Fri, 01 Jan 2027 00:42:08 +0800"
+      "title": "矽晶圓業 2027 迎好年 景氣向上帶動產能滿載、報價調漲",
+      "url": "https://money.udn.com/money/story/5607/9975334",
+      "summary": "半導體矽晶圓產業去年迎來反轉向上契機，2027年有望迎來好年。法人看好包括環球晶（6488）、台勝科、合晶等相關業者，今年營運表現值得期待。",
+      "published": "Fri, 01 Jan 2027 23:32:13 +0800"
     },
     {
       "source": "經濟日報證券",
-      "title": "EUV光罩盒全球市占逾85%！家登迎三成長引擎 搶攻2027年商機",
-      "url": "https://money.udn.com/money/story/5607/9973762",
-      "summary": "家登（3680）是全球半導體光罩載具領導廠商，主要產品包括EUV極紫外光光罩盒、DUV光罩盒、FOUP晶圓載具及先進封裝載具。2025年EUV光罩盒全球市占率超過85％，具備高精密加工、微污染控制、材料技術及客戶認證等競爭門檻，並已取得ASML的High－NA EUV光罩載具認證。隨著半導體先進製程朝2奈米及更先進節點發展，家登將受惠於晶圓廠擴產及產品規格升級。",
-      "published": "Fri, 01 Jan 2027 00:36:15 +0800"
+      "title": "昇陽半、中砂同步沾光",
+      "url": "https://money.udn.com/money/story/5710/9975335",
+      "summary": "半導體矽晶圓價漲，連帶使得再生晶圓的報價也有望走揚，法人估計，整體再生晶圓市場迎來利多，將有助於相關廠商包括昇陽半（8028）、中砂等的營運表現。",
+      "published": "Fri, 01 Jan 2027 23:30:33 +0800"
     },
     {
       "source": "經濟日報證券",
-      "title": "AI電源商機5年估成長93倍！800V高壓直流成新趨勢 光寶科等6檔台股受矚",
-      "url": "https://money.udn.com/money/story/5607/9973766",
-      "summary": "AI晶片的運算效能愈來愈強大，伴隨而來的耗電量也呈等比級數狂飆，進入2027年伺服器機櫃的功耗將挑戰百萬瓦(MW)，Gartner估算，至2027年AI資料中心的年用電量將高達500TWh(太瓦時)，約為2023年的2.6倍。面對愈來愈緊縮的電力瓶頸，800伏特成為趨勢，同時減少交流電轉換，改用直流電(DC)的大電流新架構登場，開啟伺服器電源高壓直流(HVDC)世代。此外，高盛也預估，2023年至2028年，AI伺服器電源整體市場規模將從9.3億美元飆升至880.7億美元，大幅成長93倍，AI電源商機不容小覷，包括華城（1519）、中興電（1513）、亞",
-      "published": "Fri, 01 Jan 2027 00:26:30 +0800"
+      "title": "兆捷本月掛牌 承銷價115元",
+      "url": "https://money.udn.com/money/story/5607/9975336",
+      "summary": "電子特殊氣體廠兆捷科技（6959）本月將在創新板掛牌上市，公告初次上市前現金增資發行3,822張，每股暫定承銷價115元溢價發行。",
+      "published": "Fri, 01 Jan 2027 23:30:02 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "微軟挺機器人 預測全球出貨量突破10萬台 台廠再賺一波",
-      "url": "https://money.udn.com/money/story/5612/9974068",
-      "summary": "AI產業戰火將從虛擬世界延伸至實體世界。微軟AI執行長蘇萊曼（Mustafa Suleyman）發布15項預測，當中引起矚目的是，2027年全球人形機器人出貨量將突破10萬台，成為規模化商用重要轉折點。隨人形機器人市場規模放大，台廠迎來新商機，達明、新漢與研華等後市看旺。",
-      "published": "Fri, 01 Jan 2027 03:41:00 +0800"
+      "title": "張榮發辭世十年爭產仍未歇 長榮鋼遭告再掀張家攻防",
+      "url": "https://money.udn.com/money/story/5612/9975623",
+      "summary": "張榮發辭世十年，外界原以為，經營權之爭逐漸底定後，長榮集團在長子張國華領軍下邁向新的治理階段；然而，張家四兄弟遺產分配與家族司法攻防至今仍未落幕，2026年底再因長榮鋼股票交易遭告發，讓張家兄弟的爭產重回市場焦點。",
+      "published": "Sat, 02 Jan 2027 05:40:35 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "微軟示警AI恐失控 網攻擴大",
-      "url": "https://money.udn.com/money/story/5612/9974083",
-      "summary": "微軟AI執行長蘇萊曼（Mustafa Suleyman）看旺人形機器人後市之際，同步示警2027年恐爆發重大AI失控事件，網攻規模與影響也將進一步擴大。",
-      "published": "Fri, 01 Jan 2027 03:39:10 +0800"
+      "title": "工商界疾呼 均衡產業發展",
+      "url": "https://money.udn.com/money/story/5612/9975466",
+      "summary": "賴清德總統昨（1）日發表2027年新年談話，鼓勵民間企業為員工加薪等。商總及工總肯定政策方向，但也提醒，政策能否落實仍是關鍵，呼籲政府細分產業需求、兼顧均衡發展，並減輕企業經營負擔。",
+      "published": "Sat, 02 Jan 2027 03:34:42 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "馬斯克衝高階算力 宣布已部署120萬顆Blackwell晶片 台鏈嗨",
-      "url": "https://money.udn.com/money/story/5612/9974069",
-      "summary": "SpaceX執行長馬斯克宣布，旗下已有逾120萬顆輝達Blackwell晶片投入運行，其中100萬顆為GB300。這意味AI大咖為算力軍備競賽，建置高階伺服器需求再升級，法人看好，鴻海、廣達、緯創等AI伺服器代工大廠可望受惠。",
-      "published": "Fri, 01 Jan 2027 03:38:31 +0800"
+      "title": "不畏 AI 前景雜音 PCB 大廠照樣火力全開拚擴廠",
+      "url": "https://money.udn.com/money/story/5612/9975476",
+      "summary": "儘管AI前景有雜音，但高階製程產品仍供不應求。台商印刷電路板（PCB）載板投資總規模2027年預估將創新高。包含載板龍頭欣興、景碩、南電等整體投資規模逾2,500億元；市場推估PCB龍頭臻鼎2027年資本支出也從800億元起跳；加上金像電、華通、健鼎等約七家廠商投資總規模已逾3,500億元，堪稱台灣PCB史上最大規模投資潮。",
+      "published": "Sat, 02 Jan 2027 03:15:07 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "台灣環保節能教父 台達電鄭崇華辭世",
-      "url": "https://money.udn.com/money/story/5612/9974038",
-      "summary": "台達電昨（31）日公告，創辦人暨榮譽董事長鄭崇華於2026年12月30日辭世，享耆壽92歲。這位被業界尊稱為「環保節能教父」的企業家，始終以創新為驅動，貫徹「環保、節能、愛地球」的使命，走過半世紀的電力革命，如今為台灣科技界留下一道溫柔卻再難複製的身影，令人無限追思。",
-      "published": "Fri, 01 Jan 2027 03:20:31 +0800"
+      "title": "PCB 大廠重金擴產 設備商跟著吃香 迅得、志聖、牧德營運添動能",
+      "url": "https://money.udn.com/money/story/5612/9975487",
+      "summary": "AI成長驅動高階PCB HDI與載板設備投資需求，PCB族群2027年投資總額可望再創高，隨設備裝機到位，可望帶動PCB載板相關設備商迅得、志聖、群翊以及AOI大廠牧德、由田、德律、聯策、高階ABF載板濕製程設備商敍豐等營運表現。",
+      "published": "Sat, 02 Jan 2027 03:12:27 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "台達電世代交替 鄭崇華寫下接班教科書",
-      "url": "https://money.udn.com/money/story/5612/9974062",
-      "summary": "台達電創辦人鄭崇華辭世，隨著精神領袖謝幕，這家電源管理龍頭在歷經「兩階段世代傳承」後，正式邁入全新時代，由新世代經營團隊全面領軍迎接2027年全球人工智慧（AI）新局。",
-      "published": "Fri, 01 Jan 2027 03:17:44 +0800"
+      "title": "SpaceX 新模型 Grok 5 評測超越Gemini 鴻海、緯創、英業達等可望受惠",
+      "url": "https://money.udn.com/money/story/5612/9975480",
+      "summary": "SpaceX推出最新AI旗艦模型Grok 5，儘管目前仍處於測試版階段，但已在第三方綜合評測中展現強勁實力，排名僅次於Anthropic及OpenAI旗下模型，表現超越Google Gemini。SpaceX創辦人馬斯克更透露，Grok 5僅花費約11天便完成訓練，並直言「通往第一名的道路已經相當明顯」，展現持續挑戰AI模型龍頭的企圖心，隨著後續算力需求擴大，鴻海、緯創、英業達及仁寶等台廠AI伺服器供應鏈可望受惠。",
+      "published": "Sat, 02 Jan 2027 03:09:59 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "台達電鄭崇華重砲預言 封存核四Stupid",
-      "url": "https://money.udn.com/money/story/5612/9974042",
-      "summary": "台達電創辦人鄭崇華有著鮮明的工程師性格，對於認定正確的事向來「擇善固執」。針對台灣缺電與能源轉型問題，他生前曾多次公開示警，直指台灣能源政策走錯路，強調太陽能與核能缺一不可，若供電不穩，不僅影響民生，更會重創外商投資意願。",
-      "published": "Fri, 01 Jan 2027 03:17:16 +0800"
+      "title": "美放行第二起太空資料中心計畫 輝達投資的Starcloud布局跨大步",
+      "url": "https://money.udn.com/money/story/5612/9975492",
+      "summary": "彭博資訊報導，美國聯邦通訊委員會（FCC）核准第二起太空資料中心建置計畫，放行輝達（NVIDIA）投資的新創公司Starcloud在太空打造資料中心網路，營運多達8.8萬顆衛星。SpaceX先前已通過申請，計畫發射百萬顆衛星，執行複雜的AI運算任務。",
+      "published": "Sat, 02 Jan 2027 03:09:04 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "台達電鄭崇華愛地球...催動永續轉型",
-      "url": "https://money.udn.com/money/story/5612/9974044",
-      "summary": "台達電創辦人鄭崇華當年以30萬元白手起家，秉持「環保、節能、愛地球」理念，是台灣第一位企業環保長（CEO, Chief Environmental Officer），市場尊稱他「環保傳教士」。",
-      "published": "Fri, 01 Jan 2027 03:13:55 +0800"
+      "title": "美嚴管 AI 出口 專家評估衝擊漸浮現…台鏈、東南亞資料中心遇逆風",
+      "url": "https://money.udn.com/money/story/5612/9975482",
+      "summary": "美國國會日前以零反對票通過《2026年出口管制現代化法案》，納入AI監督法案、硬體技術管制多邊協調法案、晶片安全法案等多項法案的相關條文，旨在堵住中國大陸等受關切國家取得美國先進AI算力與半導體技術的漏洞，預計元旦起成為新法律。",
+      "published": "Sat, 02 Jan 2027 03:07:32 +0800"
     },
     {
       "source": "經濟日報科技",
-      "title": "線纜台系鏈 擁抱利多",
-      "url": "https://money.udn.com/money/story/5612/9974043",
-      "summary": "美國銅關稅政策再掀全球原物料市場巨浪。川普政府宣布，2027年元旦起對進口精煉銅課徵15%關稅，2028年再調高至30%，帶動國際銅價飆漲。銅為電線電纜最主要原料，線纜業者華新、大亞、大山、大東電、華榮、宏泰及合機等國內線纜廠可望受惠產品報價上揚、低價庫存利益。",
-      "published": "Fri, 01 Jan 2027 03:03:50 +0800"
+      "title": "晶片追蹤技術…新商機",
+      "url": "https://money.udn.com/money/story/5612/9975497",
+      "summary": "去年11月，輝達執行長黃仁勳因緋聞案下台後，短短11天火速回歸。資深產業分析師陳子昂分析，緋聞事件已對輝達造成三大影響。一是市場版圖重劃，輝達在AI運算市場的領先地位，面臨Google、亞馬遜和超微等業者搶攻。",
+      "published": "Sat, 02 Jan 2027 03:05:08 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
-      "url": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
-      "summary": "（中央社華盛頓31日綜合外電報導）白宮今天表示，將對進口至美國的加拿大汽車及汽車零組件加徵關稅，稅率從目前的25%調高至35%，象徵美國總統川普對北方鄰國的施壓再度升級。",
-      "published": "Fri, 01 Jan 2027 06:38:51 +0800"
+      "title": "今彩539第116001期　頭獎槓龜",
+      "url": "https://www.cna.com.tw/news/ahel/202701010221.aspx",
+      "summary": "（中央社台北1日電）今彩539第116001期開獎，中獎號碼38、05、03、19、14；派彩結果，頭獎槓龜。",
+      "published": "Fri, 01 Jan 2027 22:05:25 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "美股封關日收黑　標普500全年漲幅收斂至6%",
-      "url": "https://www.cna.com.tw/news/afe/202701010018.aspx",
-      "summary": "（中央社紐約31日綜合外電報導）美股主要指數今天再度收跌。華爾街股市雖在2026年最後一週連4黑，全年仍以上漲作收。標準普爾500指數全年上漲6.1%，但之前3年的漲幅均達兩位數。",
-      "published": "Fri, 01 Jan 2027 05:51:48 +0800"
+      "title": "大樂透第116001期　頭獎槓龜",
+      "url": "https://www.cna.com.tw/news/ahel/202701010220.aspx",
+      "summary": "（中央社台北1日電）大樂透第116001期今晚開獎。中獎號碼為42、19、04、36、48、34，特別號23；派彩結果，頭獎槓龜。",
+      "published": "Fri, 01 Jan 2027 22:03:23 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "美伊戰爭推升油價　全年漲幅逾40%創2021年以來最大",
-      "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
-      "summary": "（中央社休士頓31日綜合外電報導）美國總統川普的高階國安官員開會討論伊朗戰爭的下一步行動後，國際油價今天大漲。在此之前，葉門叛軍「青年運動」襲擊沙烏地阿拉伯，也為油價帶來上漲壓力。",
-      "published": "Fri, 01 Jan 2027 05:34:45 +0800"
+      "title": "大樂透第116001期開獎",
+      "url": "https://www.cna.com.tw/news/ahel/202701010213.aspx",
+      "summary": "（中央社台北1日電）大樂透第116001期今晚開獎。中獎號碼為42、19、04、36、48、34，特別號23。",
+      "published": "Fri, 01 Jan 2027 20:51:05 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "歐股收盤漲跌互見　告別2026震盪年",
-      "url": "https://www.cna.com.tw/news/afe/202701010010.aspx",
-      "summary": "（中央社倫敦31日綜合外電報導）歐洲主要股市今天收盤走勢不一，為大起大落的2026年畫下句點。這一年，人工智慧（AI）投資蓬勃發展，地緣政治危機接連爆發，全球利率也走高。",
-      "published": "Fri, 01 Jan 2027 01:43:27 +0800"
+      "title": "今彩539第116001期開獎",
+      "url": "https://www.cna.com.tw/news/ahel/202701010210.aspx",
+      "summary": "（中央社台北1日電）今彩539第116001期開獎，中獎號碼38、05、03、19、14。3星彩中獎號碼774，4星彩中獎號碼6998。",
+      "published": "Fri, 01 Jan 2027 20:42:58 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "台北101跨年煙火迎2027　五大章節點亮夜空",
-      "url": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
-      "summary": "（中央社記者何秀玲台北1日電）台北101跨年煙火以「一起點亮未來」為主題，規劃約6分鐘主秀，透過5大章節串聯音樂與煙火，迎接2027年。今年煙火經費維持新台幣3000萬元，由歌手A-Lin擔任音樂總顧問。",
-      "published": "Fri, 01 Jan 2027 00:09:08 +0800"
+      "title": "川普海湖俱樂部跨年冠蓋雲集　韓媒：台灣金寶董事長出席",
+      "url": "https://www.cna.com.tw/news/aopl/202701010203.aspx",
+      "summary": "（中央社邁阿密1日綜合外電報導）美國總統川普（Donald Trump）私人宅邸海湖俱樂部（Mar-a-Lago）跨年慶祝活動連續舉辦多年，昨晚的派對冠蓋雲集，韓國媒體指出，台灣金寶電子董事長許介立也參與盛宴。",
+      "published": "Fri, 01 Jan 2027 19:30:42 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "美國股市2026年最後交易日　三大指數開盤走低",
-      "url": "https://www.cna.com.tw/news/afe/202612310316.aspx",
-      "summary": "（中央社紐約31日綜合外電報導）由於人工智慧（AI）交易亂流和貨幣政策緊縮的影響，美國股市在2026年最後一個交易日受到拖累，三大指數今天開盤挫跌。",
-      "published": "Thu, 31 Dec 2026 22:52:56 +0800"
+      "title": "開雲執行長言論趕跑Gucci富裕熟客及一般買家　精品業更艱困",
+      "url": "https://www.cna.com.tw/news/aopl/202701010197.aspx",
+      "summary": "（中央社羅馬1日綜合外電報導）義大利時尚精品品牌Gucci母公司執行長近日爆出在內部會議稱會花大錢買精品的人是瘋子，引發一些財力雄厚的忠實客戶反彈，也恐怕令精品品牌對一般消費者的吸引力更降低。",
+      "published": "Fri, 01 Jan 2027 18:54:27 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "今彩539第115316期　頭獎1注中獎",
-      "url": "https://www.cna.com.tw/news/ahel/202612310310.aspx",
-      "summary": "（中央社台北31日電）今彩539第115316期開獎，中獎號碼20、36、30、14、13；派彩結果，頭獎1注中獎，獎金新台幣800萬元。",
-      "published": "Thu, 31 Dec 2026 22:08:41 +0800"
+      "title": "跨年夜全台行動上網流量倍增　追劇影音觀看時長增長",
+      "url": "https://www.cna.com.tw/news/ahel/202701010193.aspx",
+      "summary": "（中央社記者張建中台北1日電）2027年來臨，民眾紛紛發送祝福訊息予親朋好友，電信業者今天表示，跨年夜全台行動上網流量較平日倍數增長，且跨年帶動追劇熱，影音內容觀看時長也較去年同期增長。",
+      "published": "Fri, 01 Jan 2027 18:29:18 +0800"
     },
     {
       "source": "中央社財經",
-      "title": "威力彩第115105期　頭獎槓龜",
-      "url": "https://www.cna.com.tw/news/ahel/202612310309.aspx",
-      "summary": "（中央社台北31日電）威力彩第115105期今晚開獎，第一區中獎號碼為30、32、02、34、21、33，第二區中獎號碼08。派彩結果，頭獎槓龜。",
-      "published": "Thu, 31 Dec 2026 22:04:39 +0800"
+      "title": "總統指示遷移水庫光電　經部：正研議移至更合適場域",
+      "url": "https://www.cna.com.tw/news/afe/202701010192.aspx",
+      "summary": "（中央社記者曾筠庭台北1日電）總統賴清德今天表示，已指示行政院應研究將水庫上的光電板移到滯洪池或適合的地方，讓民眾安心。經濟部表示，光電長期成為特定炒作與假訊息標靶，即便政府已公開歷年檢測數據並呼籲理性討論，沒有科學證據的不實抹黑仍大量流傳，徒增民眾憂心，經濟部正著手研議將水庫型光電板移至更合適場域。",
+      "published": "Fri, 01 Jan 2027 18:26:16 +0800"
     },
     {
       "source": "GoogleNews台股",
-      "title": "【1231台股盤後】加權守穩月線上震盪、櫃買創高表態！強勢動能鎖定【中華資安】【大世科】【瑞祺電通】 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxNVUJlTW5yQV9CWEw2dFdzY2dCemticE1saHZZMWRFZklpbVRCSlZObXpWNHYzdTFhWlNVV1BoVDZCMGE4b3BEOENWTEFfeXhCcEFMSzdpcTlLSDB3YVRlV1ZmZmVteklrdjdvODdRREplY3FjWmM5MG5jXzJVTkg1WWR5QS11d2dzeXVoSUZHaXV3WkZZdHlkWmJXeVZqYW14cmF6bVBCWDg1TlRMbjhzMlVGVGJhNjdWTzZieW1wUFhrb3pyaWFxNlYteHpPcWRCTy1WRS15SE54RG5PbTAzVzJjdFFpSTEwTVFFRGpudm5uWjdnUHp3RFhQUldaakdrNmFqUW9ZRWlxUlcxUGU1bjdfamszSXRpUUlGVmZFX3lGM3NkTDhEdlZaOG9wVEFScDVpUzk0NERvVFBkUWJ0R3ppdy1wcEM4QVdQZHBDVDJsNzFhbVNCSC1aNDBoNjA1MzB5eHBzRXR4Z3Y3YnJvMDhxZFh2M2F6MFM3bGhadmdDWVJyMkIwTTBCUEl6V1NvUEdRSkxCWEQ1YzZ3N24yeHQ3bldkeV9IdGdyd1JSQzBOU0dzc3FEbnhrVEpvY29BNXZjTWRLMGpYek9pdzdsMFVfUnJZd3BvMTdEOVloeXlXRjdhZDhuZUhpUjRFLTAzcEdjV2NZTTJ2SFhrR050dmg5a0QwbW00YWc1UnpJOUpWSWJmdkkyVzgzVWg1NUJMTVVxMUg3TkNwUHJqLThFazJsZ2FselRtcENQbUtDMFVCQzdk?oc=5",
-      "summary": "【1231台股盤後】加權守穩月線上震盪、櫃買創高表態！強勢動能鎖定【中華資安】【大世科】【瑞祺電通】&nbsp;&nbsp;永豐金證券",
-      "published": "Thu, 31 Dec 2026 21:03:42 GMT"
+      "title": "台積電訂單滿手背後的資本密碼：八大 AI 巨頭背負4.3 兆美元影子負債｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTDhXTkVhYzBXeHhESk1HMjhoNlV6NDRXSDE4WXpiYVJiTW9ON3JwTEpMUEprbkNDWlIwSHZNVFVOOWRrenI4RjloUTFmVFJLUjA4U203M0FmNHFELVl5RWljWDJrZ3ZsendTMmtmLVlZcERNTDA4SzdKZll1SGw1cGMzcFZiSTdMNzBxaDFYTWt5MGlCSUF4Z2FmWEJjSm1vV3BISzRlWGs1cmdSNlNPOHNuUDd4LUNhUUJmR1Y2cTB1bHhpVHVKalBweUtCLUxyMmhZeTRWYjREVzJESmtMcFpQQkgzaTJ1eklad0s4MW9sM0gtR2hqVFdPWi05WjZ3ak1ZLVJWQjNXclVGaTNBd0U3YzFvNHFJMFlRZUxIaHNTeTRWSUlXRVNUb1BzOGhrRXBmQ29ZZnRtTFhqZFZSblN0amhuMEd6QXNTaVFEQUo4Zldic2REUjFLSWJUdHdJa3FGSWJiVjdfUXNaZEdJb3V5bnFXWXFGZFphNEo1Y3pDZ3QxcVFwaTFVYjRrWVpGZWZLQUU1RENLQlFlaHQ2b2tmMXlxQVdKVDlIQzEyTjJKbmtzQzA5OFFjaXF2QkI3Y0wxSW9ZODhva01CYUhsWWY5OHJjVGFXMWVuazZBczkzWTVZNzJuc1Z2T3ZDeTNOcWdYbUp2YVVMWlA4Y1pR?oc=5",
+      "summary": "台積電訂單滿手背後的資本密碼：八大 AI 巨頭背負4.3 兆美元影子負債｜股市話題｜豐雲學堂2026 年 12 月&nbsp;&nbsp;永豐金證券",
+      "published": "Fri, 01 Jan 2027 06:24:06 GMT"
     },
     {
       "source": "GoogleNews台股",
-      "title": "台股封關 全年漲9871點創新高 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjS3BUR1hvYWpwU3hHR1RxZk0zUERzZjl1YlJjaW1vV2lsSncwV2tYYVlyOHNqcWpJTVhtLUZwTERabU9xMEM4ejVxZTBBdEVPOHphU19n0gFbQVVfeXFMTkt4OEZMaE45X1M1MURJVWdRWmVEdDZPSDY5bU5KeVV2Wk1WNUh3SDdCQlRoUlhWNVJsMkxFSVY1Tzh6ek5hUFpNTmZBdFdVeS1sYUxjVlc3VjUxMA?oc=5",
-      "summary": "台股封關 全年漲9871點創新高&nbsp;&nbsp;自由財經",
-      "published": "Thu, 31 Dec 2026 21:30:00 GMT"
+      "title": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVjVlV0dwVGhIVE01cWVPVkxpSVF6UzJlWFB4T1pHUzI1c0lIQTVxV0h6STI2a2ktNXdqTHR2RkZoUmFsOV9JYTVveDNTa255dmFMNm5UUTFSeTlMemx30gFkQVVfeXFMUDNSbGd0TXNzbGdPeEcxdVhYWGZ2Q2p6d1ZKb09aY3c4aE9CMEU2YmhTOHlUS3hKMDNkNGIwOXF4UEZ2LXlpS1ZTOE51RXZ2bTI2R0FVNldfSGhEUDhNYjV3NE5mWA?oc=5",
+      "summary": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力&nbsp;&nbsp;自由財經",
+      "published": "Fri, 01 Jan 2027 22:12:08 GMT"
     },
     {
       "source": "GoogleNews台股",
-      "title": "【即時新聞】台積電2026年市值大增15.56兆元，全年股價漲近四成！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2llLWtRMGRCVUkyWlVPTy1rbWJQNEtUVFNGTUZuZzg1TlZ6b0JiRUQ4clZvNVhycnpLQWJ3ckFpczBOZlUxdmkwNjZBaUJHVjdUZFdta0pnckR0Zk9aZmstdk5HNENtdzhsNFZQWWdnU3RsTkdJZW1lT0xEWHotVHVzanVnSVU5UUxtZXRLdWE?oc=5",
-      "summary": "【即時新聞】台積電2026年市值大增15.56兆元，全年股價漲近四成！&nbsp;&nbsp;CMoney投資網誌",
-      "published": "Thu, 31 Dec 2026 22:41:54 GMT"
+      "title": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkpCaGFrODVESVZyc1RfS0xCNHA4eXdJbmVzcHNHLXZXLVE5a3h5ZFQwYi0yUk9FWVlTUXJnTUtVWXNpT0pPV3pXd1BpZUNvaDNwbWNwTXJJdDRCMFFzV3NkTkY0aGlVRjRObWF1OHNTeThzdWQyb3ZpYzVacG43RXFkb0VnYnhrTmFmdXhUQkg?oc=5",
+      "summary": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！&nbsp;&nbsp;CMoney投資網誌",
+      "published": "Fri, 01 Jan 2027 22:43:06 GMT"
     },
     {
       "source": "GoogleNews台股",
-      "title": "權值股續帶頭衝台積電、聯發科是功臣- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hZmJGcE1hdEJ1M2FmR09lM3RxZUI0ZThKQXZRdEVVVXp2SU90VDRJdHc2X2hHaU56TkJ4WGd1OFpvUWlMUFVJVXl5MFhPd2N0NHJ1MFRUdVVuNmJsVTZR?oc=5",
-      "summary": "權值股續帶頭衝台積電、聯發科是功臣- 日報&nbsp;&nbsp;工商時報",
-      "published": "Thu, 31 Dec 2026 19:00:00 GMT"
+      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YWjFaUXJKS3d2TlBYMDlhUWZ3M29qa0x0Vk1EQTVhUEUxaDY0RmdQRXUzMFVnQkNEdzRQcWludTVzdjR4Z29RdTNIWDJ3dl9ocnRhZ2R6ZHJ5d9IBX0FVX3lxTE1VbmUtMjQ5S1doOXRMeDI5Wm01NFpvZE54WF9MQk5ZMEFaaDU0emZRT3UwSFR5T1k2ZHROQWhlNFRNNDF2dFU0Z1k2WEpibTR2RWMtVDJuY1RVejluclNV?oc=5",
+      "summary": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K&nbsp;&nbsp;經濟日報",
+      "published": "Fri, 01 Jan 2027 19:29:19 GMT"
     },
     {
       "source": "GoogleNews台股",
-      "title": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPYUxTdUE0Zm1BM0Z3UE9XcXBBN2FoMFJTOThHdkhxcnhVX1hQZ2pnT3NCc2VMUWlrTVJ1QVZZUWYtdHk4aXVsY2FUbnQydmxUTzRrMkFMTnNoRlFqVVNKTmU5QUt0dm5NTWZHUFJPOFNhdHh1WnY3dkNHMnV4RXhuVm80OVRwemRsSFRERlVqSDB0NFdpZHZMdmhIN1ZNUmdISFc4aGpFRERFQmN6Tk9TMG1ZTXZyNUtOZ0tKc2s3enRuUGZPM05nb29sRjJpNVZxcGIxdlpicURGMkdOMmtjM1ZKS0ZjWDZuMHNhSjQwTUFoZ1paYm83UlExMUQwd1hLVDdNZWYzX012ZXdObkRCOE5vY1BCSVhFeDZyaDFudVBwaEhFVFF6UUhGRnRwdUNEbjlRLTVaYmpNYlpVelB1MmhiTU92SlNZT3VxU3RYNi1vczh5N1ZyeTFFX1h0akdmZHVIblMyLWNoWDdNZVp6RWhZQTdZQlM2Z3pxZUlVbnRCUkFzcHI1djFZakFlUFpoUHVIZWd6bkx3bnM?oc=5",
-      "summary": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮&nbsp;&nbsp;Yahoo股市",
-      "published": "Thu, 31 Dec 2026 14:22:21 GMT"
+      "title": "台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSi00dTQ3ZnRTT0JMbW1NYTlQSGdScEtNbzRudW9TbmlrNmRKQWRUWmNQOENPQTU2bjRpcHdwRGhwQk9nd015eTZYTDV5Smo0RHlZX0x0N0t3MWZXcUt0WTRDb2pwYVZkSXNhWDlhY0RkUEdLSjlUcm5sbk55SHR2ZU1NbTc3Zko0cjR4Ym5xR0R0NFVkdDhNVFN1NzFPTUlvZ05xdlRZRmtzLVVKS0hfODJhazl1bkpIWmdLelpxNXUxU1dCUUtDejhDWmU2Q2tUVEJ1Z2tOdW4tTkFsdmlBZXl3QTIwSHUtdUlzd1F2WERhWGhHNVpLU3hCR2lWUWhyT3lDZUVlenh5U3AyRkVpNjRVMXVJQnhFVXpJU3l5OXk5ejlGSVBkRVYxWHJySDNaV3ZPSU9OLWdaWE9iMUY3SG5hVm4zNnpxcHRnYXNwQlBZX0MyVEQ0ZDE2cTVmU3lZTUVWNjNOOWVYeWJueEhIWGJRYTB5SXd2dUdyb3NIWk5obXVVVmc?oc=5",
+      "summary": "台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光&nbsp;&nbsp;Yahoo股市",
+      "published": "Fri, 01 Jan 2027 00:30:15 GMT"
     },
     {
       "source": "GoogleNews台股",
-      "title": "股匯封關 台股去年創史上最大漲點 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85TjZOUmZ2enhNQmwzeHBqVkJsZExqYzlSTUFiMkRtN1pXZ0hsa2VMTk1KNlBKazZSOHFDTWhLNjYyTWpuUU8zVklWQ19nbDRr0gFWQVVfeXFMTnFHZDZYc2ItUWZTSlpVRkdPdzJLZ0JQR0N4SlFqSmpicjE5cjRtMWl2MENTQ2V5UUxtX2dBMnh5WFJfVUpxYjJoSi16T3pOSng0QVM3Znc?oc=5",
-      "summary": "股匯封關 台股去年創史上最大漲點&nbsp;&nbsp;UDN",
-      "published": "Thu, 31 Dec 2026 16:00:00 GMT"
+      "title": "護國神山太強！晶圓代工每多賺10美元營收　台積電估拿下近9美元 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UNmtlaVM0aTZpZGtIVlRBaTJmZjB0aS1tYTYwajFxb2FINkluWWFfMDAzSExMMnRSQm9CWW9VRUwteFBpeGFVS19McjZTXzAtMlHSAVBBVV95cUxOOTFRaV9tVVM0S2VCTHlsbHhqWFc3Q0pjcHV1T2E0VzlhUVNQRFd1WU9fVkY5SDd0RnozRVpxb1Z3RUhLTGtYTUpxLWw4bXN5Rg?oc=5",
+      "summary": "護國神山太強！晶圓代工每多賺10美元營收　台積電估拿下近9美元&nbsp;&nbsp;ETtoday財經雲",
+      "published": "Fri, 01 Jan 2027 22:22:00 GMT"
     },
     {
       "source": "GoogleNews台股",
-      "title": "2027台股新局3／AI股慘跌5、6成！投顧老將教換股自救 4大指標汰弱留強 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mS3BjWDNNUFdub1Rob1lqWXRSX3BmRWhOYTJRelNXaGt4UXZZb0VNYkxyc19HeW5EdFlNb2VPemxubWJIZVdNTktYaW1jREthVm41MVh2dnRVa1hCbTB6MUJn?oc=5",
-      "summary": "2027台股新局3／AI股慘跌5、6成！投顧老將教換股自救 4大指標汰弱留強&nbsp;&nbsp;鏡新聞",
-      "published": "Thu, 31 Dec 2026 22:40:00 GMT"
+      "title": "2027台股新局2／大摩喊台積電3,088元！兆豐投顧老董嫌保守 2大獲利底氣曝光 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jY2x3UFRXSUJsejE0dERYT2htUlFObFpLQUhnWS03R0ItQkJoYUtKNDliZ2F3aHZybmRQWlh1UGNIZ0NyVUVzTkp1OUhHVlBnQ1liOE40b2c1bV9lQnhsd0dR?oc=5",
+      "summary": "2027台股新局2／大摩喊台積電3,088元！兆豐投顧老董嫌保守 2大獲利底氣曝光&nbsp;&nbsp;鏡新聞",
+      "published": "Fri, 01 Jan 2027 19:00:10 GMT"
     },
     {
       "source": "GoogleNews台股",
-      "title": "導線架產業| 車用市場復甦、AI伺服器需求暢旺激勵中高階導線架需求勁揚｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPRDB6Q3FJWWxheTBmZmh5U2hwNElzTnlOLUlqUFgtRXItVHBoSnV5X01EN3Q2LU5LczBmU1N2NHF3M3lJV0F0cTRObW1ualFDTjEtOUZaM044bUxiRlJjd1pYeURqLUk5VEswQ1RSQ2gweWt5R0FHWFdqak9CVDEyc3JKeVNxRzRsYzVhTnd2VjdBUU5wUVdraEhBTm1ndjZXUmtNRkktaTRQTmdqVEhLSTJKQjlTUWg1RkpJVHNzM0tyUmRYb3lfVXBveDZCdnpKUHRaTDZKN1hVeHZGaVp5Z3YzZVIzcThCRlowZXJNYVp3T1Q3S0VJQWlsNFltU0g1M2t1NnNuT1hvVEVTSjNSYmdWaHFtbm10LUNrUG9CSVQwdkNqX005ekhXdk9ENWkwN0xQLWVlSzh4SDgyUUtOeDVXS1Rub1ZQS2ZzSldNQVNrTk80WXBEV09sNWhlVjM5ZmF1aHlZNTR3QU1qeTZkWk00QktJa3lBZmxKWXlwbFRYZXE1bDROcEFrLW81UUJOTGtOak9mZzBCcW5odFJVWWJ3ZzhJM19FTjcwaU9Sc3lsSjUzbGZuLTRvQk9fOTFRX3FnY2ZvMUVnczZDZE9QLTZtWXRPVktrM05xTHJiaFZ5TlAyMUtkZEhiSVk?oc=5",
-      "summary": "導線架產業| 車用市場復甦、AI伺服器需求暢旺激勵中高階導線架需求勁揚｜豐雲學堂2026 年 12 月&nbsp;&nbsp;永豐金證券",
-      "published": "Thu, 31 Dec 2026 18:28:30 GMT"
+      "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRMGt3ME50Qy1vTG5hWUMzRkZzMk92Z2RodkV1NmhBdmtGRHJRVHZMamNTN0hoRGhub0YtcEp2b1Jhblk5Z3Zick9KaUZqcndLSWlPVE9TRU5WLVNycVFTYi1oQktsWTFlNzg3djJlamhWbFR3bWNWcnZraEtxdw?oc=5",
+      "summary": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電&nbsp;&nbsp;TradingView",
+      "published": "Fri, 01 Jan 2027 08:50:14 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "ON Semiconductor's 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUEEydXNpYk1USld3R2xjbFNHUW9XU3I3SEloRWEtTGxlTF9LWWdDSlQtZk9HSlNxYWZkYU1wWURzUXY0ODNaUFU5N0RTOTROdUZETzQyTFNuZFJueGVXY0ZZYmhWRURFWXNYcHM2bGpMWFpIdjlFbU11X3RjODV5ZndOQzREZ2tla19zRy1OcnJuR3pkUFBndkNoU3h0MXE3TzBuN1plZWdJU0F6ZmFBZjJZYzBXSzlqc00wMndRTnU5NDg5VTduMThEcENVYjdvemN3Uzk1ZnQ4ZXNQbDlhVnF2eFM?oc=5",
-      "summary": "ON Semiconductor's 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months&nbsp;&nbsp;24/7 Wall St.",
-      "published": "Thu, 31 Dec 2026 12:17:00 GMT"
+      "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcXN3SE9WNFpfQWE3N1FNa1NlV1VWUjJTMjNaSHFKMllXTjMzOUtiTHBUaVA1LXRKanUxdUp3TWdQUlN3Y2kzQjkxMG5zeVh5a0xsZS0yMTlNVnQ5MjVDaG5lWFBfSTkwN2J1eFctVHF6eVQxNWZ3eFFyR01ReENoWUlEMzJCT2RnU29aUV8zYmdtRnVkNjlPTzN3amlCX0JzNjhNelNnQjI4dHVzRzRyMjdkclNvcXMxSW5vLUFzbzBVZmhuYU1sek1PYURscm5oTGgwRGM1LXV5MkJmRGZtTDk4OUt3Q3NuMGR2dnByT3Frb25KVWlUa2YzRjlNVFZWdTVyTjYyTQ?oc=5",
+      "summary": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying&nbsp;&nbsp;24/7 Wall St.",
+      "published": "Fri, 01 Jan 2027 15:45:00 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "ON Semiconductor’s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVV2bXdwVlU1SHpqVlBDNXFaLWlfeXYwcDAwYnl3aW9ONEp3TXpfUlZnNnQydnhQUUpWb1p2VDNPdjVKRlA1bmNKMW01UXR0STNlMjRDUTlyREI2eTNnX1V3MGoyOEJVZzlaTkRNTDNnZ0o5UDFkYVBLV3pVUkpHeWoyaFZGdnJhbmNwcElaYWQ0NklybXNaWWlTdmM3QQ?oc=5",
-      "summary": "ON Semiconductor’s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months&nbsp;&nbsp;Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 12:17:19 GMT"
+      "title": "SMH vs. SOXX: Which Semiconductor ETF Is the Better Buy in 2027? - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVdRYlp5bHE5UG8wMktCb1VBbHdWSFYzSTRieG10RVVLRndnQTBLeDRyQW5zTVdZeFlZRl9oakJpd2JudDNRNjcwRU15dHF6dE5qQlFUdHFtUWdHc3BjMEN4RC1WMnV6WjdDYUkzZHhSNGE1NFVaU3ZEYmhsRE5jLVNJcTgyRVZVT1BqRlh4QU1Ea2tFQ2dCeUJ1WmRYVWVDMmdScVozRXJYWm5FY0JBUmJMbDUxTzRXNzRMSlRuSQ?oc=5",
+      "summary": "SMH vs. SOXX: Which Semiconductor ETF Is the Better Buy in 2027?&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "published": "Fri, 01 Jan 2027 22:00:47 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "Broadcom (AVGO) Faces Up To Two Year Waits For AI Chips - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUhjVVJzTl9KNzRkRTJBdXlKNnhjR3lOaFhoZklNV0V4UVlyVG1ETkxER1V0RTNIX3NSOHBsY0VVS0xZaXpzaXpjWUhTZEw5MHBLaUpfcHg0Z2h2dEVyaDQtUGtCMkt0dGVxRDJ5TmtDSjMzdk1NSC1YTTFvZjFxb3owaVVfVjZaUUF1U0RBNmNzMGM2dlZIY1Nqci1yUkNHd3BrbDM0aVI3MjYwNW5iX19nQkVUTFhtTHJOQ0pkT1dpektN?oc=5",
-      "summary": "Broadcom (AVGO) Faces Up To Two Year Waits For AI Chips&nbsp;&nbsp;Simply Wall St",
-      "published": "Thu, 31 Dec 2026 20:11:42 GMT"
+      "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOXNXWDZJbnlTb3NPdW14bnAwTEtJQXJ4TWhrMkdNcHFZaC0td3FzVjFlUnR3NHpmQkZRbzE5UGZGb21Nb2FHUlphUWpyNzQ2SjRmRVhhWEhBcjFtSzAtRmY0c1NlaVlKZDlzd3hLUkZjaEl4TnkyU0NqV3dLMFduQ2JfTDF0ZVhTT3BTbzVCa0stWjZzdnBRNTRvTC1udHF3WGFPQnJicWJQOUVhdDJqcG45RlBrdVF1cFc0aENma2JJVmhkbGZ3dlFkZE9ZWEYwR3hyaVlIaUlQNy1xbndQd0g3OGl5QW9sM1FPRTVDTUY5QU1FaWM5WExtMG5HMFpGVTByb2FNMTB6azFWbWNN?oc=5",
+      "summary": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%&nbsp;&nbsp;The Globe and Mail",
+      "published": "Fri, 01 Jan 2027 11:02:29 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "TSMC’s Arizona insurance policy comes with a high premium - East Asia Forum",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXBoZlFkN0x6OFlYNTZNNUs5STZNY1FGNFFkYW1EdENQMjRPeVJzVUt0YWQ3T3hxTk03LWdIZmdNejVqRktKbXhjYjcxRnRhSVVEM1lzOWJOWHo3LWVCNllFQ1B3RUY3bnprdGJLMHZmczJHdjExLUl2a0NyYUFlclAzM09FYWp6QzNEd2tid1gwUkFfRE9WX2F3?oc=5",
-      "summary": "TSMC’s Arizona insurance policy comes with a high premium&nbsp;&nbsp;East Asia Forum",
-      "published": "Thu, 31 Dec 2026 11:00:00 GMT"
+      "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0dFb2FydWY1ek1HUlpjLS1LNUZrOGdGWTlvWlo4Y2Z1ei03bE9sdVhYbnR5UjVNY05JaDFpUkppSFdNN0lTbHk3QXJXODEtOEJVZno1UXJsT0Y2S2xITTU0bzhmQWk2YjVKanB1dHFfLWd3YWpzWTVmUk9RMnpKOXFjbGcwM3VVWXNfR3NFaVV1dFpNNy1YLWlVYmdNMnR4b3NVcHhZMHpXUU1iZjlGSzBLZ2h4THZSWmlyLVIzM0tuQQ?oc=5",
+      "summary": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone&nbsp;&nbsp;Seeking Alpha",
+      "published": "Fri, 01 Jan 2027 04:29:00 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "Chip Stocks To Watch And Semiconductor Industry News - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOE90WGMyV2RoaVE5dU0tX2NTMFNLejVhRWoxZEZpS3lBVllNSGlZMkNpVkZoRTd2YmI2dXBDM1NEUVlEZU1tcTU5aDZmZXhZUzJ0cHJ5YUVNZkt1aHdPZFFyYUo0X0poc1VQb0hpMlpGbFhodlpmcUZyMHBNcWFfSFloLUVTaXRGcUM5NngxcXJvMUpxUlBfckl2RWpFX2J4a25McE5iWEZERkE?oc=5",
-      "summary": "Chip Stocks To Watch And Semiconductor Industry News&nbsp;&nbsp;Investor's Business Daily",
-      "published": "Thu, 31 Dec 2026 16:13:00 GMT"
+      "title": "Why Is TSM Stock Rising Premarket? - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0IzT1pGZ1JESnZlRkdkampTalg2ODFiSExpME4wZUtNVHJWSzR1U1pDNWFkcXAyeVlyVjl3NVFQamg5dmdVVE1uYWhxVE9ta2RwRXVrcy13RW1UTjhQTU56RWV5allqYm5mNENqTkpXSExmTjdhSU5sT1dRZHJXNUxyRDhxdEo4dEdFeTBscUlVenhSTmVfa18tUFNSQQ?oc=5",
+      "summary": "Why Is TSM Stock Rising Premarket?&nbsp;&nbsp;Stocktwits",
+      "published": "Fri, 01 Jan 2027 13:09:42 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the Memory Slowdown - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTUc0UnZ1THdFOVNWMlJUZ293M2R0UHFCS0I1d2RwclhNOTktVEZGc2M4VHk0SmJ2TFNrY043aFZ2MHRnZmdSSFk3VTlaU3lfZ3ByQnF6UWpGNjBMTHZOcVRJcWQ0LUdWNXRLdGtrSTZIaWdqMmEyMU94NmdlQnVoS2JObDBPQmhaaDFEMXF2QVcwUDlTMll3SGF3bXNmMHZIalBiRHhLaTY4djJ0c1Y0Tjg0dUtXcTI1Vk9zM0xGajhLNTNGRXRQQmZZMlI?oc=5",
-      "summary": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the Memory Slowdown&nbsp;&nbsp;24/7 Wall St.",
-      "published": "Thu, 31 Dec 2026 18:08:00 GMT"
+      "title": "3 Korean Chip Stocks With Low P E Ratios and Pricing Power - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHZLMmVxTXU2bHdFS0hXM1A4S3ZiRWQyWDRBV2VzdFJrNDVZdkxrdG1pZDVqejNVdEtYNnRJZmkwWGM5dXVoX2pnVkJqMzY1UkVwN1RVVFZ2MkRIQU90by1mVjQya3E0T05la1p4WHUtTFF5TlJlbXE0WW1vR0JkUHcyLUNnYmlpLVozdE9KcURMX3c?oc=5",
+      "summary": "3 Korean Chip Stocks With Low P E Ratios and Pricing Power&nbsp;&nbsp;Yahoo Finance",
+      "published": "Fri, 01 Jan 2027 10:08:03 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWU2NjVrb29MbmhvN2M5RTdLMkZta2FvR0Z0MUc1Z0c5dTkxQWRicjkxS2NnVkdiV29FZDUtWWJ4S1JWckQxdEIxMHZsSmZCV3Jyb2MxSDYzd3BvX1pRX1RxOTFrekpYQ05CVGRhSEZ1bHBBSDhRc2g1VXdyQWxGT0h2MXR1VHBLVFJraFlPdXRRd0h0NFM4RXdkbHotaEp5aEdwUHZ2UmVSOS15SEVWMm4wdlI0ems?oc=5",
-      "summary": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH)&nbsp;&nbsp;Seeking Alpha",
-      "published": "Thu, 31 Dec 2026 16:55:57 GMT"
+      "title": "Wall Street posts its weakest year since 2022 as Nvidia falls 28% and Apple gains 24% - CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xMFhzWlBuWXgyZnN3M3RPQUVGM3lXT3F0aTh5WURiU0lpZ2FObjY2b1ZWUEhnVjRFd1RiYURCSDlIZi1maFZsV3FzU2VNRmZIdWNfSnlWM1haV3ZUVGFHOW9rNlVNWTU5blEzVGFHeXdlRy0yLThaSEhVbw?oc=5",
+      "summary": "Wall Street posts its weakest year since 2022 as Nvidia falls 28% and Apple gains 24%&nbsp;&nbsp;CEO Magazyn",
+      "published": "Fri, 01 Jan 2027 06:21:02 GMT"
     },
     {
       "source": "GoogleNews美股科技",
-      "title": "ON Semiconductor (ON) Faces An Auto Slowdown Test Following Its AI Data Center Push - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd0FTT1NOanVselE5MVZGWWJhNlJPNnRXLU9fdUVsY1IxM1RDUW9sQ0E1aV9Fc0dDZzg3d0JWR2k0MjNwbTR2WW0wWVhhNDliZ0l1TTUzQ1FuTm9hWWJDQ2pfV1VzajRTLS1reW04dGUyOWZxWENWTGpvSW5FaGZNYkQ5TFI0ZnBFVG1wM1VLNEFYX1czYm5nTVUxUTdHX2VFTHBMbzlORTZwTzRSX0w2M19yYWFtQkVfUkpyNkoyY1Z2dFQyeE5JMEtWaHJKejU3dG9BV2xB0gHbAUFVX3lxTE9kUWI1NTJCVWoxeXRNVGg0Wm14X3Z1VW9lTmFPcFJzMlYxUGxNVS01eUkxNXY0YUJHbGNFc2NpMERlMjNfWWw0N1o0bmpiZ0JKQ1hxOG9tWFlqanpEbU9jR0lLVVdDX3ZJUlZ2djVEVFBaTDBMMUJCUzdpRkljbzNlVUZpZko4U1BrZnZHRVZRZ1Fnb0R0ZC1fcUpZY1ZjQ0VDbnh4UVdLYVVlcDZWTHloRXNMM0ZmSExNdFpsenkyTGJxZUR6RS04Ym91Nms4b19lVi16ZXJqaFFTVQ?oc=5",
-      "summary": "ON Semiconductor (ON) Faces An Auto Slowdown Test Following Its AI Data Center Push&nbsp;&nbsp;Simply Wall St",
-      "published": "Thu, 31 Dec 2026 12:11:54 GMT"
+      "title": "Intel (INTC) Draws Fresh Focus As A Taiwan Conflict Supply Chain Backstop - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUEk5UmdRcXdVQl94WHRhRm9xWFdNM18wVDBOd0RFNnh5MDAwTWhHbFJVUDRLTzI5amR1NnJxWGE0ZTFJUnZmU2pQOFUzSy1wOUE2VVNQeTRlS2NlWXV4dnllWi15d0Q4N2RqTVd0WXhtRXEwSm41Nm5kaGk3dktoVjVjVTRHdUp0cEEzcEVTN3dUVHMzQmMzX0FvWkc4WlN6SHhXZFBLVU1Fd2U1a1VQQ0F5OWlHSG5IWkVkZUhVckZ2eU1pYlQzMk9n0gHPAUFVX3lxTE1Zc2s3NHpod09iT3FzbmpJRVBIcVdPX1ZndEwtbzk5SWZfb0JiUmlHZ2JhZFE0ZG5KbTVBT0hLdFJqdll0SWpCTGlKQkZSY3dkaWEyTXlaRy1BM3RZTFd6OVEtQmRSNFQweklxZWVfQWU0RVhILUc2WFFvWWpETVFnV0ZVdXBGR1lwTUJaNVR0Rk9ucVBlMFVNOGlhNW1YQlc2R1R3RFVYdW5rR2tEMXB5OE1jX3o3SUhsQlVVZHdpeEtNM1VMTTA2bEUxYUZJQQ?oc=5",
+      "summary": "Intel (INTC) Draws Fresh Focus As A Taiwan Conflict Supply Chain Backstop&nbsp;&nbsp;Simply Wall St",
+      "published": "Fri, 01 Jan 2027 21:13:39 GMT"
     }
   ]
 }

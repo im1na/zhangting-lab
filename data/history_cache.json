@@ -23205,7 +23205,7 @@
     "tsmc_change": -25.0,
     "tsmc_change_pct": -1.15,
     "tsmc_low": 2135.0,
-    "usd_twd": 33.114,
+    "usd_twd": 33.067,
     "usd_twd_note": "最新即期匯率參考",
     "futures": {
       "contract": "1 月合約",
@@ -23214,7 +23214,7 @@
       "night_change_pct": -1.31,
       "day_close": 37391,
       "day_settlement": 37364,
-      "timestamp": "1/01 07:03"
+      "timestamp": "1/02 07:02"
     },
     "insti_totals_billion": {
       "foreign": -214.71,

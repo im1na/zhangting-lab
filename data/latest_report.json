@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "fetch_status": {
-    "run_at_taipei": "2027-01-01T07:03:34.225526+08:00",
+    "run_at_taipei": "2027-01-02T07:01:48.514170+08:00",
     "offline": false,
     "twse_taiex": {
       "ok": true,
@@ -104,13 +104,13 @@
     },
     "overnight_t1_check": {
       "ok": true,
-      "prev_date": "2026-12-30",
-      "checked": 8
+      "prev_date": "2026-12-31",
+      "checked": 0
     }
   },
   "market_summary": {
-    "report_date": "2027-01-01",
-    "report_updated_taipei": "07:03",
+    "report_date": "2027-01-02",
+    "report_updated_taipei": "07:01",
     "tw_trade_date": "2026-12-31",
     "tw_trade_day_md": "12/31",
     "us_trade_date": "2026-12-31",
@@ -143,7 +143,7 @@
     "tsmc_change": -25.0,
     "tsmc_change_pct": -1.15,
     "tsmc_low": 2135.0,
-    "usd_twd": 33.114,
+    "usd_twd": 33.067,
     "usd_twd_note": "最新即期匯率參考",
     "futures": {
       "contract": "1 月合約",
@@ -152,7 +152,7 @@
       "night_change_pct": -1.31,
       "day_close": 37391,
       "day_settlement": 37364,
-      "timestamp": "1/01 07:03"
+      "timestamp": "1/02 07:02"
     },
     "insti_totals_billion": {
       "foreign": -214.71,
@@ -28545,9 +28545,9 @@
       "afterQuotes": [
         [
           "MU",
-          -0.32,
-          677.83,
-          "07:00"
+          -0.65,
+          675.62,
+          "08:55"
         ],
         [
           "SKHY",
@@ -28600,9 +28600,9 @@
       "afterQuotes": [
         [
           "SNDK",
-          -0.08,
-          83.7,
-          "07:00"
+          -0.14,
+          83.65,
+          "08:55"
         ],
         [
           "SIMO",
@@ -28759,9 +28759,9 @@
       "afterQuotes": [
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ],
         [
           "MRVL",
@@ -28834,8 +28834,8 @@
         ],
         [
           "CSCO",
-          -2.23,
-          134.31
+          0.36,
+          131.09
         ],
         [
           "UI",
@@ -28876,8 +28876,8 @@
         ],
         [
           "CSCO",
-          -2.23,
-          134.31
+          0.36,
+          131.09
         ],
         [
           "UI",
@@ -28922,9 +28922,9 @@
         ],
         [
           "CSCO",
-          0.0,
-          134.31,
-          "收盤"
+          0.13,
+          131.26,
+          "05:22"
         ],
         [
           "UI",
@@ -29223,8 +29223,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -29250,8 +29250,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -29280,7 +29280,7 @@
         [
           "FLEX",
           0.0,
-          85.96,
+          85.97,
           "收盤"
         ],
         [
@@ -29433,15 +29433,15 @@
       "afterQuotes": [
         [
           "NVDA",
-          0.02,
-          134.88,
-          "07:00"
+          -0.3,
+          134.45,
+          "08:55"
         ],
         [
           "AMD",
-          -0.02,
-          466.29,
-          "07:00"
+          -0.29,
+          465.01,
+          "08:55"
         ],
         [
           "INTC",
@@ -29451,9 +29451,9 @@
         ],
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ],
         [
           "MRVL",
@@ -29506,9 +29506,9 @@
         ],
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ]
       ]
     },
@@ -29992,8 +29992,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -30039,8 +30039,8 @@
         ],
         [
           "FLEX",
-          -0.03,
-          85.96
+          -0.02,
+          85.97
         ],
         [
           "CLS",
@@ -30056,15 +30056,15 @@
       "afterQuotes": [
         [
           "NVDA",
-          0.02,
-          134.88,
-          "07:00"
+          -0.3,
+          134.45,
+          "08:55"
         ],
         [
           "AMD",
-          -0.02,
-          466.29,
-          "07:00"
+          -0.29,
+          465.01,
+          "08:55"
         ],
         [
           "DELL",
@@ -30093,7 +30093,7 @@
         [
           "FLEX",
           0.0,
-          85.96,
+          85.97,
           "收盤"
         ],
         [
@@ -30226,9 +30226,9 @@
         ],
         [
           "AVGO",
-          0.23,
-          387.75,
-          "07:00"
+          0.06,
+          387.07,
+          "08:55"
         ],
         [
           "MRVL",
@@ -30238,9 +30238,9 @@
         ],
         [
           "NVDA",
-          0.02,
-          134.88,
-          "07:00"
+          -0.3,
+          134.45,
+          "08:55"
         ]
       ]
     },
@@ -30520,9 +30520,9 @@
       "afterQuotes": [
         [
           "TSM",
-          0.0,
-          339.09,
-          "07:03"
+          -0.1,
+          338.76,
+          "08:55"
         ],
         [
           "UMC",
@@ -31164,9 +31164,9 @@
       "pct": -1.33,
       "prior": 136.67,
       "ah": [
-        134.88,
-        0.02,
-        "07:00"
+        134.45,
+        -0.3,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/nvda/history/",
       "ahurl": "https://stockanalysis.com/stocks/nvda/"
@@ -31176,9 +31176,9 @@
       "pct": -1.74,
       "prior": 393.69,
       "ah": [
-        387.75,
-        0.23,
-        "07:00"
+        387.07,
+        0.06,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/avgo/history/",
       "ahurl": "https://stockanalysis.com/stocks/avgo/"
@@ -31188,9 +31188,9 @@
       "pct": -2.61,
       "prior": 698.22,
       "ah": [
-        677.83,
-        -0.32,
-        "07:00"
+        675.62,
+        -0.65,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/mu/history/",
       "ahurl": "https://stockanalysis.com/stocks/mu/"
@@ -31200,9 +31200,9 @@
       "pct": -0.67,
       "prior": 341.38,
       "ah": [
-        339.09,
-        0.0,
-        "07:03"
+        338.76,
+        -0.1,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/tsm/history/",
       "ahurl": "https://stockanalysis.com/stocks/tsm/"
@@ -31212,9 +31212,9 @@
       "pct": -1.41,
       "prior": 473.05,
       "ah": [
-        466.29,
-        -0.02,
-        "07:00"
+        465.01,
+        -0.29,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/amd/history/",
       "ahurl": "https://stockanalysis.com/stocks/amd/"
@@ -31284,9 +31284,9 @@
       "pct": -2.08,
       "prior": 85.55,
       "ah": [
-        83.7,
-        -0.08,
-        "07:00"
+        83.65,
+        -0.14,
+        "08:55"
       ],
       "url": "https://stockanalysis.com/stocks/sndk/history/",
       "ahurl": "https://stockanalysis.com/stocks/sndk/"
@@ -31892,13 +31892,13 @@
       "ahurl": "https://stockanalysis.com/stocks/smtc/"
     },
     "CSCO": {
-      "c": 134.31,
-      "pct": -2.23,
-      "prior": 137.38,
+      "c": 131.09,
+      "pct": 0.36,
+      "prior": 130.62,
       "ah": [
-        134.31,
-        0.0,
-        "收盤"
+        131.26,
+        0.13,
+        "05:22"
       ],
       "url": "https://stockanalysis.com/stocks/csco/history/",
       "ahurl": "https://stockanalysis.com/stocks/csco/"
@@ -32000,11 +32000,11 @@
       "ahurl": "https://stockanalysis.com/stocks/jbl/"
     },
     "FLEX": {
-      "c": 85.96,
-      "pct": -0.03,
+      "c": 85.97,
+      "pct": -0.02,
       "prior": 85.99,
       "ah": [
-        85.96,
+        85.97,
         0.0,
         "收盤"
       ],
@@ -32420,13 +32420,13 @@
       "ahurl": "https://stockanalysis.com/stocks/nke/"
     },
     "EWT": {
-      "c": 75.01,
-      "pct": -1.19,
-      "prior": 75.91,
+      "c": 75.22,
+      "pct": -0.57,
+      "prior": 75.65,
       "ah": [
-        75.01,
-        0,
-        "05:10"
+        75.22,
+        0.0,
+        "收盤"
       ],
       "url": "https://stockanalysis.com/etf/ewt/history/",
       "ahurl": "https://stockanalysis.com/etf/ewt/"
@@ -37958,89 +37958,8 @@
       }
     ],
     "branch_top5": [],
-    "prev_sell_date": "12/30",
-    "prev_sell_checks": [
-      {
-        "code": "7765",
-        "name": "中華資安",
-        "broker": "凱基城中",
-        "prev_lots": 455,
-        "today_net_lots": 169,
-        "today_amount_ntd": 144326000,
-        "today_change_pct": 9.91,
-        "source": "https://tw.stock.yahoo.com/quote/7765/broker-trading"
-      },
-      {
-        "code": "2480",
-        "name": "敦陽科",
-        "broker": "凱基城中",
-        "prev_lots": 912,
-        "today_net_lots": -918,
-        "today_amount_ntd": 234549000,
-        "today_change_pct": 9.89,
-        "source": "https://tw.stock.yahoo.com/quote/2480/broker-trading"
-      },
-      {
-        "code": "3163",
-        "name": "波若威",
-        "broker": "美商高盛",
-        "prev_lots": 327,
-        "today_net_lots": 126,
-        "today_amount_ntd": 50967000,
-        "today_change_pct": 3.59,
-        "source": "https://tw.stock.yahoo.com/quote/3163/broker-trading"
-      },
-      {
-        "code": "6690",
-        "name": "安碁資訊",
-        "broker": "美商高盛",
-        "prev_lots": 204,
-        "today_net_lots": 532,
-        "today_amount_ntd": 239134000,
-        "today_change_pct": 9.9,
-        "source": "https://tw.stock.yahoo.com/quote/6690/broker-trading"
-      },
-      {
-        "code": "2471",
-        "name": "資通",
-        "broker": "凱基城中",
-        "prev_lots": 599,
-        "today_net_lots": -325,
-        "today_amount_ntd": 35912500,
-        "today_change_pct": 9.95,
-        "source": "https://tw.stock.yahoo.com/quote/2471/broker-trading"
-      },
-      {
-        "code": "6690",
-        "name": "安碁資訊",
-        "broker": "凱基台北",
-        "prev_lots": 135,
-        "today_net_lots": -56,
-        "today_amount_ntd": 25172000,
-        "today_change_pct": 9.9,
-        "source": "https://tw.stock.yahoo.com/quote/6690/broker-trading"
-      },
-      {
-        "code": "2471",
-        "name": "資通",
-        "broker": "凱基台北",
-        "prev_lots": 415,
-        "today_net_lots": -327,
-        "today_amount_ntd": 36133500,
-        "today_change_pct": 9.95,
-        "source": "https://tw.stock.yahoo.com/quote/2471/broker-trading"
-      },
-      {
-        "code": "3163",
-        "name": "波若威",
-        "broker": "摩根大通",
-        "prev_lots": 70,
-        "today_net_lots": 237,
-        "today_amount_ntd": 95866500,
-        "today_change_pct": 3.59,
-        "source": "https://tw.stock.yahoo.com/quote/3163/broker-trading"
-      }
-    ],
+    "prev_sell_date": "12/31",
+    "prev_sell_checks": [],
     "desk_activity": {
       "2345": {
         "name": "凱基城中",
@@ -39316,13 +39235,13 @@
     "ai_model": "gemini-3.5-flash",
     "ai_status": "ok",
     "hero": {
-      "sub_headline": "美股封關交投清淡重挫，夜盤期貨回檔拖累加權開盤壓力",
-      "intro_1": "2026年最後一個交易日美股四大指數全數收黑，費城半導體大跌1.6%，美光修正2.61%，引發半導體族群提振乏力。加上地緣政治美伊衝突升溫推升油價，VIX波動率指數跳升5.17%，美股封關前觀望情緒濃厚。",
-      "intro_2": "台股加權指數前一交易日收在 38,835.27 點，雖然守穩三線之上，但夜盤期貨大跌 509 點至 38,366 點，外資期貨淨空單更高達 98,603 口，三大法人單日賣超 199.35 億元。今日開盤面臨夜盤補跌壓力，需觀察月線與整數關卡支撐。"
+      "sub_headline": "封關後美股重挫與關稅升溫 考驗元月開紅盤支撐力道",
+      "intro_1": "2026年最後一個交易日美股主要指數普遍回落，費城半導體大跌 1.6%，台指期夜盤亦重挫 509 點（-1.31%），使 2027 年台股首個交易日面臨開紅盤壓力。此外，美國針對銅關稅與先進 AI 晶片出口管制新法於元旦起生效，市場風險偏好轉趨克制。",
+      "intro_2": "儘管短線地緣政治與監管審查帶來逆風，但台積電法說會即將登場，加上矽晶圓迎來漲價潮、PCB 產業啟動 3,500 億元史上最大擴產計畫，中長線產業基本面仍具韌性。投資人宜觀察外資期貨淨空單變化與雙資護盤個股之支撐表現。"
     },
     "world": {
-      "headline": "美股四大指數回檔，油價飆漲與地緣風險加劇市場觀望",
-      "intro": "美國科技股高檔賣壓湧現，輝達下跌 1.33%、美光跌 2.61%，費半跌幅達 1.6%。此外美伊局勢緊張帶動布蘭特期油單日波動，短線市場避險情緒升溫，壓抑科技股評價。",
+      "headline": "美股封關交投清淡 科技股回檔與關稅升溫壓抑市場風險偏好",
+      "intro": "跨年夜美股四大指數全數收跌，標普 500 下降 0.9%、那斯達克跌 0.96%，VIX 波動率指數回升 5.17%。白宮宣布對進口精煉銅課徵關稅，疊加美國出口管制法案生效，引發高估值科技族群拉鋸與資金防禦性輪動。",
       "extra_oil_and_vix": [
         {
           "id": null,
@@ -39379,267 +39298,163 @@
       ]
     },
     "market": {
-      "headline": "台股封關日終場下跌240點，夜盤期貨暴跌逾500點防禦壓力大增",
-      "intro": "加權指數雖暫守三線，但台指夜盤急挫 509 點跌破月線，外資單日大幅賣超 214.71 億元且期貨未平倉空單維持高位。今日盤面將面臨跳空開低壓力，提防高基期AI與記憶體族群震盪。",
+      "headline": "台指期夜盤下探 38,366 點 外資空單高企增添加權指數開盤考驗",
+      "intro": "台股封關日收在 38,835.27 點，外資單日賣超 214.71 億元，期貨淨空單仍高達 9.86 萬口。夜盤急跌 509 點跌破月線位置（38,497 點），開盤須嚴格觀察月線防守韌性與法人回補力道。",
       "scenarios": [
         {
           "kind": "fall",
-          "label": "情境一：低開回測月線尋求支撐",
-          "text": "若受美股與夜盤期貨大跌影響開低，大盤將直接回測 MA20 扣抵防線。若權值股台積電與鴻海出現逢低買盤止跌，且成交量控制在合理範圍，則有機會下影線收復部分失地。"
+          "label": "跳空開低測防線",
+          "text": "若受到台指期夜盤重挫影響，開盤失守月線（38,497 點），避險賣壓可能出籠，需關注台積電 2,100 元關卡及外資空單是否有獲利平倉動作。"
         },
         {
           "kind": "flat",
-          "label": "情境二：開低拉回平盤附近狹幅震盪",
-          "text": "若資安、網通及重電等防禦性強勢族群接棒撐盤，且外資現貨賣壓見好就收，指數可能於 38,400-38,600 點區間進行狹幅整理。"
+          "label": "開低走高回升震盪",
+          "text": "若低開後獲得內資法人與高股息資金進場支撐，指數快速抽離月線低點，市場焦點將轉向矽晶圓與高階 PCB 裝機受惠股。"
         },
         {
           "kind": "rise",
-          "label": "情境三：內資護盤逢低反彈強勢翻紅",
-          "text": "若買盤在封關後元月行情預期下強烈進場，拉抬低估值與題材黑馬股，大盤將迅速站回 38,639 點（5日線）上方，化解短線拉回危機。"
+          "label": "雙資卡位抗震強彈",
+          "text": "若美股電子盤止跌、台積電法說會前買盤湧入，權值股順利撐盤，指數有望重返 5 日線（38,519 點）上方維持偏多整理。"
         }
       ]
     },
     "stories": [
       {
-        "key": "spacex-blackwell",
-        "sector": "AI伺服器",
-        "tone": "利多",
-        "title": "馬斯克算力擴張宣布已部署120萬顆Blackwell AI伺服器供應鏈需求受矚",
-        "body": "SpaceX執行長馬斯克宣布旗下已有逾120萬顆輝達Blackwell晶片投入運行，包含100萬顆GB300，顯示AI巨頭算力軍備競賽加碼。市場觀察AI伺服器代工大廠接單動能，唯需留意組裝毛利與料況供應。",
-        "up": "AI算力建置需求持續高漲，龍頭伺服器組裝業者受惠大型雲端服務商（CSP）積極拉貨。",
-        "dn": "若晶片交期延宕或算力投資效益受到檢視，組裝廠毛利可能承受拉鋸壓力。",
-        "watch": "追蹤伺服器出貨時程、Blackwell晶片交期與相關組裝廠Q1單月營收動能。",
-        "codes": [
-          "2317",
-          "2382",
-          "3231"
-        ],
-        "label": "經濟日報",
-        "url": "https://money.udn.com/money/story/5612/9974069",
-        "topic": "",
-        "also": "",
-        "moreLinks": []
-      },
-      {
-        "key": "ai-power-800v",
-        "sector": "電源/重電",
-        "tone": "利多",
-        "title": "AI資料中心功耗挑戰MW等級 800V高壓直流HVDC成AI電源關鍵趨勢",
-        "body": "隨AI晶片效能提升，伺服器機櫃功耗大幅飆升。市場預期2023至2028年AI伺服器電源市場規模大增，800V高壓直流（HVDC）架構崛起，台系電源龍頭與重電設備廠受矚目。",
-        "up": "資料中心電能轉換效率需求急迫，高壓直流產品單價與毛利可望顯著提升。",
-        "dn": "新規格驗證時間長且電網升級成本高，短線貢獻可能需視客戶建置進度而定。",
-        "watch": "留意800V HVDC電源模組認證進度及重電業者電網出貨數據。",
-        "codes": [
-          "2308",
-          "2301",
-          "1503"
-        ],
-        "label": "經濟日報",
-        "url": "https://money.udn.com/money/story/5607/9973766",
-        "topic": "",
-        "also": "",
-        "moreLinks": []
-      },
-      {
-        "key": "cybersecurity-ipc",
-        "sector": "資安/網通",
-        "tone": "利多",
-        "title": "AI應用從資本支出轉向驗證現金流 資安防護與工業電腦受資金青睞",
-        "body": "法人指出AI產業發展進入驗證現金流階段，防禦性與實質業績兼具的資安及工業軟硬體族群吸引資金青睞。櫃買指數表現亮眼，相關軟體與資安服務營運展望看佳。",
-        "up": "企業AI部署帶動資安需求上升，相關訂單能見度佳且獲利表現穩定。",
-        "dn": "部分軟體與資安個股短期漲幅過大，高估值可能面臨技術面獲利了結賣壓。",
-        "watch": "追蹤資安軟體服務商月度營收成長率及法人買超續航力。",
-        "codes": [
-          "7765",
-          "6690",
-          "6416"
-        ],
-        "label": "永豐金證券",
-        "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxNVUJlTW5yQV9CWEw2dFdzY2dCemticE1saHZZMWRFZklpbVRCSlZObXpWNHYzdTFhWlNVV1BoVDZCMGE4b3BEOENWTEFfeXhCcEFMSzdpcTlLSDB3YVRlV1ZmZmVteklrdjdvODdRREplY3FjWmM5MG5jXzJVTkg1WWR5QS11d2dzeXVoSUZHaXV3WkZZdHlkWmJXeVZqYW14cmF6bVBCWDg1TlRMbjhzMlVGVGJhNjdWTzZieW1wUFhrb3pyaWFxNlYteHpPcWRCTy1WRS15SE54RG5PbTAzVzJjdFFpSTEwTVFFRGpudm5uWjdnUHp3RFhQUldaakdrNmFqUW9ZRWlxUlcxUGU1bjdfamszSXRpUUlGVmZFX3lGM3NkTDhEdlZaOG9wVEFScDVpUzk0NERvVFBkUWJ0R3ppdy1wcEM4QVdQZHBDVDJsNzFhbVNCSC1aNDBoNjA1MzB5eHBzRXR4Z3Y3YnJvMDhxZFh2M2F6MFM3bGhadmdDWVJyMkIwTTBCUEl6V1NvUEdRSkxCWEQ1YzZ3N24yeHQ3bldkeV9IdGdyd1JSQzBOU0dzc3FEbnhrVEpvY29BNXZjTWRLMGpYek9pdzdsMFVfUnJZd3BvMTdEOVloeXlXRjdhZDhuZUhpUjRFLTAzcEdjV2NZTTJ2SFhrR050dmg5a0QwbW00YWc1UnpJOUpWSWJmdkkyVzgzVWg1NUJMTVVxMUg3TkNwUHJqLThFazJsZ2FselRtcENQbUtDMFVCQzdk?oc=5",
-        "topic": "",
-        "also": "",
-        "moreLinks": []
-      },
-      {
-        "key": "microsoft-robotics",
-        "sector": "機器人",
-        "tone": "利多",
-        "title": "微軟預測2027年人形機器人規模化商用 實體AI落地帶動台廠供應鏈",
-        "body": "微軟AI高層發布預測指出，2027年全球人形機器人出貨量將跨越10萬台門檻。實體AI落地應用加速，台系機器人手臂、工業電腦與自動化設備業者迎來市場擴增商機。",
-        "up": "實體AI與自動化製造商機龐大，相關關鍵零組件與系統整合業者享有潛在市場評價提升。",
-        "dn": "人形機器人目前仍處早期量產驗證階段，對短線營收實質貢獻仍有限。",
-        "watch": "留意機器人展覽時程、工業電腦廠商在機器視覺與手臂整合之進展。",
-        "codes": [
-          "4585",
-          "8234",
-          "2395"
-        ],
-        "label": "經濟日報",
-        "url": "https://money.udn.com/money/story/5612/9974068",
-        "topic": "",
-        "also": "",
-        "moreLinks": []
-      },
-      {
-        "key": "semicon-memory-pullback",
-        "sector": "晶片與記憶體",
-        "tone": "利空",
-        "title": "費半指數下跌1.6% 美光等美晶片股回檔壓抑台系記憶體與封測表現",
-        "body": "美股2026年最後一個交易日收跌，費城半導體指數修正1.6%，美光下跌2.61%。美國將長鑫存儲移出黑名單疑慮與半導體歲末結算賣壓湧現，相關記憶體與封測族群面臨短期股價修正壓力。",
-        "up": "記憶體現貨價中長期若維持回升，獲利基本面仍具改善空間。",
-        "dn": "美股晶片股修正引發外資調節，記憶體與封測族群面臨評價面壓抑。",
-        "watch": "關注記憶體現貨報價變化、法說會展望及外資賣超力道是否減緩。",
-        "codes": [
-          "2408",
-          "2344",
-          "8299"
-        ],
-        "label": "中央社",
-        "url": "https://www.cna.com.tw/news/afe/202701010018.aspx",
-        "topic": "",
-        "also": "",
-        "moreLinks": []
-      },
-      {
-        "key": "delta-succession",
-        "sector": "企業傳承/電源",
+        "key": "tsmc-fashuo-preview",
+        "sector": "先進製程/半導體",
         "tone": "分歧",
-        "title": "台達電創辦人鄭崇華辭世 經營團隊完成世代傳承迎接AI世代挑戰",
-        "body": "台達電創辦人鄭崇華辭世，享耆壽92歲。公司公告兩階段世代傳承已完備，新團隊接手運作。市場認同其永續經營根基，惟經營領袖謝幕後的經營穩定度與AI新浪潮應變仍受法人長期追蹤。",
-        "up": "接班體系早已運作多年，公司在AI電源與永續節能之產業龍頭地位不易動搖。",
-        "dn": "精神領袖離世可能引發部分短期觀望籌碼，新經營團隊需持續以績效展現執行力。",
-        "watch": "追蹤外資法人對公司治理解讀、法人說明會營運指引與電源出貨動態。",
-        "codes": [
-          "2308"
-        ],
-        "label": "經濟日報",
-        "url": "https://money.udn.com/money/story/5612/9974062",
-        "topic": "",
-        "also": "",
-        "moreLinks": []
-      },
-      {
-        "key": "geopolitical-oil-risk",
-        "sector": "總體經濟/地緣政治",
-        "tone": "利空",
-        "title": "美伊緊張升溫推動油價創高 波動率VIX攀升加劇高位市場拉回壓力",
-        "body": "地緣政治衝突加劇，帶動國際原油價格衝高，引發市場對通膨降溫進程與降息時間點延後之疑慮。美股VIX波動率指數跳升，外資夜盤期貨淨空單居高不下，整體市場大盤承壓。",
-        "up": "油價上漲帶動部分塑化與上游原物料避險買盤。",
-        "dn": "通膨疑慮再起使聯準會降息時程產生變數，高估值科技權值股承受折現率壓抑。",
-        "watch": "留意美聯儲利率決議預期變化、油價走勢及台指期外資淨空單變化。",
+        "title": "台積電法說會14日登場 法人推演三情境牽動台股走向",
+        "body": "台積電法說會將於1月中旬登場，法人指出若資本支出及展望優於預期，將激勵台股挑戰新高；然而美晶片出口管制新法上路與高估值修正，使短線股價呈現拉鋸觀望。",
+        "up": "資本支出展望超預期、先進製程產能滿載及高階封裝報價有撐。",
+        "dn": "地緣政治風險升溫、海外廠成本上升及客戶下修投片量。",
+        "watch": "觀察法說會對2027年資本支出數字之預估與3奈米/2奈米產能排程。",
         "codes": [
           "2330"
         ],
-        "label": "中央社",
-        "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
+        "label": "經濟日報證券",
+        "url": "https://money.udn.com/money/story/5607/9975454",
         "topic": "",
         "also": "",
         "moreLinks": []
-      }
-    ],
-    "policy": [
-      {
-        "id": null,
-        "data_set": null,
-        "data_sector": null,
-        "caption": "國安基金 修法程序 通過初審",
-        "stamp": "通過初審",
-        "title": "可動用上限擬由 5,000 億元提高至 1 兆元",
-        "paragraphs": [
-          "立法院財委會完成初審，仍待院會審議。草案擬優先向金融機構借款，另保留向四大基金借用 3,000 億元的額度。這次調整的是可動用上限，實際進場還要另行決議。"
-        ],
-        "verbatim_text": "國安基金 修法程序 通過初審 可動用上限擬由 5,000 億元提高至 1 兆元 立法院財委會完成初審，仍待院會審議。草案擬優先向金融機構借款，另保留向四大基金借用 3,000 億元的額度。這次調整的是可動用上限，實際進場還要另行決議。 立法院｜會議資料 中央社｜初審條文",
-        "links": [
-          {
-            "label": "立法院｜會議資料",
-            "href": "https://ppg.ly.gov.tw/ppg/sittings/2026121897/details?meetingDate=115%2F12%2F23",
-            "is_external": true,
-            "domain": "ppg.ly.gov.tw"
-          },
-          {
-            "label": "中央社｜初審條文",
-            "href": "https://www.cna.com.tw/news/afe/202612230110.aspx",
-            "is_external": true,
-            "domain": "www.cna.com.tw"
-          }
-        ]
       },
       {
-        "id": null,
-        "data_set": null,
-        "data_sector": null,
-        "caption": "經濟部 11 月生產統計 已公布",
-        "stamp": "已公布",
-        "title": "工業、製造業生產雙創高，連續 33 個月年增",
-        "paragraphs": [
-          "11 月工業生產指數 156.91，年增 29.38%。製造業生產指數 161.41，年增 31.42%。AI 與高效能運算帶動需求，後續對照晶圓廠與封測廠營收。"
+        "key": "wafer-price-hike-2027",
+        "sector": "半導體材料",
+        "tone": "利多",
+        "title": "矽晶圓產業迎景氣反轉 產能趨滿帶動報價與再生晶圓走揚",
+        "body": "半導體矽晶圓產業去年完成庫存去化後，2027年迎來景氣全面復甦。法人看好環球晶、台勝科、合晶等業者產能滿載並展現訂單議價力，連帶推升再生晶圓業者營運。",
+        "up": "矽晶圓現貨與合約價調漲、客戶拉貨動能強勁、產能利用率回升。",
+        "dn": "成熟製程需求復甦不如預期或客戶轉嫁成本能力受限。",
+        "watch": "追蹤矽晶圓長約（LTA）簽署進度及再生晶圓客戶擴產動態。",
+        "codes": [
+          "6488",
+          "3532",
+          "6182",
+          "8028"
         ],
-        "verbatim_text": "經濟部 11 月生產統計 已公布 工業、製造業生產雙創高，連續 33 個月年增 11 月工業生產指數 156.91，年增 29.38%。製造業生產指數 161.41，年增 31.42%。AI 與高效能運算帶動需求，後續對照晶圓廠與封測廠營收。 台積電 2330 日月光投控 3711 經濟部｜原始統計 中央社｜生產動能",
-        "links": [
-          {
-            "label": "台積電 2330",
-            "href": "#stock-2330",
-            "is_external": false,
-            "domain": ""
-          },
-          {
-            "label": "日月光投控 3711",
-            "href": "#stock-3711",
-            "is_external": false,
-            "domain": ""
-          },
-          {
-            "label": "經濟部｜原始統計",
-            "href": "https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=124932",
-            "is_external": true,
-            "domain": "www.moea.gov.tw"
-          },
-          {
-            "label": "中央社｜生產動能",
-            "href": "https://www.cna.com.tw/news/afe/202612230220.aspx",
-            "is_external": true,
-            "domain": "www.cna.com.tw"
-          }
-        ]
+        "label": "經濟日報證券",
+        "url": "https://money.udn.com/money/story/5607/9975334",
+        "topic": "",
+        "also": "",
+        "moreLinks": []
       },
       {
-        "id": null,
-        "data_set": null,
-        "data_sector": null,
-        "caption": "經濟部 11 月外銷訂單 需求與獲利",
-        "stamp": "需求與獲利",
-        "title": "訂單年增 79.4%，為什麼台燿、景碩和南電還被下調預估？",
-        "paragraphs": [
-          "經濟部統計，11 月外銷訂單達 1,309.8 億美元，月增 5.8%。其中 48.5% 在海外生產。美銀則下修台燿、景碩和南電的獲利預估，關注擴產競爭和客戶付款條件。",
-          "研究室觀察｜全台訂單增加，個別公司的毛利仍可能承壓。接下來看載板廠能否維持報價，以及應收帳款多久能收回。"
+        "key": "pcb-investment-record-high",
+        "sector": "PCB/載板",
+        "tone": "利多",
+        "title": "不畏 AI 短線雜音 PCB 大廠重金擴產總規模破 3,500 億元",
+        "body": "雖然 AI 前景出現短線雜音，但高階 HDI 與 ABF 載板產品需求強勁。欣興、景碩、南電與臻鼎-KY 等業者擴產火力全開，整體投資金額創台灣 PCB 史上新高。",
+        "up": "高階 AI 晶片載板層數提升、HDI 需求旺盛及新產能開出效益。",
+        "dn": "消費性電子需求疲軟、擴產初期折舊費用高昂。",
+        "watch": "關注各家大廠 2027 年資本支出實際落實進度與新廠裝機時程。",
+        "codes": [
+          "3037",
+          "3189",
+          "8046",
+          "4958"
         ],
-        "verbatim_text": "經濟部 11 月外銷訂單 需求與獲利 訂單年增 79.4%，為什麼台燿、景碩和南電還被下調預估？ 經濟部統計，11 月外銷訂單達 1,309.8 億美元，月增 5.8%。其中 48.5% 在海外生產。美銀則下修台燿、景碩和南電的獲利預估，關注擴產競爭和客戶付款條件。 研究室觀察｜全台訂單增加，個別公司的毛利仍可能承壓。接下來看載板廠能否維持報價，以及應收帳款多久能收回。 看美銀調整內容 載板選股 經濟部｜外銷訂單 經濟日報｜美銀觀點",
-        "links": [
-          {
-            "label": "看美銀調整內容",
-            "href": "#item-ccl24",
-            "is_external": false,
-            "domain": ""
-          },
-          {
-            "label": "載板選股",
-            "href": "#abf",
-            "is_external": false,
-            "domain": ""
-          },
-          {
-            "label": "經濟部｜外銷訂單",
-            "href": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129566",
-            "is_external": true,
-            "domain": "www.moea.gov.tw"
-          },
-          {
-            "label": "經濟日報｜美銀觀點",
-            "href": "https://money.udn.com/money/story/5607/9958696?from=edn_hottestlist_rank",
-            "is_external": true,
-            "domain": "money.udn.com"
-          }
-        ]
+        "label": "經濟日報科技",
+        "url": "https://money.udn.com/money/story/5612/9975476",
+        "topic": "",
+        "also": "",
+        "moreLinks": []
+      },
+      {
+        "key": "pcb-equipment-makers-benefit",
+        "sector": "半導體與PCB設備",
+        "tone": "利多",
+        "title": "PCB 載板擴產潮帶勁 迅得、志聖等設備廠受惠交貨成長",
+        "body": "隨著 PCB 與載板大廠資本支出邁入高峰，高階自動化與光學檢測設備需求強勁，帶動迅得、志聖及由田等設備供應鏈營運添增明確成長動能。",
+        "up": "新廠裝機驗收加快、高階自動化設備毛利率提升。",
+        "dn": "客戶延後交貨驗收時程或半導體設備認列遞延。",
+        "watch": "追蹤季度營收認列進度與在建工程訂單在手規模。",
+        "codes": [
+          "6438",
+          "2467",
+          "3455"
+        ],
+        "label": "經濟日報科技",
+        "url": "https://money.udn.com/money/story/5612/9975487",
+        "topic": "",
+        "also": "",
+        "moreLinks": []
+      },
+      {
+        "key": "grok5-ai-server-demand",
+        "sector": "AI伺服器",
+        "tone": "利多",
+        "title": "SpaceX 發表 Grok 5 AI 模型 算力需求擴增挹注台系伺服器鏈",
+        "body": "SpaceX 推出最新 AI 旗艦模型 Grok 5，評測表現優異且訓練效率極高。隨著其後續算力中心規模持續放大，鴻海、緯創與英業達等 AI 伺服器代工廠可望沾光。",
+        "up": "雲端巨頭算力競賽加劇、高階伺服器出貨量增強。",
+        "dn": "晶片供應瓶頸仍存、電源與散熱系統設計變更延宕。",
+        "watch": "檢視代工廠 12 月與首季營收表現及高階機櫃出貨比重。",
+        "codes": [
+          "2317",
+          "3231",
+          "2356"
+        ],
+        "label": "經濟日報科技",
+        "url": "https://money.udn.com/money/story/5612/9975480",
+        "topic": "",
+        "also": "",
+        "moreLinks": []
+      },
+      {
+        "key": "us-ai-export-control-act",
+        "sector": "國際政策/AI晶片",
+        "tone": "利空",
+        "title": "美出口管制新法元旦上路 嚴審 AI 算力與海外資料中心建置",
+        "body": "美國國會通過《出口管制現代化法案》並於元旦生效，旨在嚴查第三國轉運與高階 AI 晶片技術流向。東南亞等新興資料中心審查趨嚴，短線供應鏈增添不確定性。",
+        "up": "防禦型個股與國內內需族群獲得避險資金駐足。",
+        "dn": "海外資料中心拉貨進度放緩、高風險地區出貨審核期拉長。",
+        "watch": "留意各家伺服器廠東南亞新廠核准進度與終端客戶合規聲明。",
+        "codes": [
+          "2330",
+          "6669"
+        ],
+        "label": "經濟日報科技",
+        "url": "https://money.udn.com/money/story/5612/9975482",
+        "topic": "",
+        "also": "",
+        "moreLinks": []
+      },
+      {
+        "key": "institutional-buyers-january",
+        "sector": "通訊/網通",
+        "tone": "分歧",
+        "title": "元月行情面臨震盪 啟碁等法人雙資抬轎股躍抗震要角",
+        "body": "在大盤受國際股市拉回影響下，法人建議關注外資與投信同步買超、基本面展望佳的個股。啟碁等網通族群獲雙資卡位，成為元月開紅盤資金避風港。",
+        "up": "法人籌碼籌碼集中、高股息殖利率保護、低軌衛星與網通需求穩健。",
+        "dn": "大盤整體賣壓過重拖累大買股、美股網通指標股同步拉回。",
+        "watch": "追蹤外資與投信連續買超張數及股價能否站穩短期均線。",
+        "codes": [
+          "6285"
+        ],
+        "label": "經濟日報證券",
+        "url": "https://money.udn.com/money/story/5607/9975498",
+        "topic": "",
+        "also": "",
+        "moreLinks": []
       }
     ],
     "events": {
@@ -40460,749 +40275,6 @@
       ]
     },
     "evergreen": {
-      "ant": {
-        "eyebrow": "ANTHROPIC / 美東 12.23",
-        "heading": "Anthropic 收漲 10.92%，傑富瑞看好什麼？",
-        "verbatim_lines": [
-          "ANTHROPIC / 美東 12.23",
-          "Anthropic 收漲 10.92%，傑富瑞看好什麼？",
-          "Anthropic（ANT）盤中重回 2 兆美元市值，收在 152.91 美元。傑富瑞分析師 Brent Thill 重申買進，列為首選，目標價 165 美元。",
-          "關鍵在完成一次任務要花多少錢。 Opus 5.6 的計價單位不變，若完成相同工作從 100 個單位降到 70 個，客戶就能少付三成。這是試算示例。台廠還要看客戶新增的使用量，能否抵銷每次任務節省的算力。",
-          "雲端運算 AI 伺服器",
-          "Anthropic｜模型說明 IBD｜傑富瑞觀點 ANT 報價"
-        ],
-        "links": [
-          {
-            "label": "雲端運算",
-            "href": "#cloud",
-            "is_external": false,
-            "domain": ""
-          },
-          {
-            "label": "AI 伺服器",
-            "href": "#ai-server",
-            "is_external": false,
-            "domain": ""
-          },
-          {
-            "label": "Anthropic｜模型說明",
-            "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-            "is_external": true,
-            "domain": "www.anthropic.com"
-          },
-          {
-            "label": "IBD｜傑富瑞觀點",
-            "href": "https://www.investors.com/news/technology/anthropic-stock-ai-sonnet-56/",
-            "is_external": true,
-            "domain": "www.investors.com"
-          },
-          {
-            "label": "ANT 報價",
-            "href": "https://stockanalysis.com/stocks/ant/history/",
-            "is_external": true,
-            "domain": "stockanalysis.com"
-          }
-        ]
-      },
-      "satellite": {
-        "eyebrow": "SPACEX / 美東 12.23",
-        "heading": "馬斯克宣布已部署120萬顆Blackwell晶片，AI伺服器算力軍備加碼",
-        "verbatim_lines": [
-          "SpaceX執行長馬斯克公開表示，旗下已有逾120萬顆輝達Blackwell晶片投入運行，包含100萬顆GB300。顯示AI大咖在伺服器建置與算力部署上持續加大投資規模，可望提振伺服器供應鏈中長線訂單。",
-          "研究室提醒：伺服器組裝廠接單雖強，但需同步關注毛利率變動與散熱、電源配套之供貨進度。"
-        ],
-        "links": [
-          {
-            "label": "經濟日報",
-            "href": "https://money.udn.com/money/story/5612/9974069",
-            "is_external": true
-          },
-          {
-            "label": "MarketWatch｜採購報導",
-            "href": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639",
-            "is_external": true,
-            "domain": "www.marketwatch.com"
-          },
-          {
-            "label": "SPCX 報價",
-            "href": "https://stockanalysis.com/stocks/spcx/",
-            "is_external": true,
-            "domain": "stockanalysis.com"
-          },
-          {
-            "label": "輝達｜晶片與封裝",
-            "href": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "輝達｜系統夥伴",
-            "href": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "經濟日報｜台廠分工",
-            "href": "https://money.udn.com/money/story/124512/9802886?from=edn_newestlist_cate_side",
-            "is_external": true,
-            "domain": "money.udn.com"
-          }
-        ]
-      },
-      "huang": {
-        "supply_chain_rows": [
-          {
-            "category": "晶片與封測",
-            "stocks": [
-              {
-                "label": "台積電 2330",
-                "href": "#stock-2330"
-              },
-              {
-                "label": "日月光投控 3711",
-                "href": "#stock-3711"
-              },
-              {
-                "label": "京元電子 2449",
-                "href": "#stock-2449"
-              }
-            ]
-          },
-          {
-            "category": "載板與板材",
-            "stocks": [
-              {
-                "label": "欣興 3037",
-                "href": "#stock-3037"
-              },
-              {
-                "label": "景碩 3189",
-                "href": "#stock-3189"
-              },
-              {
-                "label": "台光電 2383",
-                "href": "#stock-2383"
-              }
-            ]
-          },
-          {
-            "category": "封裝設備",
-            "stocks": [
-              {
-                "label": "萬潤 6187",
-                "href": "#stock-6187"
-              },
-              {
-                "label": "志聖 2467",
-                "href": "#stock-2467"
-              },
-              {
-                "label": "由田 3455",
-                "href": "#stock-3455"
-              }
-            ]
-          },
-          {
-            "category": "伺服器整合",
-            "stocks": [
-              {
-                "label": "鴻海 2317",
-                "href": "#stock-2317"
-              },
-              {
-                "label": "廣達 2382",
-                "href": "#stock-2382"
-              },
-              {
-                "label": "緯創 3231",
-                "href": "#stock-3231"
-              },
-              {
-                "label": "緯穎 6669",
-                "href": "#stock-6669"
-              }
-            ]
-          },
-          {
-            "category": "電源與散熱",
-            "stocks": [
-              {
-                "label": "台達電 2308",
-                "href": "#stock-2308"
-              },
-              {
-                "label": "光寶科 2301",
-                "href": "#stock-2301"
-              },
-              {
-                "label": "奇鋐 3017",
-                "href": "#stock-3017"
-              },
-              {
-                "label": "雙鴻 3324",
-                "href": "#stock-3324"
-              }
-            ]
-          },
-          {
-            "category": "光通訊與互連",
-            "stocks": [
-              {
-                "label": "波若威 3163",
-                "href": "#stock-3163"
-              },
-              {
-                "label": "上詮 3363",
-                "href": "#stock-3363"
-              },
-              {
-                "label": "貿聯-KY 3665",
-                "href": "#stock-3665"
-              }
-            ]
-          }
-        ]
-      },
-      "chip_law": {
-        "eyebrow": "CHIP POLICY / 美東 12.23",
-        "heading": "川普對晶片管制法案態度放緩，先延長休兵半年至2027年7月",
-        "verbatim_lines": [
-          "川普針對晶片管制三法未行使否決權，使法案於2027/1/1自動生效，但將執行細節延後半年並延長休兵至7月。此舉暫時減緩美中貿易戰立刻升級的風險，但政策不確定性仍將長期影響供應鏈布局。",
-          "研究室提醒：晶片管制細節雖暫獲緩衝期，仍應密切關注後續美國商務部實質執行規範與終端拉貨變化。"
-        ],
-        "links": [
-          {
-            "label": "經濟日報",
-            "href": "https://money.udn.com/money/story/5607/9973749",
-            "is_external": true
-          },
-          {
-            "label": "路透｜法案進度",
-            "href": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-            "is_external": true,
-            "domain": "www.reuters.com"
-          },
-          {
-            "label": "川普談話",
-            "href": "https://money.udn.com/money/story/5599/9959013?from=edn_hottestlist_rank",
-            "is_external": true,
-            "domain": "money.udn.com"
-          },
-          {
-            "label": "路透｜稀土出口",
-            "href": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-            "is_external": true,
-            "domain": "www.reuters.com"
-          },
-          {
-            "label": "輝達財測",
-            "href": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
-            "is_external": true,
-            "domain": "www.sec.gov"
-          },
-          {
-            "label": "輝達產能公告",
-            "href": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "鴻海與輝達合作",
-            "href": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "廣達對出貨審查的說明",
-            "href": "https://money.udn.com/money/story/5612/9923882",
-            "is_external": true,
-            "domain": "money.udn.com"
-          },
-          {
-            "label": "京元電測試合作",
-            "href": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "矽品與輝達合作",
-            "href": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "景碩擴產時程",
-            "href": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "欣興供應合作",
-            "href": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-            "is_external": true,
-            "domain": "nvidianews.nvidia.com"
-          },
-          {
-            "label": "路透｜ASML 回應",
-            "href": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
-            "is_external": true,
-            "domain": "www.reuters.com"
-          },
-          {
-            "label": "法案第 3 條",
-            "href": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
-            "is_external": true,
-            "domain": "www.govinfo.gov"
-          },
-          {
-            "label": "法案第 3 條",
-            "href": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
-            "is_external": true,
-            "domain": "www.govinfo.gov"
-          }
-        ],
-        "chip_policy": {
-          "impact": {
-            "2317": {
-              "name": "鴻海",
-              "sector": "伺服器",
-              "view": "交期風險",
-              "angle": "整櫃出貨先看客戶驗收",
-              "up": "若美國客戶優先取得 GPU，鴻海在北美的組裝產能有機會更快交貨。",
-              "dn": "機櫃若含受管制晶片，客戶或用途查核延長，組裝完成後仍可能等候出貨，增加庫存。",
-              "watch": "AI 機櫃出貨量、客戶驗收時間，以及庫存是否連續增加。",
-              "source": [
-                "鴻海與輝達合作",
-                "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout"
-              ]
-            },
-            "2330": {
-              "name": "台積電",
-              "sector": "焦點",
-              "view": "排程分歧",
-              "angle": "客戶換了，晶圓廠會不會空下來？",
-              "up": "若美國客戶提前下單，補上相同製程的空檔，先進製程產能利用率仍有支撐。",
-              "dn": "不同晶片要重新排產。若替代訂單趕不上，晶圓投片與後續 CoWoS 封裝都可能延後。",
-              "watch": "下次法說對高效能運算需求、先進製程利用率和 CoWoS 排程的說法。",
-              "source": [
-                "輝達產能公告",
-                "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout"
-              ]
-            },
-            "2382": {
-              "name": "廣達",
-              "sector": "伺服器",
-              "view": "美系訂單支撐",
-              "angle": "美國雲端客戶能否照原計畫採購？",
-              "up": "廣達先前表示主要出貨給美國大型雲端廠。若美國機房如期建置，直接銷陸限制的影響相對小。",
-              "dn": "雲端客戶若因遠端算力新規縮減境外機房規模，後續伺服器採購也可能下修。",
-              "watch": "美系雲端廠資本支出和廣達伺服器出貨指引是否同步變動。",
-              "source": [
-                "廣達對出貨審查的說明",
-                "https://money.udn.com/money/story/5612/9923882"
-              ]
-            },
-            "2449": {
-              "name": "京元電",
-              "sector": "封裝測試",
-              "view": "看測試量",
-              "angle": "出貨地改變，測試需求未必跟著減",
-              "up": "若輝達改供其他地區、晶片總產量不變，仍要做成品測試，既有產線可維持負載。",
-              "dn": "若輝達下修總產量，新測試機台到位後可能閒置，折舊會拖累毛利率。",
-              "watch": "高階測試機台利用率和毛利率，尤其是擴產後的第一個完整季度。",
-              "source": [
-                "京元電測試合作",
-                "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout"
-              ]
-            },
-            "3037": {
-              "name": "欣興",
-              "sector": "ABF 載板",
-              "view": "看產品組合",
-              "angle": "換晶片型號會改變載板需求",
-              "up": "若輝達把資源轉向需要更大載板的新平台，即使 GPU 數量持平，載板需求面積仍可能上升。",
-              "dn": "不同平台的載板規格各異。舊款減量、新款尚未通過驗證時，產線可能出現空檔。",
-              "watch": "高階 ABF 載板稼動率、新平台認證與產品平均售價。",
-              "source": [
-                "欣興供應合作",
-                "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout"
-              ]
-            },
-            "3189": {
-              "name": "景碩",
-              "sector": "ABF 載板",
-              "view": "擴產風險",
-              "angle": "新產線要有訂單才能攤平成本",
-              "up": "景碩與輝達已有多年供應協議。若其他市場補足需求，桃園新產能仍有機會按計畫投產。",
-              "dn": "若客戶減少拉貨，新產線折舊先增加、營收卻未跟上，會壓縮毛利。",
-              "watch": "原訂 2027 下半年開始生產的時程，以及 ABF 載板新線良率。",
-              "source": [
-                "景碩擴產時程",
-                "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout"
-              ]
-            },
-            "3711": {
-              "name": "日月光投控",
-              "sector": "封裝測試",
-              "view": "看委外量",
-              "angle": "矽品能接到多少先進封裝訂單？",
-              "up": "若新一代 GPU 仍在美國加速部署，集團旗下矽品與輝達合作的先進封裝產線可望受惠。",
-              "dn": "若整體 AI 晶片需求下修，原本預計交給外部封裝廠的訂單可能先延後。",
-              "watch": "先進封測營收展望和矽品新產能的量產進度。",
-              "source": [
-                "矽品與輝達合作",
-                "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout"
-              ]
-            },
-            "NVDA": {
-              "name": "輝達",
-              "sector": "焦點",
-              "view": "銷陸偏空",
-              "angle": "中國市場恢復出貨的難度升高",
-              "up": "公司已把中國資料中心運算收入排除在本季財測外。若美系雲端客戶如期拉貨，仍可支撐出貨。",
-              "dn": "即使取得部分銷陸許可，數量仍有上限。境外雲端若減少向中國客戶出租算力，也可能少買 GPU。",
-              "watch": "美國商務部的遠端算力門檻，以及輝達下季財測是否重新納入中國收入。",
-              "source": [
-                "輝達財測",
-                "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
-              ]
-            },
-            "ASML": {
-              "name": "艾司摩爾",
-              "sector": "設備商",
-              "view": "中國業務偏空",
-              "angle": "浸潤式 DUV 微影機是觀察重點",
-              "up": "若美國及其他地區的晶圓廠提前擴產，新增設備訂單可抵銷部分中國市場缺口。",
-              "dn": "若荷蘭跟進收緊管制，部分浸潤式 DUV 設備銷售與既有機台維修都可能受限。",
-              "watch": "荷蘭配套、受管制廠區清單與維修許可範圍。",
-              "source": [
-                "路透｜ASML 回應",
-                "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/"
-              ]
-            },
-            "LRCX": {
-              "name": "科林研發",
-              "sector": "設備商",
-              "view": "銷售風險",
-              "angle": "蝕刻設備要看最終管制清單",
-              "up": "若中國以外的記憶體廠加快製程升級，蝕刻及沉積設備需求可提供支撐。",
-              "dn": "法案要求評估低溫蝕刻等設備。若相關機型與客戶廠區納管，出貨可能遞延。",
-              "watch": "受管制機型、記憶體客戶資本支出與中國營收變化。",
-              "source": [
-                "法案第 3 條",
-                "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
-              ]
-            },
-            "AMAT": {
-              "name": "應用材料",
-              "sector": "設備商",
-              "view": "服務風險",
-              "angle": "新機銷售與售後維修都要追蹤",
-              "up": "若美國及台灣晶圓廠按計畫擴產，設備安裝與後續服務可支撐收入。",
-              "dn": "若中國特定晶圓廠列入管制，除了新機交易，既有設備服務也可能須另取許可。",
-              "watch": "管制廠區清單、許可核發速度及設備服務業務展望。",
-              "source": [
-                "法案第 3 條",
-                "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
-              ]
-            }
-          },
-          "impactOrder": [
-            "NVDA",
-            "2330",
-            "2317",
-            "2382",
-            "2449",
-            "3711",
-            "3189",
-            "3037",
-            "ASML",
-            "LRCX",
-            "AMAT"
-          ],
-          "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
-        }
-      },
-      "yearend": {
-        "eyebrow": "2027 OUTLOOK / 美股與台股",
-        "heading": "明年標普獲利預估相同，為何目標差 500 點？",
-        "institution_calls": [
-          {
-            "institution": "摩根大通｜策略團隊",
-            "date": "12/15",
-            "source_url": "https://www.reuters.com/business/jefferies-cuts-2027-sp-500-target-market-risks-mount-2026-12-15/",
-            "headline": "標普年底 7,700 點",
-            "summary": "預估成分股每股盈餘 415 美元，年增約 13%。擔心利率偏高、AI 投資回報不明，壓低市場願意給的本益比。"
-          },
-          {
-            "institution": "傑富瑞｜Jane Gibbons",
-            "date": "12/15",
-            "source_url": "https://www.reuters.com/business/jefferies-cuts-2027-sp-500-target-market-risks-mount-2026-12-15/",
-            "headline": "標普年底 8,200 點",
-            "summary": "從 9,000 點下修，同樣估每股賺 415 美元。她認為年初會比較辛苦，但企業獲利仍有支撐。"
-          },
-          {
-            "institution": "高盛｜Ben Snider",
-            "date": "11/19",
-            "source_url": "https://www.goldmansachs.com/insights/articles/us-stocks-predicted-to-extend-historic-rally-as-gains-moderate",
-            "headline": "標普年底 8,700 點",
-            "summary": "估美股企業獲利年增 11%。現金充裕、獲利穩定的公司較能承受資金成本上升。"
-          },
-          {
-            "institution": "摩根士丹利｜Serena Tang",
-            "date": "11/18",
-            "source_url": "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
-            "headline": "未來 12 個月 8,700 點",
-            "summary": "從 2026 年 11 月展望發布時起算，與年底目標差一個多月。看好負債低、利潤率高、現金流穩健的企業。"
-          },
-          {
-            "institution": "瑞銀｜全球財富管理",
-            "date": "12/03",
-            "source_url": "https://www.ubs.com/global/en/wealthmanagement/insights/marketnews/article.4091247.html",
-            "headline": "美股評等調至中性",
-            "summary": "企業獲利成長可能減速。若大型科技公司投入的錢持續增加，投資人會更在意 AI 服務何時帶來收入。"
-          },
-          {
-            "institution": "富邦投顧｜陳奕光",
-            "date": "12/02",
-            "source_url": "https://www.cna.com.tw/news/afe/202612020090.aspx",
-            "headline": "台股高點看 55,000 點",
-            "summary": "估上市櫃合計獲利 9.79 兆元，年增 25.2%。關鍵是雲端業者繼續投資，資料中心能按期上線。"
-          },
-          {
-            "institution": "兆豐投顧｜留政鈺",
-            "date": "12/03",
-            "source_url": "https://money.udn.com/money/story/5607/9916670",
-            "headline": "全年區間 37,500～53,000 點",
-            "summary": "預期上半年震盪、下半年較強。若利率環境更有利，才有機會往 55,000 點挑戰。"
-          },
-          {
-            "institution": "摩根資產管理｜林雅慧",
-            "date": "12/08",
-            "source_url": "https://am.jpmorgan.com/tw/zh/asset-management/per/insights/market-insights/market-outlook-2027/can-taiwan-stock-market-rally-continue/",
-            "headline": "台股獲利共識增幅 32.3%",
-            "summary": "她引用的市場預估從 29.1% 上調到 32.3%。先進製程是支撐，還要追蹤 AI 服務收入與現金流。"
-          },
-          {
-            "institution": "大都會投信｜鄭筑文",
-            "date": "12/23",
-            "source_url": "https://news.cnyes.com/news/id/6703152",
-            "headline": "AI 相關企業獲利估增 33%",
-            "summary": "預估整體台股獲利成長接近三成。推論用的客製晶片若放量，相關封裝、傳輸與散熱廠才有機會跟上。"
-          },
-          {
-            "institution": "摩根士丹利｜Kathleen Oh",
-            "date": "12/16",
-            "source_url": "https://www.cna.com.tw/news/afe/202612160308.aspx",
-            "headline": "台灣實質 GDP 估增 8.7%",
-            "summary": "AI 硬體出口支撐經濟，留意海外科技公司放慢投資的風險。GDP 衡量經濟規模，不能直接換算成台股報酬。"
-          }
-        ]
-      },
-      "themes27": {
-        "items": [
-          {
-            "theme": "客製晶片與先進封裝",
-            "analyst_and_date": "大都會投信鄭筑文 12/23",
-            "rationale": "雲端業者為了降低每次 AI 推論的成本，會考慮自研晶片。晶片設計定案後，接著看先進封裝產能及測試時間。",
-            "links": [
-              {
-                "label": "ASIC",
-                "href": "#asic",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "半導體封測",
-                "href": "#packtest",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://news.cnyes.com/news/id/6703152",
-                "is_external": true,
-                "domain": "news.cnyes.com"
-              }
-            ]
-          },
-          {
-            "theme": "電網、供電與散熱",
-            "analyst_and_date": "高盛資產管理 Sung Cho、貝萊德智庫 12/02、12/03",
-            "rationale": "資料中心要先接上電網，裝了高功率機櫃還得同步升級供電和冷卻。可追蹤變壓器交期、電源出貨及液冷採用率。",
-            "links": [
-              {
-                "label": "電源與電力",
-                "href": "#power",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "散熱",
-                "href": "#cooling",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://am.gs.com/en-no/advisors/news/press-release/2026/goldman-sachs-asset-management-releases-2027-investment-outlook",
-                "is_external": true,
-                "domain": "am.gs.com"
-              },
-              {
-                "label": "貝萊德展望",
-                "href": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f7452781-1a25-436a-aebe-1900abae0e28",
-                "is_external": true,
-                "domain": "www.moneydj.com"
-              }
-            ]
-          },
-          {
-            "theme": "高速光通訊與矽光子",
-            "analyst_and_date": "資策會 MIC 12/17",
-            "rationale": "傳輸速度走向 3.2T，光學元件與交換器的整合更重要。留意共同封裝光學（CPO）通過客戶測試後，有多少轉成量產。",
-            "links": [
-              {
-                "label": "光通訊",
-                "href": "#optics",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "矽光子",
-                "href": "#silicon-photonics",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://mic.iii.org.tw/news.aspx?List=1&id=778",
-                "is_external": true,
-                "domain": "mic.iii.org.tw"
-              }
-            ]
-          },
-          {
-            "theme": "記憶體供需分歧",
-            "analyst_and_date": "資策會 MIC 12/17",
-            "rationale": "上半年 DRAM 與高頻寬記憶體（HBM）供給仍可能偏緊。NAND 下半年若新增產能開出，價格可能轉弱，兩邊要分開追蹤。",
-            "links": [
-              {
-                "label": "DRAM",
-                "href": "#memory",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "NAND／SSD",
-                "href": "#storage",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://mic.iii.org.tw/news.aspx?List=1&id=778",
-                "is_external": true,
-                "domain": "mic.iii.org.tw"
-              }
-            ]
-          },
-          {
-            "theme": "載板、玻纖布與高階板材",
-            "analyst_and_date": "資策會 MIC 12/17",
-            "rationale": "高階材料供應吃緊有利議價，但用料成本也會上升。對照報價、量產良率與毛利率，才能看出哪一段真正受惠。",
-            "links": [
-              {
-                "label": "ABF 載板",
-                "href": "#abf",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "玻纖布",
-                "href": "#glass",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "PCB／CCL",
-                "href": "#pcb",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://mic.iii.org.tw/news.aspx?List=1&id=778",
-                "is_external": true,
-                "domain": "mic.iii.org.tw"
-              }
-            ]
-          },
-          {
-            "theme": "低軌衛星",
-            "analyst_and_date": "永誠國際投顧紀緯明 12/16",
-            "rationale": "星系部署加快、規格升級，射頻零件、天線與電路板的需求可能提高。他點名昇達科、華通、台光電、台燿及啟碁等。後續看發射進度和終端出貨。",
-            "links": [
-              {
-                "label": "低軌衛星",
-                "href": "#leo",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://news.cnyes.com/news/id/6694949",
-                "is_external": true,
-                "domain": "news.cnyes.com"
-              }
-            ]
-          },
-          {
-            "theme": "人形機器人",
-            "analyst_and_date": "資策會 MIC、貝萊德智庫 12/17、12/03",
-            "rationale": "貝萊德留意 AI 從軟體走進機器人。MIC 估 2027 年全球人形機器人出貨 8.6 萬台、年增 59%。減速機與傳動零件要看訂單能否從樣品轉為量產。",
-            "links": [
-              {
-                "label": "機器人",
-                "href": "#robot",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://mic.iii.org.tw/news.aspx?List=1&id=778",
-                "is_external": true,
-                "domain": "mic.iii.org.tw"
-              },
-              {
-                "label": "貝萊德展望",
-                "href": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f7452781-1a25-436a-aebe-1900abae0e28",
-                "is_external": true,
-                "domain": "www.moneydj.com"
-              }
-            ]
-          },
-          {
-            "theme": "AI 代理與身分安全",
-            "analyst_and_date": "資策會 MIC 12/17",
-            "rationale": "當 AI 可以代替員工操作系統，企業需要確認誰授權、能讀哪些資料、做過哪些事。可觀察身分驗證、權限管理與行為稽核需求。",
-            "links": [
-              {
-                "label": "一般資安",
-                "href": "#cybersecurity",
-                "is_external": false,
-                "domain": ""
-              },
-              {
-                "label": "研究來源",
-                "href": "https://mic.iii.org.tw/news.aspx?List=1&id=778",
-                "is_external": true,
-                "domain": "mic.iii.org.tw"
-              }
-            ]
-          }
-        ]
-      },
       "odds_macro_cards": [
         {
           "label": "11 月 PCE 年增",
